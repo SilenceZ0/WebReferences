@@ -133,6 +133,57 @@
     }
     return last = deck.pop();
   }
+  // OKLab: distancias parecidas a las que percibe el ojo
+  function oklab(r, g, b) {
+    [r, g, b] = [r, g, b].map((v) => (v /= 255) <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+    const l = Math.cbrt(.4122214708 * r + .5363325363 * g + .0514459929 * b), m = Math.cbrt(.2119034982 * r + .6806995451 * g + .1073969566 * b), s = Math.cbrt(.0883024619 * r + .2817188376 * g + .6299787005 * b);
+    return [.2104542553 * l + .793617785 * m - .0040720468 * s, 1.9779984951 * l - 2.428592205 * m + .4505937099 * s, .0259040371 * l + .7827717662 * m - .808675766 * s];
+  }
+  const dist = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2;
+  // Agrupa los colores (k-means) y de cada grupo toma el color real más cercano al centro. De claro a oscuro.
+  function extract(img, n) {
+    const k = Math.min(1, 160 / Math.max(img.naturalWidth, img.naturalHeight)), w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
+    const x = el('canvas', { width: w, height: h }).getContext('2d', { willReadFrequently: true });
+    x.imageSmoothingQuality = 'high'; x.drawImage(img, 0, 0, w, h);
+    const d = x.getImageData(0, 0, w, h).data;
+    let pts = [];
+    for (const shift of [3, 1, 0]) {   // más detalle solo si la imagen tiene muy pocos colores
+      const bins = new Map();
+      for (let i = 0; i < d.length; i += 4) {
+        if (d[i + 3] < 128) continue;
+        const key = (d[i] >> shift) << 16 | (d[i + 1] >> shift) << 8 | d[i + 2] >> shift, b = bins.get(key) || [0, 0, 0, 0];
+        b[0] += d[i]; b[1] += d[i + 1]; b[2] += d[i + 2]; b[3]++; bins.set(key, b);
+      }
+      pts = [...bins.values()].map((b) => { const rgb = b.slice(0, 3).map((v) => Math.round(v / b[3])); return { rgb, lab: oklab(...rgb), n: b[3], near: Infinity }; });
+      if (pts.length >= n * 2) break;
+    }
+    if (!pts.length) return [];
+    // Semillas: colores abundantes y a la vez distintos de los ya elegidos, para no perder los acentos
+    const seeds = [pts.reduce((a, b) => b.n > a.n ? b : a).lab];
+    while (seeds.length < Math.min(n, pts.length)) {
+      let best = null, top = -1;
+      for (const p of pts) { p.near = Math.min(p.near, dist(p.lab, seeds.at(-1))); const s = p.near * Math.sqrt(p.n); if (s > top) { top = s; best = p; } }
+      seeds.push(best.lab);
+    }
+    let groups;
+    for (let turn = 0; turn < 10; turn++) {
+      groups = seeds.map(() => []);
+      for (const p of pts) { let g = 0, m = Infinity; seeds.forEach((c, i) => { const v = dist(p.lab, c); if (v < m) { m = v; g = i; } }); groups[g].push(p); }
+      groups.forEach((g, i) => { const t = g.reduce((s, p) => s + p.n, 0); if (t) seeds[i] = [0, 1, 2].map((c) => g.reduce((s, p) => s + p.lab[c] * p.n, 0) / t); });
+    }
+    return groups.map((g, i) => g.length && g.reduce((a, b) => dist(b.lab, seeds[i]) < dist(a.lab, seeds[i]) ? b : a)).filter(Boolean)
+      .sort((a, b) => b.lab[0] - a.lab[0]).map((p) => ({ hex: '#' + p.rgb.map((v) => v.toString(16).padStart(2, '0')).join(''), light: p.lab[0] > .62 }));
+  }
+  function swatches(img, caption) {
+    const out = $('b-pick').querySelector('figcaption');
+    $('b-pal').replaceChildren(...extract(img, 16).map(({ hex, light }) => {
+      const b = el('button', { type: 'button', textContent: hex, title: 'Copiar' });
+      b.style.background = hex; b.style.color = light ? '#000' : '#fff'; b.setAttribute('aria-label', `Copiar ${hex}`);
+      b.onclick = () => navigator.clipboard.writeText(hex).then(() => { out.textContent = `${hex} copiado`; }, () => { out.textContent = `No se pudo copiar ${hex}`; }).then(() => { clearTimeout(back); back = setTimeout(() => { out.textContent = caption; }, 1800); });
+      return b;
+    }));
+  }
+  let back;
   $('today').onclick = async () => {
     const r = deal(), fig = $('b-pick'), a = fig.querySelector('a'), m = r.images[0];
     const img = el('img', { src: m.src, width: m.w, height: m.h, alt: r.title || 'Referencia sin título' });
@@ -144,7 +195,9 @@
     if (!ok) { $('b-hint').textContent = 'No se ha podido cargar la imagen. Vuelve a pulsar.'; return; }
     a.replaceChildren(img); a.href = urlWith({ r: r.id }); a.title = 'Abrir la ficha';
     a.onclick = (e) => { if (plain(e)) { e.preventDefault(); go({ r: r.id }); } };
-    fig.querySelector('figcaption').textContent = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
+    const caption = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
+    clearTimeout(back); fig.querySelector('figcaption').textContent = caption;
+    swatches(img, caption);
     fig.hidden = false;
   };
 
