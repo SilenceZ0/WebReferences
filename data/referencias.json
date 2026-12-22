@@ -803,6 +803,193 @@
           "h": 716
         }
       ]
+    },
+    {
+      "id": "marathon-2026-2d22838d",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:06:54.023Z",
+      "colors": [
+        "#11120b",
+        "#4e512e",
+        "#6e724b",
+        "#cdcfb1",
+        "#afb291",
+        "#91936c"
+      ],
+      "thumb": "imagenes/marathon-2026-2d22838d/mini-7bff3abf.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-2d22838d/677121b9.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "caae690d",
+      "title": "",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:06:54.047Z",
+      "colors": [
+        "#1a2b6e",
+        "#304990",
+        "#141733",
+        "#4c72cd",
+        "#1770c9"
+      ],
+      "thumb": "imagenes/caae690d/mini-8a2f7b0a.webp",
+      "images": [
+        {
+          "src": "imagenes/caae690d/09235cae.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "7b5b14ef",
+      "title": "",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:06:54.076Z",
+      "colors": [
+        "#030e04",
+        "#034f11",
+        "#058a2f",
+        "#09b24e",
+        "#2e2f29"
+      ],
+      "thumb": "imagenes/7b5b14ef/mini-09fb64d9.webp",
+      "images": [
+        {
+          "src": "imagenes/7b5b14ef/d7fff2ba.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "9b77aba2",
+      "title": "",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:06:54.098Z",
+      "colors": [
+        "#500807",
+        "#0b0404",
+        "#8c1109",
+        "#8e514e",
+        "#722f2a",
+        "#b57467"
+      ],
+      "thumb": "imagenes/9b77aba2/mini-c3511f24.webp",
+      "images": [
+        {
+          "src": "imagenes/9b77aba2/92453d30.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "4b5fed33",
+      "title": "",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:06:54.121Z",
+      "colors": [
+        "#040504",
+        "#31270f",
+        "#6f520f"
+      ],
+      "thumb": "imagenes/4b5fed33/mini-9905889f.webp",
+      "images": [
+        {
+          "src": "imagenes/4b5fed33/4d09152d.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "ceeff1db",
+      "title": "",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:06:54.144Z",
+      "colors": [
+        "#8b78af",
+        "#4a3551",
+        "#133453",
+        "#2e070f",
+        "#2c708c",
+        "#f78a94"
+      ],
+      "thumb": "imagenes/ceeff1db/mini-2c2245d0.webp",
+      "images": [
+        {
+          "src": "imagenes/ceeff1db/6dd7e0cf.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
     }
   ]
 }
