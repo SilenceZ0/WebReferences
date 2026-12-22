@@ -1054,6 +1054,166 @@
           "h": 1080
         }
       ]
+    },
+    {
+      "id": "marathon-2026-afae2241",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:59:15.211Z",
+      "colors": [
+        "#2f8af9",
+        "#274ff8",
+        "#eef3f5",
+        "#2729d1",
+        "#4af2fc",
+        "#25278f"
+      ],
+      "thumb": "imagenes/marathon-2026-afae2241/mini-aedbb02e.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-afae2241/01f88280.webp",
+          "w": 736,
+          "h": 920
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-0598bcad",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:59:15.236Z",
+      "colors": [
+        "#090d26",
+        "#cacdd4",
+        "#f6f6fa",
+        "#8d8f96",
+        "#acaeb6",
+        "#6e6e75"
+      ],
+      "thumb": "imagenes/marathon-2026-0598bcad/mini-1b09f221.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-0598bcad/a67ca65b.webp",
+          "w": 736,
+          "h": 1069
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-a68e797e",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:59:15.266Z",
+      "colors": [
+        "#514c2f",
+        "#10100d",
+        "#726a4d",
+        "#b0b0b3",
+        "#8f8d8e",
+        "#4e0f19"
+      ],
+      "thumb": "imagenes/marathon-2026-a68e797e/mini-1a7c9af6.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-a68e797e/ed2ac76c.webp",
+          "w": 1136,
+          "h": 819
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-3d7b5b72",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:59:15.286Z",
+      "colors": [
+        "#464b52",
+        "#d0d5db",
+        "#b7ed12",
+        "#727a84",
+        "#74902e",
+        "#a9afb3"
+      ],
+      "thumb": "imagenes/marathon-2026-3d7b5b72/mini-3feacc1d.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-3d7b5b72/1e5ab7bd.webp",
+          "w": 1200,
+          "h": 1199
+        }
+      ]
+    },
+    {
+      "id": "0e6a1586",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Videojuegos",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "marathon",
+        "videogame",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T15:59:15.300Z",
+      "colors": [
+        "#f8292a",
+        "#c1ff04",
+        "#cd3213",
+        "#ec6576",
+        "#080a03",
+        "#a7d310"
+      ],
+      "thumb": "imagenes/0e6a1586/mini-60718422.webp",
+      "images": [
+        {
+          "src": "imagenes/0e6a1586/e83a2e01.webp",
+          "w": 400,
+          "h": 400
+        }
+      ]
     }
   ]
 }
