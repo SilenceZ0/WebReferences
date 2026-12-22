@@ -190,19 +190,22 @@
   const lens = $('l-view'), MAX_SAMPLES = 6;
   let shot = null, samples = [];   // shot: imagen actual, sus píxeles y el punto (x, y) observado
   try { samples = JSON.parse(localStorage.getItem('muestras') || '[]').filter((s) => /^data:image\//.test(s.src) && /^#[0-9a-f]{6}$/.test(s.hex)).slice(0, MAX_SAMPLES); } catch { samples = []; }
-  const side = () => Math.max(shot.w, shot.h) / $('l-zoom').value;
+  const side = () => Math.min(shot.w, shot.h) / $('l-zoom').value;   // con 1, el cuadrado más grande que cabe en la imagen
   function crop(cv) {
     const x = cv.getContext('2d'), s = side();
     x.clearRect(0, 0, cv.width, cv.height); x.imageSmoothingQuality = 'high';
-    x.drawImage(shot.img, shot.x - s / 2, shot.y - s / 2, s, s, 0, 0, cv.width, cv.height);
+    // Cerca de los bordes el encuadre se queda dentro de la imagen; lo que se mueve es la marca
+    const start = (p, len) => s >= len ? (len - s) / 2 : clamp(p - s / 2, 0, len - s), ox = start(shot.x, shot.w), oy = start(shot.y, shot.h);
+    x.drawImage(shot.img, ox, oy, s, s, 0, 0, cv.width, cv.height);
+    shot.mark = [(shot.x - ox) / s, (shot.y - oy) / s];
     return x;
   }
   function look(x, y) {
     shot.x = clamp(x, 0, shot.w - 1); shot.y = clamp(y, 0, shot.h - 1);
     const p = shot.px.getImageData(Math.floor(shot.x), Math.floor(shot.y), 1, 1).data;
     shot.hex = '#' + [...p].slice(0, 3).map((v) => v.toString(16).padStart(2, '0')).join('');
-    const c = crop(lens), m = lens.width / 2;
-    for (const [w, col] of [[6, '#000'], [2, '#fff']]) { c.lineWidth = w; c.strokeStyle = col; c.beginPath(); c.arc(m, m, 14, 0, 7); c.stroke(); }
+    const c = crop(lens), [mx, my] = shot.mark.map((v) => v * lens.width);
+    for (const [w, col] of [[6, '#000'], [2, '#fff']]) { c.lineWidth = w; c.strokeStyle = col; c.beginPath(); c.arc(mx, my, 14, 0, 7); c.stroke(); }
     $('l-dot').style.background = shot.hex; $('l-hex').textContent = shot.hex;
   }
   function aim(e) { const r = shot.img.getBoundingClientRect(); look((e.clientX - r.left) / r.width * shot.w, (e.clientY - r.top) / r.height * shot.h); }
@@ -213,7 +216,7 @@
   }
   function keep() {
     if (samples.length >= MAX_SAMPLES) return note(`Ya tienes ${MAX_SAMPLES} muestras: quita una para guardar otra`);
-    const cv = el('canvas', { width: 256, height: 256 }); crop(cv);
+    const cv = el('canvas', { width: 400, height: 400 }); crop(cv);
     samples.push({ src: cv.toDataURL('image/webp', .9), hex: shot.hex }); store(); note('Muestra guardada');
   }
   function store() { try { localStorage.setItem('muestras', JSON.stringify(samples)); } catch { /* sin espacio o bloqueado: duran hasta cerrar la página */ } drawSamples(); }
@@ -223,7 +226,7 @@
       const del = el('button', { type: 'button', className: 'del', textContent: '✕', title: 'Quitar' }); del.setAttribute('aria-label', `Quitar muestra ${i + 1}`);
       del.onclick = () => { samples.splice(i, 1); store(); };
       return el('div', {}, el('img', { src: s.src, alt: `Muestra ${i + 1}` }), chip(s.hex, isLight(s.hex), 'hex'), del);
-    }));
+    }), ...Array.from({ length: MAX_SAMPLES - samples.length }, () => el('div', { className: 'slot' })));
   }
   const pane = $('b-img');
   pane.onpointermove = (e) => { if (shot && e.pointerType !== 'touch') aim(e); };
@@ -236,7 +239,7 @@
   };
   $('l-zoom').oninput = () => { if (shot) look(shot.x, shot.y); };
   $('l-save').onclick = async () => {
-    const T = 256, B = 56, cv = el('canvas', { width: T * samples.length, height: T + B }), x = cv.getContext('2d');
+    const T = 400, B = 64, cv = el('canvas', { width: T * samples.length, height: T + B }), x = cv.getContext('2d');
     x.font = '600 26px "Instrument Sans",sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
     for (const [i, s] of samples.entries()) {
       const im = el('img', { src: s.src }); await im.decode();
