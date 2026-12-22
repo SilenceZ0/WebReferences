@@ -49,8 +49,25 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .build figure{margin:0;max-width:100%}
 .build img{display:block;max-width:100%;width:auto;height:auto;max-height:max(320px,calc(100dvh - 230px));margin:0 auto;border-radius:4px}
 .b-row{display:flex;justify-content:center;gap:16px}
+.lens{flex:none;width:250px;text-align:left}
+#l-view{display:block;width:100%;aspect-ratio:1;border-radius:4px;background:var(--deep)}
+.l-info{display:flex;align-items:center;gap:8px;height:36px;font-size:12px;font-variant-numeric:tabular-nums}
+.l-info i{flex:none;width:20px;height:20px;border-radius:3px;box-shadow:inset 0 0 0 1px #ffffff2e}
+.l-info b{width:54px;font-weight:600}
+.l-info input{flex:1;accent-color:var(--accent)}
+.l-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.l-list div{position:relative}
+.l-list img{width:100%;max-height:none;aspect-ratio:1;border-radius:4px 4px 0 0}
+.l-list button{display:block;border:0;padding:0}
+.l-list .hex{width:100%;height:16px;border-radius:0 0 4px 4px;font-size:10px;line-height:16px;font-weight:600;box-shadow:inset 0 0 0 1px #ffffff1f}
+.l-list .del{position:absolute;top:0;right:0;width:26px;height:26px;border-radius:0 4px 0 4px;background:#000000b3;color:#fff;font-size:13px}
+#l-help{margin:10px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+#l-save{width:100%;min-height:40px;margin-top:10px;border:0;border-radius:5px;background:var(--panel);font-weight:600}
+#l-save:hover{background:var(--line)}
+#b-img{cursor:crosshair}
+#b-msg:not(:empty)::before{content:" · "}
 .b-pal{flex:none;display:grid;grid-template-columns:64px 64px;grid-auto-rows:28px;align-content:start;gap:4px}
-.b-pal button{border:0;border-radius:4px;padding:0;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;box-shadow:inset 0 0 0 1px #ffffff1f}
+.b-pal button{border:0;border-radius:4px;padding:0;font-size:10.5px;font-weight:600;font-variant-numeric:tabular-nums;box-shadow:inset 0 0 0 1px #ffffff1f}
 .build figcaption{margin-top:12px;color:var(--soft)}
 .empty{padding:12vh 16px;text-align:center}
 .empty h1{margin:0 0 8px;font-size:32px;line-height:1.1}
@@ -100,7 +117,12 @@ dialog h3{margin:0 0 10px;font-size:15px}
   dialog[open]{display:block;overflow-y:auto}
   .stage,dialog aside{overflow:visible}
   .zoom{right:0}
-  .b-row{flex-direction:column-reverse}
+  .b-row{flex-direction:column}
+  #b-img{order:-2}
+  .build #b-img img{max-height:48dvh}
+  .lens{order:-1;width:100%;display:grid;grid-template-columns:110px 1fr;gap:0 12px;align-content:start}
+  #l-view{grid-row:1/5}
+  .l-list{margin-top:0}
   .b-pal{width:100%;grid-template-columns:repeat(4,1fr);grid-auto-rows:32px}
   .stage{padding:0}
   .stage img{max-height:none;width:100%}

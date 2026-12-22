@@ -6,6 +6,7 @@
   let refs = [], shown = [], drawn = 0, shuffle = new Map(), loaded = false;
 
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
   const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
   function colorName(hex) {
@@ -174,18 +175,81 @@
     return groups.map((g, i) => g.length && g.reduce((a, b) => dist(b.lab, seeds[i]) < dist(a.lab, seeds[i]) ? b : a)).filter(Boolean)
       .sort((a, b) => b.lab[0] - a.lab[0]).map((p) => ({ hex: '#' + p.rgb.map((v) => v.toString(16).padStart(2, '0')).join(''), light: p.lab[0] > .62 }));
   }
-  function swatches(img, caption) {
-    const out = $('b-pick').querySelector('figcaption');
-    $('b-pal').replaceChildren(...extract(img, 16).map(({ hex, light }) => {
-      const b = el('button', { type: 'button', textContent: hex, title: 'Copiar' });
-      b.style.background = hex; b.style.color = light ? '#000' : '#fff'; b.setAttribute('aria-label', `Copiar ${hex}`);
-      b.onclick = () => navigator.clipboard.writeText(hex).then(() => { out.textContent = `${hex} copiado`; }, () => { out.textContent = `No se pudo copiar ${hex}`; }).then(() => { clearTimeout(back); back = setTimeout(() => { out.textContent = caption; }, 1800); });
-      return b;
+  let back;
+  function note(text) { $('b-msg').textContent = text; clearTimeout(back); back = setTimeout(() => { $('b-msg').textContent = ''; }, 2200); }
+  const copy = (hex) => navigator.clipboard.writeText(hex).then(() => note(`${hex} copiado`), () => note(`No se pudo copiar ${hex}`));
+  function chip(hex, light, cls = '') {
+    const b = el('button', { type: 'button', className: cls, textContent: hex, title: 'Copiar' });
+    b.style.background = hex; b.style.color = light ? '#000' : '#fff'; b.setAttribute('aria-label', `Copiar ${hex}`);
+    b.onclick = () => copy(hex);
+    return b;
+  }
+  const isLight = (hex) => oklab(...[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)))[0] > .62;
+
+  /* Lupa de materiales: amplía la zona del cursor y guarda recortes con su color */
+  const lens = $('l-view'), MAX_SAMPLES = 6;
+  let shot = null, samples = [];   // shot: imagen actual, sus píxeles y el punto (x, y) observado
+  try { samples = JSON.parse(localStorage.getItem('muestras') || '[]').filter((s) => /^data:image\//.test(s.src) && /^#[0-9a-f]{6}$/.test(s.hex)).slice(0, MAX_SAMPLES); } catch { samples = []; }
+  const side = () => Math.max(shot.w, shot.h) / $('l-zoom').value;
+  function crop(cv) {
+    const x = cv.getContext('2d'), s = side();
+    x.clearRect(0, 0, cv.width, cv.height); x.imageSmoothingQuality = 'high';
+    x.drawImage(shot.img, shot.x - s / 2, shot.y - s / 2, s, s, 0, 0, cv.width, cv.height);
+    return x;
+  }
+  function look(x, y) {
+    shot.x = clamp(x, 0, shot.w - 1); shot.y = clamp(y, 0, shot.h - 1);
+    const p = shot.px.getImageData(Math.floor(shot.x), Math.floor(shot.y), 1, 1).data;
+    shot.hex = '#' + [...p].slice(0, 3).map((v) => v.toString(16).padStart(2, '0')).join('');
+    const c = crop(lens), m = lens.width / 2;
+    for (const [w, col] of [[6, '#000'], [2, '#fff']]) { c.lineWidth = w; c.strokeStyle = col; c.beginPath(); c.arc(m, m, 14, 0, 7); c.stroke(); }
+    $('l-dot').style.background = shot.hex; $('l-hex').textContent = shot.hex;
+  }
+  function aim(e) { const r = shot.img.getBoundingClientRect(); look((e.clientX - r.left) / r.width * shot.w, (e.clientY - r.top) / r.height * shot.h); }
+  function inspect(img) {
+    const w = img.naturalWidth, h = img.naturalHeight, px = el('canvas', { width: w, height: h }).getContext('2d', { willReadFrequently: true });
+    px.drawImage(img, 0, 0); shot = { img, w, h, px };
+    look(w / 2, h / 2);
+  }
+  function keep() {
+    if (samples.length >= MAX_SAMPLES) return note(`Ya tienes ${MAX_SAMPLES} muestras: quita una para guardar otra`);
+    const cv = el('canvas', { width: 256, height: 256 }); crop(cv);
+    samples.push({ src: cv.toDataURL('image/webp', .9), hex: shot.hex }); store(); note('Muestra guardada');
+  }
+  function store() { try { localStorage.setItem('muestras', JSON.stringify(samples)); } catch { /* sin espacio o bloqueado: duran hasta cerrar la página */ } drawSamples(); }
+  function drawSamples() {
+    $('l-save').hidden = !samples.length;
+    $('l-list').replaceChildren(...samples.map((s, i) => {
+      const del = el('button', { type: 'button', className: 'del', textContent: '✕', title: 'Quitar' }); del.setAttribute('aria-label', `Quitar muestra ${i + 1}`);
+      del.onclick = () => { samples.splice(i, 1); store(); };
+      return el('div', {}, el('img', { src: s.src, alt: `Muestra ${i + 1}` }), chip(s.hex, isLight(s.hex), 'hex'), del);
     }));
   }
-  let back;
+  const pane = $('b-img');
+  pane.onpointermove = (e) => { if (shot && e.pointerType !== 'touch') aim(e); };
+  pane.onclick = (e) => { if (shot && e.target === shot.img) { aim(e); keep(); } };
+  pane.onkeydown = (e) => {
+    const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (!shot || !(d || e.key === 'Enter' || e.key === ' ')) return;
+    e.preventDefault();
+    if (d) look(shot.x + d[0] * side() / 8, shot.y + d[1] * side() / 8); else if (!e.repeat) keep();
+  };
+  $('l-zoom').oninput = () => { if (shot) look(shot.x, shot.y); };
+  $('l-save').onclick = async () => {
+    const T = 256, B = 56, cv = el('canvas', { width: T * samples.length, height: T + B }), x = cv.getContext('2d');
+    x.font = '600 26px "Instrument Sans",sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+    for (const [i, s] of samples.entries()) {
+      const im = el('img', { src: s.src }); await im.decode();
+      x.drawImage(im, i * T, 0, T, T); x.fillStyle = s.hex; x.fillRect(i * T, T, T, B);
+      x.fillStyle = isLight(s.hex) ? '#000' : '#fff'; x.fillText(s.hex, i * T + T / 2, T + B / 2);
+    }
+    const url = URL.createObjectURL(await new Promise((ok) => cv.toBlob(ok, 'image/png')));
+    el('a', { href: url, download: 'muestras.png' }).click(); setTimeout(() => URL.revokeObjectURL(url), 5000);
+  };
+  drawSamples();
+
   $('today').onclick = async () => {
-    const r = deal(), fig = $('b-pick'), a = fig.querySelector('a'), m = r.images[0];
+    const r = deal(), fig = $('b-pick'), a = $('b-link'), m = r.images[0];
     const img = el('img', { src: m.src, width: m.w, height: m.h, alt: r.title || 'Referencia sin título' });
     $('today').setAttribute('aria-busy', 'true');
     const ok = await img.decode().then(() => true, () => false);   // se cambia cuando ya está cargada, sin parpadeo
@@ -193,11 +257,11 @@
     $('today').removeAttribute('aria-busy');
     $('b-hint').hidden = ok;
     if (!ok) { $('b-hint').textContent = 'No se ha podido cargar la imagen. Vuelve a pulsar.'; return; }
-    a.replaceChildren(img); a.href = urlWith({ r: r.id }); a.title = 'Abrir la ficha';
+    pane.replaceChildren(img); a.href = urlWith({ r: r.id });
     a.onclick = (e) => { if (plain(e)) { e.preventDefault(); go({ r: r.id }); } };
-    const caption = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
-    clearTimeout(back); fig.querySelector('figcaption').textContent = caption;
-    swatches(img, caption);
+    a.textContent = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
+    $('b-pal').replaceChildren(...extract(img, 16).map(({ hex, light }) => chip(hex, light)));
+    inspect(img);
     fig.hidden = false;
   };
 
@@ -205,7 +269,6 @@
   // z: tamaño ajustado (w, h), escala (s) y posición (x, y) de la imagen dentro de la capa
   const layer = $('zoom'), zimg = layer.querySelector('img'), MAX_ZOOM = 10, STEP = 1.5;
   let z = null, touches = new Map(), moved = false, from = null;
-  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
   function place(smooth) {
     const W = layer.clientWidth, H = layer.clientHeight, w = z.w * z.s, h = z.h * z.s;
     z.x = w <= W ? (W - w) / 2 : clamp(z.x, W - w, 0);
