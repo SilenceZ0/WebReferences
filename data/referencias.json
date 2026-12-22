@@ -1840,6 +1840,96 @@
           "h": 736
         }
       ]
+    },
+    {
+      "id": "b83b047d",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Interfaces",
+      "tags": [
+        "scifi",
+        "interface",
+        "concept art",
+        "ui"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:10:29.504Z",
+      "colors": [
+        "#e9e9e9",
+        "#b3b3b3",
+        "#939393"
+      ],
+      "thumb": "imagenes/b83b047d/mini-bc7e8db5.webp",
+      "images": [
+        {
+          "src": "imagenes/b83b047d/1c027f9b.webp",
+          "w": 736,
+          "h": 736
+        }
+      ]
+    },
+    {
+      "id": "2a15758e",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Interfaces",
+      "tags": [
+        "scifi",
+        "interface",
+        "concept art",
+        "ui"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:10:29.518Z",
+      "colors": [
+        "#080807",
+        "#2e2e2e",
+        "#505050",
+        "#6e6e6e",
+        "#909090",
+        "#afafaf"
+      ],
+      "thumb": "imagenes/2a15758e/mini-450477af.webp",
+      "images": [
+        {
+          "src": "imagenes/2a15758e/ce9884a9.webp",
+          "w": 736,
+          "h": 814
+        }
+      ]
+    },
+    {
+      "id": "b0c47294",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Concept art",
+      "tags": [
+        "scifi",
+        "interface",
+        "concept art",
+        "ui"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:10:29.536Z",
+      "colors": [
+        "#d8f53c",
+        "#2f302a",
+        "#505549",
+        "#9aa58f",
+        "#b6cd4c",
+        "#7b8472"
+      ],
+      "thumb": "imagenes/b0c47294/mini-faebe219.webp",
+      "images": [
+        {
+          "src": "imagenes/b0c47294/7d9e0c7e.webp",
+          "w": 754,
+          "h": 2400
+        }
+      ]
     }
   ]
 }
