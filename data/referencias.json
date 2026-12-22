@@ -1,3 +1,120 @@
 {
-  "referencias": []
+  "referencias": [
+    {
+      "id": "final-fantasy-vii-concept-art-environment-ea3206b8",
+      "title": "final fantasy vii concept art environment",
+      "author": "",
+      "source": "",
+      "channel": "Entornos",
+      "tags": [
+        "final fantasy vii",
+        "environment",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:42:02.469Z",
+      "colors": [
+        "#fbfbfb",
+        "#707070",
+        "#8d8d8d",
+        "#525252",
+        "#aeaeae",
+        "#d0d0d0"
+      ],
+      "thumb": "imagenes/final-fantasy-vii-concept-art-environment-ea3206b8/mini-d442870f.webp",
+      "images": [
+        {
+          "src": "imagenes/final-fantasy-vii-concept-art-environment-ea3206b8/5ff4d52a.webp",
+          "w": 1100,
+          "h": 770
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-concept-art-environment-e9a56508",
+      "title": "final fantasy vii concept art environment",
+      "author": "",
+      "source": "",
+      "channel": "Entornos",
+      "tags": [
+        "final fantasy vii",
+        "environment",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:42:02.484Z",
+      "colors": [
+        "#0b0b0a",
+        "#2d2f30",
+        "#4c4e51",
+        "#6c6f72",
+        "#8d9093",
+        "#abaeb0"
+      ],
+      "thumb": "imagenes/final-fantasy-vii-concept-art-environment-e9a56508/mini-8183f61e.webp",
+      "images": [
+        {
+          "src": "imagenes/final-fantasy-vii-concept-art-environment-e9a56508/9d30a0cf.webp",
+          "w": 894,
+          "h": 894
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-concept-art-environment-a01b93f4",
+      "title": "final fantasy vii concept art environment",
+      "author": "",
+      "source": "",
+      "channel": "Concept art",
+      "tags": [
+        "final fantasy vii",
+        "environment",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:42:02.501Z",
+      "colors": [
+        "#f9f9f9",
+        "#d0d0d0",
+        "#b2b2b2",
+        "#939393"
+      ],
+      "thumb": "imagenes/final-fantasy-vii-concept-art-environment-a01b93f4/mini-21a49399.webp",
+      "images": [
+        {
+          "src": "imagenes/final-fantasy-vii-concept-art-environment-a01b93f4/fadbb139.webp",
+          "w": 1199,
+          "h": 987
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-concept-art-environment-949ec3a4",
+      "title": "final fantasy vii concept art environment",
+      "author": "",
+      "source": "",
+      "channel": "Entornos",
+      "tags": [
+        "final fantasy vii",
+        "environment",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:42:02.519Z",
+      "colors": [
+        "#0e1110",
+        "#2b2f32",
+        "#524c50",
+        "#6f6c6b"
+      ],
+      "thumb": "imagenes/final-fantasy-vii-concept-art-environment-949ec3a4/mini-99d6461a.webp",
+      "images": [
+        {
+          "src": "imagenes/final-fantasy-vii-concept-art-environment-949ec3a4/79228224.webp",
+          "w": 736,
+          "h": 727
+        }
+      ]
+    }
+  ]
 }
