@@ -261,6 +261,126 @@
           "h": 1024
         }
       ]
+    },
+    {
+      "id": "ed7bc67b",
+      "title": "",
+      "author": "IDK",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "future"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:10:48.198Z",
+      "colors": [
+        "#fefdfd",
+        "#13140e",
+        "#30312b",
+        "#f4d7cb",
+        "#ed2e04",
+        "#51524b"
+      ],
+      "thumb": "imagenes/ed7bc67b/mini-76bd7013.webp",
+      "images": [
+        {
+          "src": "imagenes/ed7bc67b/ab4cf967.webp",
+          "w": 736,
+          "h": 1097
+        }
+      ]
+    },
+    {
+      "id": "8b2ae12e",
+      "title": "",
+      "author": "IDK",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "future"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:10:48.211Z",
+      "colors": [
+        "#4b544c",
+        "#2e332c",
+        "#f3f5f6",
+        "#8b9292",
+        "#abb1b6"
+      ],
+      "thumb": "imagenes/8b2ae12e/mini-3f70fc48.webp",
+      "images": [
+        {
+          "src": "imagenes/8b2ae12e/2428c59b.webp",
+          "w": 736,
+          "h": 981
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-3a5f3947",
+      "title": "Marathon - 2026",
+      "author": "",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "future",
+        "marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:10:48.230Z",
+      "colors": [
+        "#d8e6e7",
+        "#292b2f",
+        "#b8c7cf",
+        "#6c7374",
+        "#4b4f53"
+      ],
+      "thumb": "imagenes/marathon-2026-3a5f3947/mini-2a4047ca.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-3a5f3947/21605f22.webp",
+          "w": 1000,
+          "h": 1452
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-37288553",
+      "title": "Marathon - 2026",
+      "author": "",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "hardsurface",
+        "future",
+        "marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:10:48.247Z",
+      "colors": [
+        "#5eaecf",
+        "#050808",
+        "#172c2c",
+        "#2a4e4c",
+        "#52b035",
+        "#d0d1d1"
+      ],
+      "thumb": "imagenes/marathon-2026-37288553/mini-3b5ce0ce.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-37288553/10dbb101.webp",
+          "w": 735,
+          "h": 868
+        }
+      ]
     }
   ]
 }
