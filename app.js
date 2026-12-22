@@ -74,13 +74,14 @@
   const view = $('view');
   let current = null, wallTitle = document.title;
   function renderView(r) {
+    if (current !== r) closeZoom();
     if (!r) { if (view.open) view.close(); document.documentElement.style.overflow = ''; document.title = wallTitle; current = null; return; }
     if (current !== r) {
       current = r;
       const name = r.title || 'Sin título';
       document.title = `${name} · ${wallTitle}`;
       $('v-stage').className = 'stage' + (r.images.length > 1 ? ' many' : '');
-      $('v-stage').replaceChildren(...r.images.map((m, i) => el('a', { href: m.src, target: '_blank', title: 'Abrir a tamaño completo' }, el('img', { src: m.src, width: m.w, height: m.h, alt: r.images.length > 1 ? `${name}, imagen ${i + 1}` : name }))));
+      $('v-stage').replaceChildren(...r.images.map((m, i) => el('a', { href: m.src, target: '_blank', title: 'Pulsa para ampliar' }, el('img', { src: m.src, width: m.w, height: m.h, alt: r.images.length > 1 ? `${name}, imagen ${i + 1}` : name }))));
       $('v-title').textContent = name;
       $('v-author').textContent = r.author || 'Autor desconocido';
       const ok = /^https?:\/\//i.test(r.source || '');
@@ -112,10 +113,93 @@
   $('prev').onclick = () => step(-1);
   $('next').onclick = () => step(1);
   $('close').onclick = close;
-  view.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
+  view.addEventListener('cancel', (e) => { e.preventDefault(); z ? closeZoom() : close(); });
   view.addEventListener('close', () => { if (get('r')) close(); });
   $('v-stage').onclick = (e) => { if (e.target === $('v-stage')) close(); };
-  addEventListener('keydown', (e) => { if (view.open && !e.altKey && !e.ctrlKey && !e.metaKey) { if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); } });
+  addEventListener('keydown', (e) => { if (view.open && !e.altKey && !e.ctrlKey && !e.metaKey) { if (z) return zoomKey(e); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); } });
+
+  /* ---------- Zoom ---------- */
+  // z: tamaño ajustado (w, h), escala (s) y posición (x, y) de la imagen dentro de la capa
+  const layer = $('zoom'), zimg = layer.querySelector('img'), MAX_ZOOM = 10, STEP = 1.5;
+  let z = null, touches = new Map(), moved = false, from = null;
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  function place(smooth) {
+    const W = layer.clientWidth, H = layer.clientHeight, w = z.w * z.s, h = z.h * z.s;
+    z.x = w <= W ? (W - w) / 2 : clamp(z.x, W - w, 0);
+    z.y = h <= H ? (H - h) / 2 : clamp(z.y, H - h, 0);
+    layer.classList.toggle('smooth', !!smooth);
+    zimg.style.transform = `translate(${z.x}px,${z.y}px) scale(${z.s})`;
+    $('z-level').textContent = `${Math.round(z.s * 100)} %`;
+    $('z-in').disabled = z.s >= MAX_ZOOM;
+  }
+  // Escala dejando fijo el punto (px, py) de la capa
+  function zoomTo(s, px = layer.clientWidth / 2, py = layer.clientHeight / 2, smooth) {
+    s = clamp(s, 1, MAX_ZOOM);
+    z.x = px - (px - z.x) * s / z.s; z.y = py - (py - z.y) * s / z.s; z.s = s;
+    place(smooth);
+  }
+  function openZoom(link, e, s) {
+    const img = link.querySelector('img'), r = img.getBoundingClientRect();
+    const inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom && (e.clientX || e.clientY);
+    const fx = inside ? (e.clientX - r.left) / r.width : .5, fy = inside ? (e.clientY - r.top) / r.height : .5;
+    from = link; layer.hidden = false;
+    const W = layer.clientWidth, H = layer.clientHeight, iw = +img.getAttribute('width'), ih = +img.getAttribute('height'), k = Math.min(W / iw, H / ih);
+    zimg.src = img.src; zimg.alt = img.alt; $('z-full').href = link.href;
+    z = { w: iw * k, h: ih * k, s: 1, x: 0, y: 0 };
+    zimg.style.width = z.w + 'px'; zimg.style.height = z.h + 'px';
+    place(); zimg.getBoundingClientRect();   // parte de la imagen entera para que se vea el acercamiento
+    zoomTo(s, z.x + fx * z.w, z.y + fy * z.h, true);
+    $('z-close').focus({ preventScroll: true });
+  }
+  function closeZoom() {
+    if (!z) return;
+    z = null; touches.clear(); layer.hidden = true; layer.classList.remove('drag');
+    zimg.removeAttribute('src'); from?.focus({ preventScroll: true }); from = null;
+  }
+  $('v-stage').addEventListener('click', (e) => { const a = e.target.closest('a'); if (a && plain(e)) { e.preventDefault(); openZoom(a, e, 2.5); } });
+  // Con una sola imagen la rueda amplía directamente; con varias sirve para recorrerlas (Ctrl + rueda amplía)
+  $('v-stage').addEventListener('wheel', (e) => {
+    const a = e.target.closest('a');
+    if (!a || !(e.ctrlKey || (current.images.length === 1 && innerWidth > 820))) return;
+    e.preventDefault(); if (e.deltaY < 0) openZoom(a, e, STEP);
+  }, { passive: false });
+  layer.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    if (e.deltaY > 0 && z.s <= 1) return closeZoom();
+    const px = e.deltaY * (e.deltaMode ? 33 : 1);
+    zoomTo(z.s * Math.exp(-clamp(px, -150, 150) * .0025), e.clientX, e.clientY);
+  }, { passive: false });
+  const mid = () => { const p = [...touches.values()], [a, b = a] = p; return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, d: Math.hypot(a.x - b.x, a.y - b.y) }; };
+  layer.addEventListener('pointerdown', (e) => {
+    if (e.button || e.target.closest('.zoombar') || touches.size > 1) return;
+    e.preventDefault(); layer.setPointerCapture(e.pointerId);
+    if (!touches.size) moved = false; else moved = true;
+    touches.set(e.pointerId, { x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY }); layer.classList.add('drag');
+  });
+  layer.addEventListener('pointermove', (e) => {
+    const p = touches.get(e.pointerId); if (!p) return;
+    if (!moved && Math.hypot(e.clientX - p.x0, e.clientY - p.y0) < 5) return;
+    moved = true;
+    const a = mid(); p.x = e.clientX; p.y = e.clientY; const b = mid();
+    z.x += b.x - a.x; z.y += b.y - a.y;
+    if (a.d && b.d) zoomTo(z.s * b.d / a.d, b.x, b.y); else place();
+  });
+  layer.addEventListener('pointerup', (e) => {
+    if (!touches.delete(e.pointerId) || touches.size) return;
+    layer.classList.remove('drag');
+    if (!moved) closeZoom();   // un clic sin arrastrar vuelve a la imagen entera
+  });
+  layer.addEventListener('pointercancel', (e) => { touches.delete(e.pointerId); if (!touches.size) layer.classList.remove('drag'); });
+  $('z-in').onclick = () => zoomTo(z.s * STEP, undefined, undefined, true);
+  $('z-out').onclick = () => z.s <= 1 ? closeZoom() : zoomTo(z.s / STEP, undefined, undefined, true);
+  $('z-close').onclick = closeZoom;
+  addEventListener('resize', closeZoom);
+  function zoomKey(e) {
+    const move = { ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key];
+    if (move) { z.x += move[0] * 120; z.y += move[1] * 120; place(true); }
+    else if (e.key === '+') $('z-in').click(); else if (e.key === '-') $('z-out').click(); else return;
+    e.preventDefault();
+  }
 
   /* ---------- Controles ---------- */
   $('q').oninput = () => go({ q: $('q').value.trim() }, true);

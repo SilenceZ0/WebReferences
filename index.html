@@ -57,6 +57,16 @@
     <section id="v-tags"><h3>Etiquetas</h3><div class="tags"></div></section>
     <section id="v-rel"><h3></h3><div class="mini"></div></section>
   </aside>
+  <div class="zoom" id="zoom" role="group" aria-label="Imagen ampliada" hidden>
+    <img alt="" draggable="false">
+    <div class="zoombar">
+      <button type="button" id="z-out" aria-label="Alejar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+      <output id="z-level"></output>
+      <button type="button" id="z-in" aria-label="Acercar"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+      <a id="z-full" target="_blank">Abrir original</a>
+      <button type="button" id="z-close" aria-label="Salir del zoom"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
 </dialog>
 <script src="app.js"></script>
 </body>
