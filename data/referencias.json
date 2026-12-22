@@ -2957,6 +2957,70 @@
           "h": 723
         }
       ]
+    },
+    {
+      "id": "fluffy-stylized-grass-in-blender-eevee-e378f8bd",
+      "title": "Fluffy Stylized Grass in Blender Eevee",
+      "author": "CGMAFIA",
+      "source": "https://80.lv/articles/creating-fluffy-stylized-grass-in-blender-eevee",
+      "channel": "Entornos",
+      "tags": [
+        "enviroment",
+        "foliage",
+        "blender",
+        "guide",
+        "tut"
+      ],
+      "notes": "",
+      "date": "2026-12-22T23:40:06.852Z",
+      "colors": [
+        "#c9a951",
+        "#a87928",
+        "#4e3826",
+        "#adafba",
+        "#dbc475",
+        "#6f7a97"
+      ],
+      "thumb": "imagenes/fluffy-stylized-grass-in-blender-eevee-e378f8bd/mini-83b7f60c.webp",
+      "images": [
+        {
+          "src": "imagenes/fluffy-stylized-grass-in-blender-eevee-e378f8bd/5a8ce7a3.webp",
+          "w": 1200,
+          "h": 630
+        }
+      ]
+    },
+    {
+      "id": "fluffy-stylized-grass-in-blender-eevee-11785a53",
+      "title": "Fluffy Stylized Grass in Blender Eevee",
+      "author": "CGMAFIA",
+      "source": "https://80.lv/articles/creating-fluffy-stylized-grass-in-blender-eevee",
+      "channel": "Entornos",
+      "tags": [
+        "enviroment",
+        "foliage",
+        "blender",
+        "guide",
+        "tut"
+      ],
+      "notes": "",
+      "date": "2026-12-22T23:40:06.865Z",
+      "colors": [
+        "#b18b4f",
+        "#546a93",
+        "#b0b4c7",
+        "#90693b",
+        "#544849",
+        "#8d93ae"
+      ],
+      "thumb": "imagenes/fluffy-stylized-grass-in-blender-eevee-11785a53/mini-40809a58.webp",
+      "images": [
+        {
+          "src": "imagenes/fluffy-stylized-grass-in-blender-eevee-11785a53/b8fa844d.webp",
+          "w": 1200,
+          "h": 675
+        }
+      ]
     }
   ]
 }
