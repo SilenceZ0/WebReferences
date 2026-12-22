@@ -704,6 +704,105 @@
           "h": 1082
         }
       ]
+    },
+    {
+      "id": "marathon-2026-309d7981",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:29:46.103Z",
+      "colors": [
+        "#a8f408",
+        "#b3f94c",
+        "#060605",
+        "#679210",
+        "#176f06",
+        "#29302d"
+      ],
+      "thumb": "imagenes/marathon-2026-309d7981/mini-0b7b9309.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-309d7981/622ae4b9.webp",
+          "w": 1200,
+          "h": 1500
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-97ac5453",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:29:46.116Z",
+      "colors": [
+        "#fbf9fd",
+        "#8f8e92",
+        "#4c4b51",
+        "#d0ced3",
+        "#adacb1",
+        "#6e6d71"
+      ],
+      "thumb": "imagenes/marathon-2026-97ac5453/mini-de38bb91.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-97ac5453/80a2284d.webp",
+          "w": 1200,
+          "h": 1550
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-a61c7fa9",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Props",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:29:46.137Z",
+      "colors": [
+        "#aeadae",
+        "#919090",
+        "#090809",
+        "#706f6f",
+        "#4f4e50",
+        "#2e2d2e"
+      ],
+      "thumb": "imagenes/marathon-2026-a61c7fa9/mini-a30af822.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-a61c7fa9/6e3b01b7.webp",
+          "w": 482,
+          "h": 716
+        }
+      ]
     }
   ]
 }
