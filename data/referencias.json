@@ -202,6 +202,65 @@
           "h": 981
         }
       ]
+    },
+    {
+      "id": "marathon-2026-e580f0dc",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "marathon",
+        "scifi",
+        "2026",
+        "hardsurface",
+        "future"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:55:22.230Z",
+      "colors": [
+        "#2b3032",
+        "#4d5152",
+        "#6d2c36",
+        "#6d6d6d"
+      ],
+      "thumb": "imagenes/marathon-2026-e580f0dc/mini-93e51c4a.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-e580f0dc/e6280ee9.webp",
+          "w": 1000,
+          "h": 1492
+        }
+      ]
+    },
+    {
+      "id": "0dd39aff",
+      "title": "",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "marathon",
+        "scifi",
+        "2026",
+        "hardsurface",
+        "future"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:55:22.242Z",
+      "colors": [
+        "#292c30",
+        "#4a4d54",
+        "#716e6d"
+      ],
+      "thumb": "imagenes/0dd39aff/mini-e313e532.webp",
+      "images": [
+        {
+          "src": "imagenes/0dd39aff/dfaf94c1.webp",
+          "w": 1536,
+          "h": 1024
+        }
+      ]
     }
   ]
 }
