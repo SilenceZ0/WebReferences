@@ -115,6 +115,93 @@
           "h": 727
         }
       ]
+    },
+    {
+      "id": "marathon-2026-656cc54a",
+      "title": "Marathon - 2026",
+      "author": "",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "marathon",
+        "scifi",
+        "2026",
+        "hardsurface",
+        "future"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:48:10.140Z",
+      "colors": [
+        "#acb211",
+        "#2d2d11",
+        "#6f7111",
+        "#c9ce2e"
+      ],
+      "thumb": "imagenes/marathon-2026-656cc54a/mini-ce117374.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-656cc54a/9a97cffc.webp",
+          "w": 1199,
+          "h": 1500
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-eed47a6f",
+      "title": "Marathon - 2026",
+      "author": "",
+      "source": "",
+      "channel": "Diseño",
+      "tags": [
+        "marathon",
+        "scifi",
+        "2026",
+        "hardsurface",
+        "future"
+      ],
+      "notes": "",
+      "date": "2026-12-22T12:48:10.153Z",
+      "colors": [
+        "#2a504e",
+        "#91ed2f",
+        "#031412",
+        "#6cb537",
+        "#4e8d35"
+      ],
+      "thumb": "imagenes/marathon-2026-eed47a6f/mini-8f9022d9.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-eed47a6f/211c4cb1.webp",
+          "w": 736,
+          "h": 990
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-03875660",
+      "title": "Marathon - 2026",
+      "author": "",
+      "source": "",
+      "channel": "Diseño",
+      "tags": [],
+      "notes": "",
+      "date": "2026-12-22T12:48:10.170Z",
+      "colors": [
+        "#b8f10e",
+        "#edf2f5",
+        "#b6c6d2",
+        "#0b2936",
+        "#0a0a10",
+        "#92a7b6"
+      ],
+      "thumb": "imagenes/marathon-2026-03875660/mini-3e6d48b2.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-03875660/5e229036.webp",
+          "w": 736,
+          "h": 981
+        }
+      ]
     }
   ]
 }
