@@ -541,6 +541,169 @@
           "h": 1097
         }
       ]
+    },
+    {
+      "id": "marathon-2026-06b22803",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:21:47.965Z",
+      "colors": [
+        "#0c100e",
+        "#c0fe05",
+        "#6f1011",
+        "#2a2d2f",
+        "#8ab507",
+        "#4d512f"
+      ],
+      "thumb": "imagenes/marathon-2026-06b22803/mini-eb3524b7.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-06b22803/8f94a093.webp",
+          "w": 1080,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-8ae6e88b",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:21:47.978Z",
+      "colors": [
+        "#e6edf7",
+        "#310304",
+        "#c0fe05",
+        "#6d0b0f",
+        "#8ab506",
+        "#742d31"
+      ],
+      "thumb": "imagenes/marathon-2026-8ae6e88b/mini-573beee6.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-8ae6e88b/8e9d9b2f.webp",
+          "w": 1080,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-4df46ec1",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:21:47.997Z",
+      "colors": [
+        "#d40950",
+        "#700c28",
+        "#b1adb1",
+        "#cecace",
+        "#2c101a",
+        "#918d91"
+      ],
+      "thumb": "imagenes/marathon-2026-4df46ec1/mini-9a64b24a.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-4df46ec1/fc01b731.webp",
+          "w": 735,
+          "h": 841
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-d6d722c8",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:21:48.017Z",
+      "colors": [
+        "#eaeef3",
+        "#b7c6d3",
+        "#113148",
+        "#95a8b8",
+        "#718998",
+        "#4e6877"
+      ],
+      "thumb": "imagenes/marathon-2026-d6d722c8/mini-b0bee4e1.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-d6d722c8/1467c263.webp",
+          "w": 736,
+          "h": 920
+        }
+      ]
+    },
+    {
+      "id": "marathon-2026-bd7a69a9",
+      "title": "Marathon - 2026",
+      "author": "Marathon",
+      "source": "",
+      "channel": "Personajes",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art",
+        "Marathon"
+      ],
+      "notes": "",
+      "date": "2026-12-22T13:21:48.040Z",
+      "colors": [
+        "#142f28",
+        "#2a514c",
+        "#56a790",
+        "#4d716d"
+      ],
+      "thumb": "imagenes/marathon-2026-bd7a69a9/mini-3c15abe1.webp",
+      "images": [
+        {
+          "src": "imagenes/marathon-2026-bd7a69a9/49409105.webp",
+          "w": 736,
+          "h": 1082
+        }
+      ]
     }
   ]
 }
