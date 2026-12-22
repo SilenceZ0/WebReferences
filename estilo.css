@@ -42,6 +42,13 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .wall b{position:absolute;top:7px;right:7px;padding:1px 7px;border-radius:3px;background:#000000b3;font-size:13px;font-weight:600}
 #more{height:1px}
 
+.build{display:flex;flex-direction:column;align-items:center;padding:28px 16px 0;text-align:center}
+#today{padding:16px 32px;border:0;border-radius:8px;background:var(--accent);color:var(--on);font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.15}
+#today:hover{background:#a9e0ce}
+#b-hint{margin:14px 0 0;color:var(--soft)}
+.build figure{margin:24px 0 0;max-width:100%}
+.build img{display:block;max-width:100%;width:auto;height:auto;max-height:max(320px,calc(100dvh - 330px));margin:0 auto;border-radius:4px}
+.build figcaption{margin-top:12px;color:var(--soft)}
 .empty{padding:12vh 16px;text-align:center}
 .empty h1{margin:0 0 8px;font-size:32px;line-height:1.1}
 .empty p{margin:0 auto 20px;max-width:46ch;color:var(--soft)}

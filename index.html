@@ -24,13 +24,19 @@
 <main>
   <nav class="channels" id="channels" aria-label="Canales"></nav>
   <div class="tools" id="tools">
-    <div class="sort" role="group" aria-label="Orden">
+    <div class="sort" role="group" aria-label="Vista">
       <button type="button" data-sort="">Recientes</button>
       <button type="button" data-sort="azar">Al azar</button>
+      <button type="button" id="tab-build">BUiLD</button>
     </div>
     <div class="colors" id="colors" role="group" aria-label="Filtrar por color"></div>
     <p id="count" aria-live="polite"></p>
   </div>
+  <section class="build" id="build" aria-label="BUiLD" hidden>
+    <button type="button" id="today">Hoy diseñamos...</button>
+    <p id="b-hint">Pulsa y saldrá una imagen al azar de la biblioteca.</p>
+    <figure id="b-pick" hidden><a><img alt=""></a><figcaption aria-live="polite"></figcaption></figure>
+  </section>
   <div class="wall" id="wall"></div>
   <div id="more"></div>
   <section class="empty" id="empty" hidden><h1></h1><p></p><button type="button" id="clear">Quitar filtros</button></section>

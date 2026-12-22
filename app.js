@@ -37,9 +37,9 @@
   let lastKey = null;
   function render() {
     if (!loaded) return;
-    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden');
+    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), build = get('ver') === 'build';
     if ($('q').value.trim() !== q) $('q').value = q;
-    const key = [canal, q, color, orden].join('\n');
+    const key = [canal, q, color, orden, build].join('\n');
     if (key !== lastKey) {
       lastKey = key;
       const words = norm(q).split(/\s+/).filter(Boolean);
@@ -47,10 +47,13 @@
       if (orden === 'azar') shown.sort((a, b) => shuffle.get(a.id) - shuffle.get(b.id));
       for (const b of $('channels').children) b.setAttribute('aria-pressed', b.dataset.c === canal);
       for (const b of $('colors').children) b.setAttribute('aria-pressed', b.dataset.c === color);
-      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', b.dataset.sort === orden);
+      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && b.dataset.sort === orden);
+      $('tab-build').setAttribute('aria-pressed', build);
+      $('build').hidden = !build;
+      for (const id of ['channels', 'colors', 'count', 'wall', 'more']) $(id).hidden = build;
       $('count').textContent = shown.length === 1 ? '1 referencia' : `${shown.length} referencias`;
       $('wall').textContent = ''; drawn = 0; draw();
-      const none = !shown.length;
+      const none = !shown.length && !(build && refs.length);
       $('empty').hidden = !none; $('tools').hidden = !refs.length; $('clear').hidden = !refs.length;
       if (none) message(refs.length ? ['Nada con esos filtros', 'Prueba con otra palabra, otro color u otro canal.'] : ['El muro está vacío', 'Las referencias aparecerán aquí en cuanto se publique la primera.']);
     }
@@ -95,7 +98,7 @@
         return b;
       }));
       $('v-tags').hidden = !r.tags.length;
-      $('v-tags').querySelector('div').replaceChildren(...r.tags.map((t) => { const b = el('button', { type: 'button', textContent: t }); b.onclick = () => go({ r: '', q: t, canal: '', color: '' }); return b; }));
+      $('v-tags').querySelector('div').replaceChildren(...r.tags.map((t) => { const b = el('button', { type: 'button', textContent: t }); b.onclick = () => go({ r: '', ver: '', q: t, canal: '', color: '' }); return b; }));
       const rel = refs.filter((x) => x !== r && x.channel && x.channel === r.channel).slice(0, 9);
       $('v-rel').hidden = !rel.length;
       $('v-rel').querySelector('h3').textContent = `Más de ${r.channel}`;
@@ -117,6 +120,33 @@
   view.addEventListener('close', () => { if (get('r')) close(); });
   $('v-stage').onclick = (e) => { if (e.target === $('v-stage')) close(); };
   addEventListener('keydown', (e) => { if (view.open && !e.altKey && !e.ctrlKey && !e.metaKey) { if (z) return zoomKey(e); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); } });
+
+  /* ---------- BUiLD: herramientas para artistas ---------- */
+  $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '' });
+  // Baraja: no repite ninguna referencia hasta que han salido todas
+  let deck = [], last = null;
+  function deal() {
+    if (!deck.length) {
+      deck = [...refs];
+      for (let i = deck.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [deck[i], deck[j]] = [deck[j], deck[i]]; }
+      if (deck.length > 1 && deck.at(-1) === last) deck.unshift(deck.pop());
+    }
+    return last = deck.pop();
+  }
+  $('today').onclick = async () => {
+    const r = deal(), fig = $('b-pick'), a = fig.querySelector('a'), m = r.images[0];
+    const img = el('img', { src: m.src, width: m.w, height: m.h, alt: r.title || 'Referencia sin título' });
+    $('today').setAttribute('aria-busy', 'true');
+    const ok = await img.decode().then(() => true, () => false);   // se cambia cuando ya está cargada, sin parpadeo
+    if (r !== last) return;   // se ha vuelto a pulsar mientras cargaba
+    $('today').removeAttribute('aria-busy');
+    $('b-hint').hidden = ok;
+    if (!ok) { $('b-hint').textContent = 'No se ha podido cargar la imagen. Vuelve a pulsar.'; return; }
+    a.replaceChildren(img); a.href = urlWith({ r: r.id }); a.title = 'Abrir la ficha';
+    a.onclick = (e) => { if (plain(e)) { e.preventDefault(); go({ r: r.id }); } };
+    fig.querySelector('figcaption').textContent = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
+    fig.hidden = false;
+  };
 
   /* ---------- Zoom ---------- */
   // z: tamaño ajustado (w, h), escala (s) y posición (x, y) de la imagen dentro de la capa
@@ -202,12 +232,12 @@
   }
 
   /* ---------- Controles ---------- */
-  $('q').oninput = () => go({ q: $('q').value.trim() }, true);
+  $('q').oninput = () => go({ q: $('q').value.trim(), ver: '' }, true);
   $('home').onclick = (e) => { if (plain(e)) { e.preventDefault(); history.pushState(null, '', location.pathname); render(); scrollTo(0, 0); } };
   $('clear').onclick = () => go({ q: '', canal: '', color: '' });
   for (const b of document.querySelectorAll('[data-sort]')) b.onclick = () => {
     if (b.dataset.sort) { mix(); lastKey = null; }
-    go({ orden: b.dataset.sort });
+    go({ orden: b.dataset.sort, ver: '' });
   };
   const mix = () => { shuffle = new Map(refs.map((r) => [r.id, Math.random()])); };
 
