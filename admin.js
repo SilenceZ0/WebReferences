@@ -2,7 +2,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
-  const CHANNELS = ['Anatomía', 'Arquitectura', 'Concept art', 'Diseño', 'Entornos', 'Iluminación', 'Materiales', 'Naturaleza', 'Personajes', 'Props', 'Videojuegos'];
+  const CHANNELS = ['Anatomía', 'Animales', 'Armaduras', 'Armas', 'Arquitectura', 'Cine', 'Color', 'Composición', 'Concept art', 'Criaturas', 'Diseño', 'Entornos', 'Escultura', 'Fotografía', 'Iluminación', 'Ilustración', 'Interfaces', 'Interiores', 'Materiales', 'Mechas y robots', 'Naturaleza', 'Personajes', 'Poses', 'Props', 'Ropa y telas', 'Tipografía', 'Vehículos', 'VFX', 'Videojuegos'];
   const MAX = 2400, THUMB = 480;
   let refs = [], queue = [], busy = false;
 
