@@ -182,11 +182,20 @@
 
   /* ---------- Publicar ---------- */
   let changes = [];
+  function showSpace(s) {
+    if (!s) return;   // servidor abierto antes de actualizar
+    const mb = (b) => b / 1e6, txt = (b) => mb(b) >= 1000 ? `${(b / 1e9).toLocaleString('es', { maximumFractionDigits: 2 })} GB` : `${mb(b).toLocaleString('es', { maximumFractionDigits: mb(b) < 10 ? 1 : 0 })} MB`;
+    const top = Math.max(s.web, s.history), warn = mb(top) >= 500, box = $('space');
+    box.hidden = false; box.classList.toggle('warn', warn);
+    box.firstChild.textContent = `${txt(top)} de 1 GB${warn ? ' · toca mudar las imágenes' : ''}`;
+    box.querySelector('meter').value = mb(top); box.querySelector('meter').setAttribute('aria-label', 'Espacio usado');
+    box.title = `Web: ${txt(s.web)}\nHistorial de GitHub: ${txt(s.history)}\nCada uno tiene un límite de 1 GB; se muestra el mayor.`;
+  }
   async function checkPublish() {
     const b = $('publish');
     try {
       const j = await (await fetch('/__publish')).json();
-      changes = j.changes;
+      changes = j.changes; showSpace(j.space);
       const ready = changes.length || j.unpushed;
       b.disabled = !ready; b.classList.toggle('main', !!ready);
       b.textContent = !j.git ? 'Sin conectar a GitHub' : changes.length ? `Publicar (${changes.length})` : j.unpushed ? 'Publicar' : 'Web al día';

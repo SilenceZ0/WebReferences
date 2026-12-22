@@ -9,7 +9,13 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 main{width:100%;max-width:1240px;margin:0 auto;padding:20px 16px 60px}
-.top a:last-of-type{margin-left:auto}
+.top{flex-wrap:wrap}
+.space{margin-left:auto;font-size:14px;color:var(--soft)}
+.space meter{display:block;width:100%;min-width:150px;height:6px;margin-top:4px;border:0;border-radius:3px;overflow:hidden;background:var(--line)}
+.space meter::-webkit-meter-bar{height:6px;border:0;border-radius:3px;background:var(--line)}
+.space meter::-webkit-meter-optimum-value{background:var(--accent)}
+.space meter::-webkit-meter-suboptimum-value{background:#ff9d8f}
+.space.warn{color:#ff9d8f}
 .btn{min-height:44px;padding:8px 16px;border:0;border-radius:5px;background:var(--panel);font-weight:600}
 .btn:hover{background:var(--line)}.btn:disabled{opacity:.5;cursor:default}
 .main{background:var(--accent);color:var(--on)}.main:hover{background:#a9e0ce}
@@ -42,6 +48,7 @@ h2{font-size:20px;margin:36px 0 12px}
 <body>
 <header class="top">
   <span class="brand"><img src="icono.svg" alt="" width="30" height="30">Editor</span>
+  <div class="space" id="space" hidden><span></span><meter min="0" max="1000" high="500"></meter></div>
   <a href="./" target="_blank">Ver la web</a>
   <button class="btn" id="publish" type="button" disabled>Publicar</button>
 </header>

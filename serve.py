@@ -103,12 +103,30 @@ def pending():
     return out
 
 
+def size(*skip, top=ROOT):
+    total = 0
+    for folder, dirs, files in os.walk(top):
+        if folder == top:
+            dirs[:] = [d for d in dirs if d not in skip]
+        for f in files:
+            try:
+                total += os.path.getsize(os.path.join(folder, f))
+            except OSError:
+                pass               # archivo temporal que git acaba de borrar
+    return total
+
+
+def space():
+    """Bytes de la web y del historial de git; GitHub pone el límite de 1 GB a cada uno por separado."""
+    return {"web": size(".git", ".claude", "__pycache__"), "history": size(top=os.path.join(ROOT, ".git"))}
+
+
 def status():
     has_git = os.path.isdir(os.path.join(ROOT, ".git")) and git("remote", "get-url", "origin")[0] == 0
     if not has_git:
-        return {"git": False, "changes": [], "unpushed": False}
+        return {"git": False, "changes": [], "unpushed": False, "space": space()}
     code, ahead = git("rev-list", "--count", "@{u}..HEAD")
-    return {"git": True, "changes": pending(), "unpushed": code == 0 and ahead != "0"}
+    return {"git": True, "changes": pending(), "unpushed": code == 0 and ahead != "0", "space": space()}
 
 
 def publish():
