@@ -49,7 +49,7 @@
       for (const b of $('colors').children) b.setAttribute('aria-pressed', b.dataset.c === color);
       for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && b.dataset.sort === orden);
       $('tab-build').setAttribute('aria-pressed', build);
-      $('build').hidden = !build;
+      $('build').hidden = $('today').hidden = !build;
       for (const id of ['channels', 'colors', 'count', 'wall', 'more']) $(id).hidden = build;
       $('count').textContent = shown.length === 1 ? '1 referencia' : `${shown.length} referencias`;
       $('wall').textContent = ''; drawn = 0; draw();
