@@ -229,8 +229,84 @@
     }), ...Array.from({ length: MAX_SAMPLES - samples.length }, () => el('div', { className: 'slot' })));
   }
   const pane = $('b-img');
-  pane.onpointermove = (e) => { if (shot && e.pointerType !== 'touch') aim(e); };
-  pane.onclick = (e) => { if (shot && e.target === shot.img) { aim(e); keep(); } };
+  pane.onclick = (e) => { if (shot && !dragged && e.target === shot.img) { aim(e); keep(); } };
+
+  /* Enfoques: tres recortes grandes de la imagen. Salen elegidos por detalle y se redibujan arrastrando */
+  const FOCUS = 3;
+  let zones = [], active = 0, dragged = false, drag = null;
+  // Divide la imagen en tres franjas y busca en cada una el encuadre 16:9 con más detalle
+  function suggest() {
+    const k = 160 / Math.max(shot.w, shot.h), W = Math.max(2, Math.round(shot.w * k)), H = Math.max(2, Math.round(shot.h * k));
+    const c = el('canvas', { width: W, height: H }).getContext('2d'); c.drawImage(shot.img, 0, 0, W, H);
+    const d = c.getImageData(0, 0, W, H).data, sum = new Float64Array((W + 1) * (H + 1));
+    const lum = (x, y) => { const i = (Math.min(y, H - 1) * W + Math.min(x, W - 1)) * 4; return d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11; };
+    for (let y = 0; y < H; y++) for (let x = 0, row = 0; x < W; x++) {
+      row += Math.abs(lum(x + 1, y) - lum(x, y)) + Math.abs(lum(x, y + 1) - lum(x, y));
+      sum[(y + 1) * (W + 1) + x + 1] = sum[y * (W + 1) + x + 1] + row;
+    }
+    const area = (x, y, w, h) => { const [a, b, r, t] = [x, y, x + w, y + h].map(Math.round); return sum[t * (W + 1) + r] - sum[b * (W + 1) + r] - sum[t * (W + 1) + a] + sum[b * (W + 1) + a]; };
+    const wide = W / H > 1.6, h = wide ? Math.min(W * .32 * 9 / 16, H) : Math.min(H * .32, W * .6 * 9 / 16), w = h * 16 / 9;
+    return Array.from({ length: FOCUS }, (_, i) => {
+      const len = wide ? W : H, size = wide ? w : h, mid = (i + .5) * len / FOCUS, slack = (len / FOCUS - size) / 2;   // cada recuadro se queda en su franja: no se solapan
+      const lo = clamp(mid - slack - size / 2, 0, len - size), hi = clamp(mid + slack - size / 2, 0, len - size), end = wide ? H - h : W - w;
+      let best = null, top = -1;
+      for (let m = lo; m <= hi; m += 1) for (let o = 0; o <= end; o += 1) {
+        const [x, y] = wide ? [m, o] : [o, m], s = area(x, y, w, h) + 2 * area(x + w / 4, y + h / 4, w / 2, h / 2);   // cuenta más el centro
+        if (s > top) { top = s; best = { x: x / k, y: y / k, w: w / k, h: h / k }; }
+      }
+      return best;
+    });
+  }
+  const frames = Array.from({ length: FOCUS }, (_, i) => el('div', { className: 'frame' }, el('b', { textContent: i + 1 })));
+  const slots = Array.from({ length: FOCUS }, (_, i) => {
+    const b = el('button', { type: 'button', title: 'Elegir este enfoque' }, el('canvas', { width: 720, height: 405 }), el('b', { textContent: i + 1 }));
+    b.setAttribute('aria-label', `Enfoque ${i + 1}`);
+    b.onkeydown = (e) => {
+      const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+      if (!d || !shot) return;
+      e.preventDefault(); choose(i); shift(i, zones[i], d[0] * shot.w * .02, d[1] * shot.h * .02);
+    };
+    b.onclick = () => { choose(i); pane.classList.add('armed'); if (innerWidth <= 820) pane.scrollIntoView({ block: 'center' }); };
+    return b;
+  });
+  $('f-list').append(...slots);
+  function choose(i) { active = i; slots.forEach((b, j) => b.setAttribute('aria-pressed', j === i)); frames.forEach((f, j) => f.classList.toggle('on', j === i)); }
+  function drawZone(i) {
+    const z = zones[i], cv = slots[i].firstChild, x = cv.getContext('2d'), k = Math.min(cv.width / z.w, cv.height / z.h), w = z.w * k, h = z.h * k;
+    x.clearRect(0, 0, cv.width, cv.height); x.imageSmoothingQuality = 'high';
+    x.drawImage(shot.img, z.x, z.y, z.w, z.h, (cv.width - w) / 2, (cv.height - h) / 2, w, h);
+    Object.assign(frames[i].style, { left: `${z.x / shot.w * 100}%`, top: `${z.y / shot.h * 100}%`, width: `${z.w / shot.w * 100}%`, height: `${z.h / shot.h * 100}%` });
+  }
+  function shift(i, z, dx, dy) { zones[i] = { ...z, x: clamp(z.x + dx, 0, shot.w - z.w), y: clamp(z.y + dy, 0, shot.h - z.h) }; drawZone(i); }
+  // Con un enfoque elegido («armed»), arrastrar dentro de su recuadro lo mueve; fuera, dibuja uno nuevo
+  const inside = (e) => { const z = zones[active], [x, y] = at(e); return pane.classList.contains('armed') && x >= z.x && x <= z.x + z.w && y >= z.y && y <= z.y + z.h; };
+  function focusOn() { zones = suggest(); zones.forEach((_, i) => drawZone(i)); pane.append(...frames); choose(0); pane.classList.remove('armed'); }
+  const at = (e) => { const r = shot.img.getBoundingClientRect(); return [clamp((e.clientX - r.left) / r.width, 0, 1) * shot.w, clamp((e.clientY - r.top) / r.height, 0, 1) * shot.h]; };
+  pane.onpointerdown = (e) => {
+    dragged = false;
+    if (!shot || e.button || !e.isPrimary) return;
+    const tag = frames.findIndex((f) => f.contains(e.target));
+    if (tag >= 0) { choose(tag); pane.classList.add('armed'); }
+    if (e.pointerType === 'touch' && !pane.classList.contains('armed')) return;
+    drag = { from: at(e), x: e.clientX, y: e.clientY, before: zones[active], move: tag >= 0 || inside(e) };
+  };
+  pane.onpointermove = (e) => {
+    if (!shot || !e.isPrimary) return;
+    if (!drag) { if (e.pointerType !== 'touch') { aim(e); pane.classList.toggle('over', inside(e)); } return; }
+    if (!dragged) { if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 6) return; dragged = true; pane.setPointerCapture(e.pointerId); pane.classList.toggle('moving', drag.move); }
+    const [x0, y0] = drag.from, [x1, y1] = at(e);
+    if (drag.move) return shift(active, drag.before, x1 - x0, y1 - y0);
+    zones[active] = { x: Math.min(x0, x1), y: Math.min(y0, y1), w: Math.max(1, Math.abs(x1 - x0)), h: Math.max(1, Math.abs(y1 - y0)) };
+    drawZone(active);
+  };
+  pane.onpointerup = pane.onpointercancel = (e) => {
+    if (!drag || !e.isPrimary) return;
+    const { before, move } = drag, z = zones[active], small = Math.min(z.w, z.h) < Math.min(shot.w, shot.h) * .03;
+    drag = null; pane.classList.remove('moving');
+    if (!dragged || (move && e.type === 'pointerup')) return;
+    if (small || e.type === 'pointercancel') { zones[active] = before; drawZone(active); return; }
+    pane.classList.remove('armed'); choose((active + 1) % FOCUS);   // el siguiente recuadro va al siguiente hueco
+  };
   pane.onkeydown = (e) => {
     const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
     if (!shot || !(d || e.key === 'Enter' || e.key === ' ')) return;
@@ -253,7 +329,7 @@
 
   $('today').onclick = async () => {
     const r = deal(), fig = $('b-pick'), a = $('b-link'), m = r.images[0];
-    const img = el('img', { src: m.src, width: m.w, height: m.h, alt: r.title || 'Referencia sin título' });
+    const img = el('img', { src: m.src, width: m.w, height: m.h, alt: r.title || 'Referencia sin título', draggable: false });
     $('today').setAttribute('aria-busy', 'true');
     const ok = await img.decode().then(() => true, () => false);   // se cambia cuando ya está cargada, sin parpadeo
     if (r !== last) return;   // se ha vuelto a pulsar mientras cargaba
@@ -264,7 +340,7 @@
     a.onclick = (e) => { if (plain(e)) { e.preventDefault(); go({ r: r.id }); } };
     a.textContent = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
     $('b-pal').replaceChildren(...extract(img, 16).map(({ hex, light }) => chip(hex, light)));
-    inspect(img);
+    inspect(img); focusOn();
     fig.hidden = false;
   };
 
