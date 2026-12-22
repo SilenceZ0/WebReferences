@@ -1930,6 +1930,339 @@
           "h": 2400
         }
       ]
+    },
+    {
+      "id": "f8484c4b",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.742Z",
+      "colors": [
+        "#71716f",
+        "#d5d3ce",
+        "#535350",
+        "#323332",
+        "#b4b2ad",
+        "#c88f76"
+      ],
+      "thumb": "imagenes/f8484c4b/mini-7a881ae3.webp",
+      "images": [
+        {
+          "src": "imagenes/f8484c4b/c40611b6.webp",
+          "w": 736,
+          "h": 979
+        }
+      ]
+    },
+    {
+      "id": "3352b361",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.754Z",
+      "colors": [
+        "#f2f6f7",
+        "#898c96",
+        "#cdcfd3",
+        "#abaeb5",
+        "#504e4e",
+        "#717274"
+      ],
+      "thumb": "imagenes/3352b361/mini-b2acd3b4.webp",
+      "images": [
+        {
+          "src": "imagenes/3352b361/0d2411ac.webp",
+          "w": 1200,
+          "h": 569
+        }
+      ]
+    },
+    {
+      "id": "fd8befa2",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.770Z",
+      "colors": [
+        "#cccccc",
+        "#54514c",
+        "#726f6b",
+        "#908f8e",
+        "#363430"
+      ],
+      "thumb": "imagenes/fd8befa2/mini-cfe1a0c7.webp",
+      "images": [
+        {
+          "src": "imagenes/fd8befa2/afa8118e.webp",
+          "w": 736,
+          "h": 1071
+        }
+      ]
+    },
+    {
+      "id": "be05e84d",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.786Z",
+      "colors": [
+        "#e4eaf5",
+        "#c5ccdb",
+        "#737b85",
+        "#4a4c55"
+      ],
+      "thumb": "imagenes/be05e84d/mini-800c25ec.webp",
+      "images": [
+        {
+          "src": "imagenes/be05e84d/e4f5a1ec.webp",
+          "w": 1024,
+          "h": 769
+        }
+      ]
+    },
+    {
+      "id": "4f4f68fb",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.800Z",
+      "colors": [
+        "#303232",
+        "#cdced8",
+        "#121311",
+        "#6d6c72",
+        "#aeafb9",
+        "#8b8b92"
+      ],
+      "thumb": "imagenes/4f4f68fb/mini-b201b99c.webp",
+      "images": [
+        {
+          "src": "imagenes/4f4f68fb/69e47bca.webp",
+          "w": 800,
+          "h": 622
+        }
+      ]
+    },
+    {
+      "id": "2eafdd76",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.815Z",
+      "colors": [
+        "#efefef",
+        "#2f3230",
+        "#6d716d",
+        "#4d504e",
+        "#131514",
+        "#8d908c"
+      ],
+      "thumb": "imagenes/2eafdd76/mini-ddcab6ed.webp",
+      "images": [
+        {
+          "src": "imagenes/2eafdd76/514abe45.webp",
+          "w": 736,
+          "h": 736
+        }
+      ]
+    },
+    {
+      "id": "7a252950",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.832Z",
+      "colors": [
+        "#6f7070",
+        "#4e4f51",
+        "#a99578",
+        "#302f2f",
+        "#151312"
+      ],
+      "thumb": "imagenes/7a252950/mini-e0a322f5.webp",
+      "images": [
+        {
+          "src": "imagenes/7a252950/7535ce5f.webp",
+          "w": 1200,
+          "h": 1283
+        }
+      ]
+    },
+    {
+      "id": "1d6c22e2",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.848Z",
+      "colors": [
+        "#fefefe",
+        "#4c4950",
+        "#322b31",
+        "#d1cbb5",
+        "#736e6c",
+        "#b2a897"
+      ],
+      "thumb": "imagenes/1d6c22e2/mini-b8546e4f.webp",
+      "images": [
+        {
+          "src": "imagenes/1d6c22e2/122b50bc.webp",
+          "w": 736,
+          "h": 977
+        }
+      ]
+    },
+    {
+      "id": "fba3ede1",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.864Z",
+      "colors": [
+        "#fefefd",
+        "#f38c10",
+        "#323131",
+        "#4e4d4e",
+        "#8c4b07",
+        "#6d6c6e"
+      ],
+      "thumb": "imagenes/fba3ede1/mini-3bc55afb.webp",
+      "images": [
+        {
+          "src": "imagenes/fba3ede1/fcb86b18.webp",
+          "w": 735,
+          "h": 426
+        }
+      ]
+    },
+    {
+      "id": "cf710c3b",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.878Z",
+      "colors": [
+        "#272b2d",
+        "#586b4e",
+        "#758a6a"
+      ],
+      "thumb": "imagenes/cf710c3b/mini-ff0dd0c0.webp",
+      "images": [
+        {
+          "src": "imagenes/cf710c3b/b7131746.webp",
+          "w": 750,
+          "h": 668
+        }
+      ]
+    },
+    {
+      "id": "c403095e",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "weapon",
+        "concept art",
+        "hardsurface"
+      ],
+      "notes": "",
+      "date": "2026-12-22T16:15:31.893Z",
+      "colors": [
+        "#d3d3d3",
+        "#acabae",
+        "#161615",
+        "#51504f",
+        "#91908f"
+      ],
+      "thumb": "imagenes/c403095e/mini-03309f8a.webp",
+      "images": [
+        {
+          "src": "imagenes/c403095e/63d0260d.webp",
+          "w": 690,
+          "h": 690
+        }
+      ]
     }
   ]
 }
