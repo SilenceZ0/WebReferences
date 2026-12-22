@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebReferences</title>
+<meta name="description" content="Biblioteca personal de referencias visuales: arte, fotografía, 3D, videojuegos y diseño.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icono.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" id="home"><img src="icono.svg" alt="" width="30" height="30"><span>WebReferences</span></a>
+  <label class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="q" type="search" placeholder="Buscar por título, autor o etiqueta" aria-label="Buscar referencias" autocomplete="off">
+  </label>
+</header>
+
+<main>
+  <nav class="channels" id="channels" aria-label="Canales"></nav>
+  <div class="tools" id="tools">
+    <div class="sort" role="group" aria-label="Orden">
+      <button type="button" data-sort="">Recientes</button>
+      <button type="button" data-sort="azar">Al azar</button>
+    </div>
+    <div class="colors" id="colors" role="group" aria-label="Filtrar por color"></div>
+    <p id="count" aria-live="polite"></p>
+  </div>
+  <div class="wall" id="wall"></div>
+  <div id="more"></div>
+  <section class="empty" id="empty" hidden><h1></h1><p></p><button type="button" id="clear">Quitar filtros</button></section>
+</main>
+
+<footer>
+  <p>Biblioteca personal de estudio. Cada imagen pertenece a su autor; la ficha enlaza a la fuente cuando se conoce.</p>
+  <p><a href="https://silencez0.github.io/WebArtist/">WebArtist</a> <a href="https://silencez0.github.io/">PelículasData</a></p>
+</footer>
+
+<dialog id="view" aria-labelledby="v-title">
+  <div class="stage" id="v-stage"></div>
+  <aside>
+    <div class="nav">
+      <button type="button" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <button type="button" id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      <button type="button" id="close" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <h2 id="v-title"></h2>
+    <p class="author" id="v-author"></p>
+    <a class="source" id="v-source" target="_blank" rel="noopener noreferrer">Ver la fuente original</a>
+    <p class="notes" id="v-notes"></p>
+    <section id="v-pal"><h3>Paleta</h3><div class="palette"></div><p class="hint" aria-live="polite"></p></section>
+    <section id="v-tags"><h3>Etiquetas</h3><div class="tags"></div></section>
+    <section id="v-rel"><h3></h3><div class="mini"></div></section>
+  </aside>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
