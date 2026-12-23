@@ -16,7 +16,15 @@ window.Tools = (() => {
   const passes = (t, f) => f === 'gratis' ? free(t) : f === 'facil' ? t.nivel === 1 : t.sistemas.includes(f);
   // Varios sistemas a la vez suman (Windows o iPad); lo demás tiene que cumplirse todo
   function fits(t, fs) { const os = fs.filter((f) => f in OS); return fs.every((f) => f in OS || passes(t, f)) && (!os.length || os.some((f) => passes(t, f))); }
-  function badge(t) { const b = el('i', { className: 'tl-badge', textContent: t.sigla }); b.style.background = t.color; b.setAttribute('aria-hidden', 'true'); return b; }
+  // Icono oficial; si falta o no carga, las iniciales sobre su color
+  function badge(t) {
+    const letters = () => { const b = el('i', { className: 'tl-badge', textContent: t.sigla }); b.style.background = t.color; b.setAttribute('aria-hidden', 'true'); return b; };
+    if (!t.icono) return letters();
+    const img = el('img', { className: 'tl-badge', alt: '', width: 40, height: 40 });
+    img.onerror = () => img.replaceWith(letters());
+    img.src = 'iconos/' + t.icono;
+    return img;
+  }
 
   function card(t, phase) {
     const alt = free(t) ? null : t.alternativas.map(byId).find(free);
