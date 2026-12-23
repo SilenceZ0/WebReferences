@@ -50,7 +50,8 @@
       for (const b of $('colors').children) b.setAttribute('aria-pressed', b.dataset.c === color);
       for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && b.dataset.sort === orden);
       $('tab-build').setAttribute('aria-pressed', build);
-      $('build').hidden = $('today').hidden = !build;
+      $('build').hidden = $('b-btns').hidden = !build;
+      if (!build && $('picker').open) $('picker').close();
       for (const id of ['channels', 'colors', 'count', 'wall', 'more']) $(id).hidden = build;
       $('count').textContent = shown.length === 1 ? '1 referencia' : `${shown.length} referencias`;
       $('wall').textContent = ''; drawn = 0; draw();
@@ -327,22 +328,82 @@
   };
   drawSamples();
 
-  $('today').onclick = async () => {
-    const r = deal(), fig = $('b-pick'), a = $('b-link'), m = r.images[0];
-    const img = el('img', { src: m.src, width: m.w, height: m.h, alt: r.title || 'Referencia sin título', draggable: false });
-    $('today').setAttribute('aria-busy', 'true');
-    const ok = await img.decode().then(() => true, () => false);   // se cambia cuando ya está cargada, sin parpadeo
-    if (r !== last) return;   // se ha vuelto a pulsar mientras cargaba
-    $('today').removeAttribute('aria-busy');
-    $('b-hint').hidden = ok;
-    if (!ok) { $('b-hint').textContent = 'No se ha podido cargar la imagen. Vuelve a pulsar.'; return; }
-    pane.replaceChildren(img); a.href = urlWith({ r: r.id });
-    a.onclick = (e) => { if (plain(e)) { e.preventDefault(); go({ r: r.id }); } };
-    a.textContent = [r.title || 'Sin título', r.author].filter(Boolean).join(' · ');
+  // Pone una imagen en BUiLD: ref es su ficha, o null si es del usuario. Devuelve false si falla y null si se ha pedido otra mientras cargaba
+  let turn = 0, ownUrl = '';
+  async function put(src, name, ref) {
+    const t = ++turn, a = $('b-link'), img = el('img', { src, alt: name, draggable: false });
+    const ok = await img.decode().then(() => img.naturalWidth > 0, () => false);   // se cambia cuando ya está cargada, sin parpadeo
+    if (t !== turn) return null;
+    if (!ok) return false;
+    pane.replaceChildren(img); a.textContent = name;
+    if (ref) { a.href = urlWith({ r: ref.id }); a.title = 'Abrir la ficha'; } else { a.removeAttribute('href'); a.title = ''; }
+    a.onclick = ref && ((e) => { if (plain(e)) { e.preventDefault(); go({ r: ref.id }); } });
     $('b-pal').replaceChildren(...extract(img, 16).map(({ hex, light }) => chip(hex, light)));
     inspect(img); focusOn();
-    fig.hidden = false;
+    $('b-hint').hidden = true; $('b-pick').hidden = false;
+    if (ownUrl) URL.revokeObjectURL(ownUrl);
+    ownUrl = ref ? '' : src;
+    return true;
+  }
+  const putRef = (r) => put(r.images[0].src, [r.title || 'Sin título', r.author].filter(Boolean).join(' · '), r);
+  $('b-random').onclick = async () => {
+    $('b-random').setAttribute('aria-busy', 'true');
+    const ok = await putRef(deal());
+    if (ok === null) return;
+    $('b-random').removeAttribute('aria-busy');
+    if (!ok) { $('b-hint').hidden = false; $('b-hint').textContent = 'No se ha podido cargar la imagen. Vuelve a pulsar.'; }
   };
+
+  /* Select BUiLD: una imagen propia, que no sale del navegador, o una de la biblioteca */
+  const picker = $('picker'), MAX_OWN = 3000;
+  const tell = (t) => { $('p-msg').textContent = t; };
+  function drawPicker() {
+    const words = norm($('p-q').value).split(/\s+/).filter(Boolean), c = $('p-channel').value;
+    const some = refs.filter((r) => (!c || r.channel === c) && words.every((w) => r._text.includes(w)));
+    $('p-wall').replaceChildren(...some.map((r) => {
+      const b = el('button', { type: 'button', title: r.title || 'Sin título' }, el('img', { src: r.thumb, alt: r.title || 'Referencia sin título', loading: 'lazy', decoding: 'async', draggable: false }));
+      b.onclick = async () => { tell('Cargando…'); settle(await putRef(r)); };
+      return b;
+    }));
+    tell(some.length ? '' : 'Nada con esa búsqueda.');
+  }
+  function openPicker() {
+    if ($('p-channel').length === 1) $('p-channel').append(...[...new Set(refs.map((r) => r.channel).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')).map((c) => el('option', { value: c, textContent: c })));
+    drawPicker();
+    if (!picker.open) picker.showModal();
+  }
+  function settle(ok) {
+    if (ok === null) return;
+    if (ok) { $('b-random').removeAttribute('aria-busy'); picker.close(); return; }
+    if (!picker.open) openPicker();
+    tell('No se ha podido abrir esa imagen. Prueba con otra en JPG, PNG o WebP.');
+  }
+  async function putOwn(file) {
+    let url = URL.createObjectURL(file);
+    const t = ++turn, img = el('img', { src: url });
+    tell('Cargando…');
+    const ok = await img.decode().then(() => img.naturalWidth > 0, () => false);
+    const k = ok ? MAX_OWN / Math.max(img.naturalWidth, img.naturalHeight) : 1;
+    if (k < 1) {   // las fotos muy grandes se reducen: algunos móviles no pueden leer sus píxeles
+      const cv = el('canvas', { width: Math.max(1, Math.round(img.naturalWidth * k)), height: Math.max(1, Math.round(img.naturalHeight * k)) }), x = cv.getContext('2d');
+      x.imageSmoothingQuality = 'high'; x.drawImage(img, 0, 0, cv.width, cv.height);
+      const blob = await new Promise((done) => cv.toBlob(done, 'image/webp', .95));
+      if (blob) { URL.revokeObjectURL(url); url = URL.createObjectURL(blob); }
+    }
+    const done = t !== turn ? null : ok && await put(url, /^image\.\w+$/i.test(file.name) ? 'Imagen propia' : file.name, null);
+    if (!done) URL.revokeObjectURL(url);
+    settle(done);
+  }
+  $('b-select').onclick = openPicker;
+  $('p-close').onclick = () => picker.close();
+  $('p-q').oninput = $('p-channel').onchange = drawPicker;
+  $('p-own').onclick = () => $('p-file').click();
+  $('p-file').onchange = (e) => { const f = e.target.files[0]; e.target.value = ''; if (f) putOwn(f); };
+  // Pegar y arrastrar valen en todo BUiLD, con el selector abierto o no
+  const building = () => loaded && get('ver') === 'build' && !view.open;
+  addEventListener('paste', (e) => { const f = e.clipboardData.files[0]; if (f && building()) { e.preventDefault(); putOwn(f); } });
+  addEventListener('dragover', (e) => { if (building() && e.dataTransfer.types.includes('Files')) e.preventDefault(); });
+  addEventListener('drop', (e) => { const f = e.dataTransfer.files[0]; if (f && building()) { e.preventDefault(); putOwn(f); } });
 
   /* ---------- Zoom ---------- */
   // z: tamaño ajustado (w, h), escala (s) y posición (x, y) de la imagen dentro de la capa

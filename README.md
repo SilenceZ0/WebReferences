@@ -8,6 +8,8 @@ Biblioteca personal de referencias visuales. Web estática con HTML, CSS y JS, s
 2. Arrastra imágenes, pégalas con Ctrl+V o elígelas. Rellena autor, canal, enlace y etiquetas.
 3. **Guardar todo** las guarda en tu PC. **Publicar** las sube a GitHub; en 1 o 2 minutos se ven en la web.
 
+Los filtros de «Guardadas» muestran las fichas a las que les falta título, autor, enlace, canal o etiquetas; «Rellenar seguidas» las abre de 10 en 10.
+
 Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crean solos al escribir uno nuevo.
 
 ## Archivos

@@ -26,7 +26,7 @@ main{width:100%;max-width:1240px;margin:0 auto;padding:20px 16px 60px}
 input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent)}
 .bar{position:sticky;top:64px;z-index:4;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px;padding:10px 0;background:var(--bg)}
 .bar p{margin:0 auto 0 0;color:var(--soft)}
-.card{display:grid;grid-template-columns:220px 1fr;gap:18px;padding:16px;margin-bottom:12px;border-radius:8px;background:var(--panel)}
+.card{scroll-margin-top:140px;display:grid;grid-template-columns:220px 1fr;gap:18px;padding:16px;margin-bottom:12px;border-radius:8px;background:var(--panel)}
 .pics{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;align-content:start}
 .pics div{position:relative}.pics div:first-child{grid-column:1/-1}
 .pics img{width:100%;max-height:260px;object-fit:contain;display:block;border-radius:4px;background:var(--deep)}
@@ -41,6 +41,10 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent)}
 .all .f{grid-template-columns:repeat(3,1fr) auto;align-items:end}
 h2{font-size:20px;margin:36px 0 12px}
 .wall{padding:0;grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.filter [aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent)}
+#next{margin-left:auto}
+.f .miss{border-color:#ffb86b}
 .wall button{padding:0;border:0;border-radius:4px;overflow:hidden;aspect-ratio:1;background:var(--panel)}
 @media(max-width:700px){.card,.f,.all .f{grid-template-columns:1fr}.drop label{margin:12px 0 0}}
 </style>
@@ -69,6 +73,7 @@ h2{font-size:20px;margin:36px 0 12px}
   </div></div>
   <div id="queue"></div>
   <h2 id="lib-title">Guardadas</h2>
+  <div class="filter" id="filter" hidden><div class="filter" id="gaps" role="group" aria-label="Filtrar por datos que faltan" style="margin:0"></div><button class="btn main" id="next" type="button" hidden></button></div>
   <div class="wall" id="lib"></div>
   <datalist id="channels"></datalist>
 </main>

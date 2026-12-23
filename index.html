@@ -31,10 +31,13 @@
     </div>
     <div class="colors" id="colors" role="group" aria-label="Filtrar por color"></div>
     <p id="count" aria-live="polite"></p>
-    <button type="button" id="today" title="Sacar una imagen al azar" hidden>BUiLD</button>
+    <div class="b-btns" id="b-btns" hidden>
+      <button type="button" id="b-random" title="Sacar una imagen al azar de la biblioteca">Random BUiLD</button>
+      <button type="button" id="b-select" title="Elegir una imagen tuya o de la biblioteca">Select BUiLD</button>
+    </div>
   </div>
   <section class="build" id="build" aria-label="BUiLD" hidden>
-    <p id="b-hint">Pulsa el botón BUiLD de la derecha y saldrá una imagen al azar de la biblioteca.</p>
+    <p id="b-hint">Pulsa Random BUiLD para sacar una imagen al azar, o Select BUiLD para elegir una tuya o de la biblioteca.</p>
     <figure id="b-pick" hidden>
       <div class="b-row">
         <div class="picks">
@@ -69,6 +72,24 @@
   <p>Biblioteca personal de estudio. Cada imagen pertenece a su autor; la ficha enlaza a la fuente cuando se conoce.</p>
   <p><a href="https://silencez0.github.io/WebArtist/">WebArtist</a> <a href="https://silencez0.github.io/">PelículasData</a></p>
 </footer>
+
+<dialog id="picker" aria-labelledby="p-title">
+  <div class="p-head">
+    <h2 id="p-title">Elige una imagen</h2>
+    <button type="button" id="p-close" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="p-own">
+    <button type="button" id="p-own">Usar una imagen mía</button>
+    <p>También puedes arrastrarla o pegarla con Ctrl+V. No se sube a ningún sitio.</p>
+    <input type="file" id="p-file" accept="image/*" hidden>
+  </div>
+  <p id="p-msg" role="status"></p>
+  <div class="p-find">
+    <input id="p-q" type="search" placeholder="Buscar en la biblioteca" aria-label="Buscar en la biblioteca" autocomplete="off">
+    <select id="p-channel" aria-label="Canal"><option value="">Todos los canales</option></select>
+  </div>
+  <div class="p-scroll"><div class="p-wall" id="p-wall"></div></div>
+</dialog>
 
 <dialog id="view" aria-labelledby="v-title">
   <div class="stage" id="v-stage"></div>

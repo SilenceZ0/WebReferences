@@ -104,7 +104,9 @@
       const f = el('div', { className: 'f' }, ...FIELDS.map(([k, label, hint]) => {
         const i = el(k === 'notes' ? 'textarea' : 'input', { value: c[k], placeholder: hint || '' });
         if (k === 'channel') i.setAttribute('list', 'channels');
-        i.oninput = () => { c[k] = i.value; };
+        // En las ya guardadas se señala lo que falta por rellenar
+        const mark = () => i.classList.toggle('miss', !c.isNew && k in GAPS && !c[k].trim());
+        i.oninput = () => { c[k] = i.value; mark(); }; mark();
         return el('label', { className: k === 'tags' || k === 'notes' ? 'wide' : '' }, label, i);
       }));
       const drop = el('button', { type: 'button', className: 'btn', textContent: c.isNew ? 'Descartar' : 'Cerrar sin guardar' });
@@ -163,19 +165,43 @@
   };
 
   /* ---------- Biblioteca ---------- */
+  // Datos que debería tener toda ficha; las notas son opcionales y no cuentan
+  const GAPS = { title: 'Sin título', author: 'Sin autor', source: 'Sin enlace', channel: 'Sin canal', tags: 'Sin etiquetas' }, BATCH = 10;
+  let gap = '';   // '' todas, 'any' incompletas o el nombre del dato que falta
+  const lacks = (r, k) => k === 'any' ? Object.keys(GAPS).some((g) => lacks(r, g)) : !k || !r[k]?.length;
+  const isOpen = (r) => queue.some((c) => c.id === r.id);
+  const toCard = (r) => ({ ...r, isNew: false, tags: r.tags.join(', '), cover: r.images[0].src, images: r.images.map((m) => ({ ...m })) });
+  function drawLib() {
+    const options = [['', 'Todas'], ['any', 'Incompletas'], ...Object.entries(GAPS)].map(([k, label]) => [k, label, refs.filter((r) => lacks(r, k)).length]);
+    if (gap && !options.some(([k, , n]) => k === gap && n)) gap = '';   // ya no queda ninguna así
+    $('filter').hidden = !refs.length;
+    $('gaps').replaceChildren(...options.filter(([k, , n]) => !k || n).map(([k, label, n]) => {
+      const b = el('button', { type: 'button', className: 'btn', textContent: `${label} (${n})` });
+      b.setAttribute('aria-pressed', gap === k);
+      b.onclick = () => { gap = k; drawLib(); $('gaps').querySelector('[aria-pressed=true]').focus(); };
+      return b;
+    }));
+    const some = refs.filter((r) => lacks(r, gap));
+    $('next').hidden = !gap; $('next').textContent = some.length > 1 ? `Rellenar ${Math.min(BATCH, some.length)} seguidas` : 'Rellenar';
+    $('lib').replaceChildren(...some.map((r) => {
+      const b = el('button', { type: 'button', title: `Editar ${r.title || 'sin título'}` }, el('img', { src: r.thumb, alt: r.title || 'Sin título', loading: 'lazy' }));
+      b.onclick = () => { if (!isOpen(r)) queue.unshift(toCard(r)); draw(); say(summary()); scrollTo(0, 0); };
+      return b;
+    }));
+  }
+  $('next').onclick = () => {
+    const more = refs.filter((r) => lacks(r, gap) && !isOpen(r)).slice(0, BATCH);
+    queue.push(...more.map(toCard)); draw();
+    say(more.length ? summary() : 'Ya están todas abiertas aquí arriba.');
+    const first = more.length && $('queue').children[queue.length - more.length];
+    if (first) { first.scrollIntoView(); (first.querySelector('.miss') || first.querySelector('input')).focus({ preventScroll: true }); } else scrollTo(0, 0);
+  };
   async function load() {
     try { const r = await fetch('data/referencias.json', { cache: 'no-store' }); if (!r.ok) throw 0; refs = (await r.json()).referencias; }
     catch { return say('No se pudo leer la biblioteca. Abre el editor con editor.bat.'); }
     refs.sort((a, b) => b.date.localeCompare(a.date));
     $('lib-title').textContent = refs.length ? `Guardadas (${refs.length})` : 'Aún no has guardado ninguna';
-    $('lib').replaceChildren(...refs.map((r) => {
-      const b = el('button', { type: 'button', title: `Editar ${r.title || 'sin título'}` }, el('img', { src: r.thumb, alt: r.title || 'Sin título', loading: 'lazy' }));
-      b.onclick = () => {
-        if (!queue.some((c) => c.id === r.id)) queue.unshift({ ...r, isNew: false, tags: r.tags.join(', '), cover: r.images[0].src, images: r.images.map((m) => ({ ...m })) });
-        draw(); say(summary()); scrollTo(0, 0);
-      };
-      return b;
-    }));
+    drawLib();
     $('channels').replaceChildren(...[...new Set([...CHANNELS, ...refs.map((r) => r.channel).filter(Boolean)])].sort((a, b) => a.localeCompare(b, 'es')).map((c) => el('option', { value: c })));
     checkPublish();
   }
