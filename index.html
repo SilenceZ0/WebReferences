@@ -29,6 +29,7 @@
       <button type="button" data-sort="azar">Al azar</button>
       <button type="button" id="tab-build">BUiLD</button>
       <button type="button" id="tab-board">BOARD</button>
+      <button type="button" id="tab-tools">T00Ls</button>
     </div>
     <div class="colors" id="colors" role="group" aria-label="Filtrar por color"></div>
     <div class="toggles" id="toggles">
@@ -107,6 +108,14 @@
       </div>
     </div>
   </section>
+  <section class="tl" id="tools-page" aria-label="T00Ls" hidden>
+    <p class="tl-intro">Programas para cada fase de tu proyecto. Elige en qué fase estás o recórrelas en orden.</p>
+    <div class="tl-phases" id="tl-phases" role="group" aria-label="Fase del proyecto"></div>
+    <div class="tl-row"><div class="tl-filters" id="tl-filters" role="group" aria-label="Filtros"></div><button type="button" id="tl-reset" class="tl-link" hidden>Quitar filtros</button><p id="tl-count" aria-live="polite"></p></div>
+    <div id="tl-list"></div>
+    <div class="empty" id="tl-none" hidden><p>Ningún programa cumple todo eso.</p><button type="button" id="tl-reset2">Quitar filtros</button></div>
+    <p class="tl-note">Datos de diciembre de 2026. Precios y condiciones cambian: confírmalos en la web oficial. El nivel y los consejos son orientativos.</p>
+  </section>
   <div class="wall" id="wall"></div>
   <div id="more"></div>
   <section class="empty" id="empty" hidden><h1></h1><p></p><button type="button" id="clear">Quitar filtros</button></section>
@@ -133,6 +142,14 @@
     <select id="p-channel" aria-label="Canal"><option value="">Todos los canales</option></select>
   </div>
   <div class="p-scroll"><div class="p-wall" id="p-wall"></div></div>
+</dialog>
+
+<dialog id="tool" aria-labelledby="tl-name">
+  <div class="p-head">
+    <h2 id="tl-name"></h2>
+    <button type="button" id="tl-close" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="tl-body"></div>
 </dialog>
 
 <dialog id="view" aria-labelledby="v-title">
@@ -164,6 +181,7 @@
 </dialog>
 <script src="colores.js"></script>
 <script src="board.js"></script>
+<script src="tools.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

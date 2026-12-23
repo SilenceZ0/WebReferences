@@ -30,7 +30,10 @@
     const s = p.toString();
     return s ? '?' + s : location.pathname;
   }
-  function go(changes, replace) { history[replace ? 'replaceState' : 'pushState'](null, '', urlWith(changes)); render(); }
+  function go(changes, replace) {
+    if ('ver' in changes && changes.ver !== 'tools') changes = { ...changes, t: '', f: '', fase: '' };   // filtros propios de T00Ls
+    history[replace ? 'replaceState' : 'pushState'](null, '', urlWith(changes)); render();
+  }
   addEventListener('popstate', () => render());
   const plain = (e) => !(e.ctrlKey || e.metaKey || e.shiftKey || e.button);
 
@@ -38,7 +41,7 @@
   let lastKey = null;
   function render() {
     if (!loaded) return;
-    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), ver = get('ver'), build = ver === 'build', board = ver === 'board', tags = picked();
+    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), ver = get('ver'), build = ver === 'build', board = ver === 'board', tools = ver === 'tools', tags = picked();
     if ($('q').value.trim() !== q) $('q').value = q;
     const key = [canal, q, color, orden, ver, tags].join('\n');
     if (key !== lastKey) {
@@ -48,19 +51,20 @@
       if (orden === 'azar') shown.sort((a, b) => shuffle.get(a.id) - shuffle.get(b.id));
       for (const b of $('channels').children) b.setAttribute('aria-pressed', b.dataset.c === canal);
       for (const b of $('colors').children) b.setAttribute('aria-pressed', b.dataset.c === color);
-      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && !board && b.dataset.sort === orden);
-      $('tab-build').setAttribute('aria-pressed', build); $('tab-board').setAttribute('aria-pressed', board);
+      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && !board && !tools && b.dataset.sort === orden);
+      $('tab-build').setAttribute('aria-pressed', build); $('tab-board').setAttribute('aria-pressed', board); $('tab-tools').setAttribute('aria-pressed', tools);
       $('build').hidden = $('b-btns').hidden = !build;
       if ($('picker').open) $('picker').close();
       Board.show(board, { refs, pick: openPicker, open: (id) => go({ r: id }) });
-      for (const id of ['channels', 'colors', 'count', 'wall', 'more', 'toggles']) $(id).hidden = build || board;
-      drawTags(tags, build || board);
+      for (const id of ['channels', 'colors', 'count', 'wall', 'more', 'toggles']) $(id).hidden = build || board || tools;
+      drawTags(tags, build || board || tools);
       $('count').textContent = shown.length === 1 ? '1 referencia' : `${shown.length} referencias`;
       $('wall').textContent = ''; drawn = 0; draw();
-      const none = !shown.length && !((build || board) && refs.length);
+      const none = !shown.length && !((build || board || tools) && refs.length);
       $('empty').hidden = !none; $('tools').hidden = !refs.length; $('clear').hidden = !refs.length;
       if (none) message(refs.length ? ['Nada con esos filtros', 'Prueba con otra palabra, color, canal o etiqueta.'] : ['El muro está vacío', 'Las referencias aparecerán aquí en cuanto se publique la primera.']);
     }
+    Tools.show(tools, { refs, get, go, url: urlWith, plain, norm, tile });
     renderView(refs.find((r) => r.id === get('r')));
   }
   function message([t, p]) { $('empty').hidden = false; $('empty').querySelector('h1').textContent = t; $('empty').querySelector('p').textContent = p; }
@@ -200,6 +204,7 @@
   addEventListener('keydown', (e) => { if (view.open && !e.altKey && !e.ctrlKey && !e.metaKey) { if (z) return zoomKey(e); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); } });
 
   /* ---------- BUiLD: herramientas para artistas ---------- */
+  $('tab-tools').onclick = () => go({ ver: 'tools', q: '', canal: '', color: '', orden: '', tags: '', t: '', f: '', fase: '' });
   $('tab-board').onclick = () => go({ ver: 'board', q: '', canal: '', color: '', orden: '', tags: '' });
   $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '', tags: '' });
   // Baraja: no repite ninguna referencia hasta que han salido todas
