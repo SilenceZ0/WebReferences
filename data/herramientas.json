@@ -1,0 +1,885 @@
+{
+  "comprobado": "2026-12",
+  "fases": [
+    {
+      "id": "ideas",
+      "nombre": "Referencias e ideas",
+      "texto": "Reunir imágenes y decidir qué vas a hacer"
+    },
+    {
+      "id": "concept",
+      "nombre": "Concept 2D",
+      "texto": "Bocetar, pintar y definir el diseño"
+    },
+    {
+      "id": "modelado",
+      "nombre": "Modelado 3D",
+      "texto": "Construir la forma, sobre todo objetos duros"
+    },
+    {
+      "id": "escultura",
+      "nombre": "Escultura",
+      "texto": "Formas orgánicas y detalle fino"
+    },
+    {
+      "id": "reto",
+      "nombre": "Retopología y UVs",
+      "texto": "Malla limpia y desplegada, lista para texturizar"
+    },
+    {
+      "id": "texturas",
+      "nombre": "Texturas y materiales",
+      "texto": "Dar color, desgaste y superficie"
+    },
+    {
+      "id": "render",
+      "nombre": "Render",
+      "texto": "Luz, cámara e imagen final"
+    },
+    {
+      "id": "motor",
+      "nombre": "Motor y tiempo real",
+      "texto": "Llevarlo a un juego o a una escena interactiva"
+    }
+  ],
+  "herramientas": [
+    {
+      "id": "pureref",
+      "nombre": "PureRef",
+      "sigla": "PR",
+      "color": "#5b6f8f",
+      "pago": [
+        "condiciones"
+      ],
+      "precio": "Uso personal: eliges cuánto pagar. Uso comercial: licencia de pago.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.pureref.com/",
+      "aprende": "https://www.pureref.com/handbook/",
+      "usos": {
+        "ideas": "Tener todas tus referencias en un lienzo, siempre a la vista mientras trabajas."
+      },
+      "bien": [
+        "Ligero y rápido, incluso con muchas imágenes",
+        "Puede quedarse encima de los demás programas"
+      ],
+      "mal": [
+        "Solo organiza: no sirve para pintar",
+        "No tiene versión para tableta"
+      ],
+      "alternativas": []
+    },
+    {
+      "id": "photoshop",
+      "nombre": "Photoshop",
+      "sigla": "Ph",
+      "color": "#2f6fb5",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Adobe.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "ipad"
+      ],
+      "web": "https://www.adobe.com/products/photoshop.html",
+      "aprende": "https://helpx.adobe.com/photoshop/tutorials.html",
+      "usos": {
+        "concept": "Pintar, hacer fotobashing y retocar. El más pedido en estudios.",
+        "render": "Dar el retoque final a un render: color, contraste y ambiente.",
+        "texturas": "Preparar y corregir imágenes para tus texturas."
+      },
+      "bien": [
+        "Mezclar fotos, pintura y ajustes de color",
+        "Muchísimos pinceles y tutoriales"
+      ],
+      "mal": [
+        "No se puede comprar, solo suscribirse",
+        "Tantas opciones que abruma al empezar"
+      ],
+      "alternativas": [
+        "krita",
+        "clip"
+      ]
+    },
+    {
+      "id": "krita",
+      "nombre": "Krita",
+      "sigla": "Kr",
+      "color": "#b0498f",
+      "pago": [
+        "gratis"
+      ],
+      "precio": "Gratis y de código abierto.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux",
+        "android"
+      ],
+      "web": "https://krita.org/",
+      "aprende": "https://docs.krita.org/en/user_manual/getting_started.html",
+      "usos": {
+        "concept": "Bocetar y pintar en digital sin gastar nada.",
+        "texturas": "Pintar texturas a mano, también repetibles sin costuras."
+      },
+      "bien": [
+        "Pinceles muy completos de serie",
+        "Modo para pintar patrones que se repiten"
+      ],
+      "mal": [
+        "Peor que Photoshop para retocar fotos",
+        "No está para iPad"
+      ],
+      "alternativas": [
+        "photoshop",
+        "clip"
+      ]
+    },
+    {
+      "id": "procreate",
+      "nombre": "Procreate",
+      "sigla": "Pc",
+      "color": "#7a4fc0",
+      "pago": [
+        "unico"
+      ],
+      "precio": "Pago único en la App Store.",
+      "nivel": 1,
+      "sistemas": [
+        "ipad"
+      ],
+      "web": "https://procreate.com/procreate",
+      "aprende": "https://help.procreate.com/procreate/handbook",
+      "usos": {
+        "concept": "Bocetar y pintar en el iPad, con el lápiz y sin complicaciones."
+      },
+      "bien": [
+        "Se aprende en una tarde",
+        "Ideal para dibujar fuera de casa"
+      ],
+      "mal": [
+        "Solo existe para iPad",
+        "Limita las capas según el tamaño del lienzo"
+      ],
+      "alternativas": [
+        "krita",
+        "clip"
+      ]
+    },
+    {
+      "id": "clip",
+      "nombre": "Clip Studio Paint",
+      "sigla": "CS",
+      "color": "#4a8d8a",
+      "pago": [
+        "unico",
+        "suscripcion"
+      ],
+      "precio": "Pago único en Windows y Mac, o suscripción. Las versiones nuevas se pagan aparte.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "ipad",
+        "android"
+      ],
+      "web": "https://www.clipstudio.net/en/",
+      "aprende": "https://tips.clip-studio.com/en-us",
+      "usos": {
+        "concept": "Ilustrar personajes con línea limpia, y hacer cómic o manga."
+      },
+      "bien": [
+        "Línea muy cuidada y fácil de corregir",
+        "Maniquíes 3D para apoyar las poses"
+      ],
+      "mal": [
+        "Flojo para retocar fotos",
+        "La licencia de pago único no incluye todas las novedades"
+      ],
+      "alternativas": [
+        "krita",
+        "photoshop"
+      ]
+    },
+    {
+      "id": "blender",
+      "nombre": "Blender",
+      "sigla": "Bl",
+      "color": "#d9772b",
+      "pago": [
+        "gratis"
+      ],
+      "precio": "Gratis y de código abierto, también para uso comercial.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.blender.org/",
+      "aprende": "https://studio.blender.org/training/",
+      "usos": {
+        "modelado": "Modelar casi cualquier cosa. El mejor punto de partida en 3D.",
+        "concept": "Montar una base 3D rápida y pintar encima.",
+        "escultura": "Esculpir sin cambiar de programa.",
+        "reto": "Rehacer la malla y desplegar las UVs con lo que ya trae.",
+        "texturas": "Crear materiales por nodos y pintar sobre el modelo.",
+        "render": "Renderizar con Cycles (realista) o EEVEE (en tiempo real)."
+      },
+      "bien": [
+        "Cubre todo el proceso en un solo programa",
+        "Comunidad enorme y tutoriales de todo"
+      ],
+      "mal": [
+        "Se resiente antes que ZBrush con millones de polígonos",
+        "Algunos estudios trabajan con Maya o 3ds Max"
+      ],
+      "alternativas": [
+        "maya",
+        "max"
+      ]
+    },
+    {
+      "id": "maya",
+      "nombre": "Maya",
+      "sigla": "Ma",
+      "color": "#2f8f86",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Autodesk. Gratis para estudiantes que cumplan los requisitos.",
+      "nivel": 3,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.autodesk.com/products/maya/overview",
+      "aprende": "https://help.autodesk.com/view/MAYAUL/2027/ENU/",
+      "usos": {
+        "modelado": "Modelar y animar personajes en cine, series y videojuegos.",
+        "reto": "Retopología con Quad Draw y un editor de UVs muy completo."
+      },
+      "bien": [
+        "Animación y rigging de personajes",
+        "Muy habitual en estudios grandes"
+      ],
+      "mal": [
+        "Caro si trabajas por tu cuenta",
+        "Cuesta aprenderlo sin guía"
+      ],
+      "alternativas": [
+        "blender",
+        "max"
+      ]
+    },
+    {
+      "id": "max",
+      "nombre": "3ds Max",
+      "sigla": "3M",
+      "color": "#3f7fa8",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Autodesk. Gratis para estudiantes que cumplan los requisitos.",
+      "nivel": 3,
+      "sistemas": [
+        "windows"
+      ],
+      "web": "https://www.autodesk.com/products/3ds-max/overview",
+      "aprende": "https://help.autodesk.com/view/3DSMAX/2027/ENU/",
+      "usos": {
+        "modelado": "Modelar arquitectura, props y escenarios con modificadores que puedes cambiar después."
+      },
+      "bien": [
+        "Modificadores flexibles para hard surface",
+        "Muy usado en arquitectura y videojuegos"
+      ],
+      "mal": [
+        "Solo funciona en Windows",
+        "Menos cómodo que Maya para animar personajes"
+      ],
+      "alternativas": [
+        "blender",
+        "maya"
+      ]
+    },
+    {
+      "id": "plasticity",
+      "nombre": "Plasticity",
+      "sigla": "Pl",
+      "color": "#8a6bd1",
+      "pago": [
+        "unico"
+      ],
+      "precio": "Pago único, con un año de actualizaciones. Prueba de 30 días.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.plasticity.xyz/",
+      "aprende": "https://doc.plasticity.xyz/",
+      "usos": {
+        "modelado": "Hard surface con cortes y biseles limpios: armas, robots y vehículos.",
+        "concept": "Probar formas de un diseño mecánico muy deprisa."
+      },
+      "bien": [
+        "Biseles y cortes difíciles sin pelear con la malla",
+        "Conexión directa con Blender"
+      ],
+      "mal": [
+        "No sirve para formas orgánicas",
+        "Para videojuegos suele tocar rehacer la malla"
+      ],
+      "alternativas": [
+        "blender",
+        "max"
+      ]
+    },
+    {
+      "id": "houdini",
+      "nombre": "Houdini",
+      "sigla": "Ho",
+      "color": "#d4553a",
+      "pago": [
+        "suscripcion",
+        "unico"
+      ],
+      "precio": "Varias licencias de pago. Apprentice es gratis, pero solo para uso no comercial.",
+      "nivel": 3,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.sidefx.com/products/houdini/",
+      "aprende": "https://www.sidefx.com/learn/",
+      "usos": {
+        "modelado": "Crear por reglas: ciudades, terrenos o variantes de una misma pieza.",
+        "render": "Simular y renderizar fuego, humo, agua y destrucción."
+      },
+      "bien": [
+        "Efectos y simulaciones",
+        "Cambias un dato y se rehace todo"
+      ],
+      "mal": [
+        "El más difícil de esta lista",
+        "Excesivo para modelar un objeto suelto"
+      ],
+      "alternativas": [
+        "blender"
+      ]
+    },
+    {
+      "id": "zbrush",
+      "nombre": "ZBrush",
+      "sigla": "ZB",
+      "color": "#b5483f",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Maxon.",
+      "nivel": 3,
+      "sistemas": [
+        "windows",
+        "mac",
+        "ipad"
+      ],
+      "web": "https://www.maxon.net/en/zbrush",
+      "aprende": "https://help.maxon.net/zbr/en-us/",
+      "usos": {
+        "escultura": "Esculpir con muchísimo detalle: poros, arrugas y escamas.",
+        "reto": "Reducir la malla y rehacerla sola con ZRemesher."
+      },
+      "bien": [
+        "Mueve millones de polígonos con soltura",
+        "Referencia en personajes y criaturas"
+      ],
+      "mal": [
+        "Interfaz distinta a todo lo demás",
+        "Solo por suscripción"
+      ],
+      "alternativas": [
+        "blender",
+        "nomad"
+      ]
+    },
+    {
+      "id": "nomad",
+      "nombre": "Nomad Sculpt",
+      "sigla": "No",
+      "color": "#4f8a55",
+      "pago": [
+        "unico"
+      ],
+      "precio": "Pago único. Ordenador y móvil se compran por separado.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac",
+        "ipad",
+        "android"
+      ],
+      "web": "https://nomadsculpt.com/",
+      "aprende": "https://nomadsculpt.com/manual/",
+      "usos": {
+        "escultura": "Esculpir en la tableta, con el dedo o el lápiz.",
+        "concept": "Bocetar criaturas y personajes directamente en 3D."
+      },
+      "bien": [
+        "La forma más sencilla de empezar a esculpir",
+        "Pinta y renderiza en la misma app"
+      ],
+      "mal": [
+        "Menos detalle que ZBrush",
+        "Se queda corto en proyectos grandes"
+      ],
+      "alternativas": [
+        "blender",
+        "zbrush"
+      ]
+    },
+    {
+      "id": "rizom",
+      "nombre": "RizomUV",
+      "sigla": "RU",
+      "color": "#3d78c2",
+      "pago": [
+        "unico",
+        "suscripcion"
+      ],
+      "precio": "Compra o suscripción. Precio reducido para artistas independientes.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.rizomuv.com/",
+      "aprende": "https://www.rizomuv.com/",
+      "usos": {
+        "reto": "Desplegar y empaquetar UVs, incluso en modelos complicados."
+      },
+      "bien": [
+        "Aprovecha muy bien el espacio de la textura",
+        "Mucho más rápido que hacerlo a mano"
+      ],
+      "mal": [
+        "Solo hace UVs",
+        "Para modelos sencillos basta con Blender"
+      ],
+      "alternativas": [
+        "blender"
+      ]
+    },
+    {
+      "id": "topogun",
+      "nombre": "TopoGun",
+      "sigla": "TG",
+      "color": "#8c7a3a",
+      "pago": [
+        "unico"
+      ],
+      "precio": "Pago único.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac"
+      ],
+      "web": "https://www.topogun.com/",
+      "aprende": "https://www.topogun.com/",
+      "usos": {
+        "reto": "Dibujar una malla limpia encima de una escultura pesada."
+      },
+      "bien": [
+        "Pensado solo para retopología, y se nota",
+        "Aguanta esculturas muy pesadas"
+      ],
+      "mal": [
+        "No hace nada más",
+        "Se actualiza poco"
+      ],
+      "alternativas": [
+        "instant",
+        "blender"
+      ]
+    },
+    {
+      "id": "instant",
+      "nombre": "Instant Meshes",
+      "sigla": "IM",
+      "color": "#6a7f3c",
+      "pago": [
+        "gratis"
+      ],
+      "precio": "Gratis y de código abierto.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://github.com/wjakob/instant-meshes",
+      "aprende": "https://github.com/wjakob/instant-meshes",
+      "usos": {
+        "reto": "Convertir una escultura en una malla ordenada en segundos."
+      },
+      "bien": [
+        "Automático: casi no hay que aprender",
+        "Bueno para rocas, props y fondos"
+      ],
+      "mal": [
+        "Poco control: no vale para caras que se animan",
+        "Proyecto antiguo, sin apenas cambios"
+      ],
+      "alternativas": [
+        "blender",
+        "topogun"
+      ]
+    },
+    {
+      "id": "painter",
+      "nombre": "Substance 3D Painter",
+      "sigla": "SP",
+      "color": "#4d9a4f",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Adobe. En Steam se vende aparte, con otras condiciones.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.adobe.com/products/substance3d/apps/painter.html",
+      "aprende": "https://helpx.adobe.com/substance-3d-painter/home.html",
+      "usos": {
+        "texturas": "Pintar texturas sobre el modelo, con óxido, arañazos y suciedad automáticos."
+      },
+      "bien": [
+        "Desgaste realista en pocos clics",
+        "Lo piden en casi todos los estudios de videojuegos"
+      ],
+      "mal": [
+        "Necesita un modelo con las UVs hechas",
+        "Pide un equipo con buena gráfica"
+      ],
+      "alternativas": [
+        "armor",
+        "blender"
+      ]
+    },
+    {
+      "id": "designer",
+      "nombre": "Substance 3D Designer",
+      "sigla": "SD",
+      "color": "#3f8a6b",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Adobe. En Steam se vende aparte, con otras condiciones.",
+      "nivel": 3,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.adobe.com/products/substance3d/apps/designer.html",
+      "aprende": "https://helpx.adobe.com/substance-3d-designer/home.html",
+      "usos": {
+        "texturas": "Crear materiales desde cero con nodos: ladrillo, tela, metal o terreno."
+      },
+      "bien": [
+        "Un material, infinitas variantes",
+        "Texturas que se repiten sin costuras"
+      ],
+      "mal": [
+        "Cuesta entender los nodos al principio",
+        "No pinta sobre el modelo: para eso, Painter"
+      ],
+      "alternativas": [
+        "matmaker",
+        "blender"
+      ]
+    },
+    {
+      "id": "armor",
+      "nombre": "ArmorPaint",
+      "sigla": "AP",
+      "color": "#8f5a3c",
+      "pago": [
+        "unico"
+      ],
+      "precio": "Pago único para descargarlo listo. El código es abierto.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux",
+        "ipad",
+        "android"
+      ],
+      "web": "https://armorpaint.org/",
+      "aprende": "https://armorpaint.org/manual",
+      "usos": {
+        "texturas": "Pintar texturas sobre el modelo, como en Painter pero mucho más barato."
+      },
+      "bien": [
+        "Muy ligero, no hay que instalarlo",
+        "Materiales por nodos"
+      ],
+      "mal": [
+        "Menos materiales y tutoriales que Painter",
+        "Menos pulido"
+      ],
+      "alternativas": [
+        "blender",
+        "painter"
+      ]
+    },
+    {
+      "id": "matmaker",
+      "nombre": "Material Maker",
+      "sigla": "MM",
+      "color": "#a3543e",
+      "pago": [
+        "gratis"
+      ],
+      "precio": "Gratis y de código abierto.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.materialmaker.org/",
+      "aprende": "https://rodzill4.github.io/material-maker/doc/",
+      "usos": {
+        "texturas": "Crear materiales por nodos sin pagar. La alternativa libre a Designer."
+      },
+      "bien": [
+        "Perfecto para aprender a crear materiales",
+        "Exporta a Blender, Unity, Unreal y Godot"
+      ],
+      "mal": [
+        "Menos nodos y ejemplos que Designer",
+        "Comunidad pequeña"
+      ],
+      "alternativas": [
+        "designer",
+        "blender"
+      ]
+    },
+    {
+      "id": "marmoset",
+      "nombre": "Marmoset Toolbag",
+      "sigla": "MT",
+      "color": "#a8434f",
+      "pago": [
+        "unico",
+        "suscripcion"
+      ],
+      "precio": "Pago único o suscripción.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac"
+      ],
+      "web": "https://marmoset.co/toolbag/",
+      "aprende": "https://marmoset.co/toolbag/learn/",
+      "usos": {
+        "render": "Presentar tus modelos para el portfolio, con resultado inmediato.",
+        "texturas": "Hacer bakes y pintar texturas en la misma escena."
+      },
+      "bien": [
+        "Buenas imágenes en minutos",
+        "Visor 3D para enseñar el modelo en la web"
+      ],
+      "mal": [
+        "No modela ni anima personajes",
+        "No está en Linux"
+      ],
+      "alternativas": [
+        "blender",
+        "keyshot"
+      ]
+    },
+    {
+      "id": "keyshot",
+      "nombre": "KeyShot",
+      "sigla": "KS",
+      "color": "#c2912f",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac"
+      ],
+      "web": "https://www.keyshot.com/",
+      "aprende": "https://manual.keyshot.com/",
+      "usos": {
+        "render": "Renderizar producto y hard surface arrastrando materiales."
+      },
+      "bien": [
+        "Muy fácil: arrastrar, soltar y listo",
+        "Metales, plásticos y vidrios creíbles"
+      ],
+      "mal": [
+        "Caro para un artista por su cuenta",
+        "Pensado para producto más que para escenas"
+      ],
+      "alternativas": [
+        "blender",
+        "marmoset"
+      ]
+    },
+    {
+      "id": "vray",
+      "nombre": "V-Ray",
+      "sigla": "VR",
+      "color": "#4b6fa5",
+      "pago": [
+        "suscripcion"
+      ],
+      "precio": "Suscripción de Chaos. Prueba de 30 días.",
+      "nivel": 3,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.chaos.com/vray",
+      "aprende": "https://docs.chaos.com/",
+      "usos": {
+        "render": "Render fotorrealista dentro de Maya, 3ds Max, Blender y otros."
+      },
+      "bien": [
+        "Realismo muy alto, sobre todo en interiores",
+        "Muy usado en arquitectura"
+      ],
+      "mal": [
+        "No funciona solo: necesita otro programa",
+        "Hay muchos ajustes que aprender"
+      ],
+      "alternativas": [
+        "blender",
+        "keyshot"
+      ]
+    },
+    {
+      "id": "unreal",
+      "nombre": "Unreal Engine",
+      "sigla": "UE",
+      "color": "#5a6472",
+      "pago": [
+        "condiciones"
+      ],
+      "precio": "Gratis para empezar. Los juegos pagan un 5 % a partir de 1 millón de dólares de ingresos.",
+      "nivel": 3,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://www.unrealengine.com/",
+      "aprende": "https://dev.epicgames.com/community/unreal-engine/learning",
+      "usos": {
+        "motor": "Entornos y juegos de aspecto realista.",
+        "render": "Vídeos y escenas con luz realista en tiempo real."
+      },
+      "bien": [
+        "Luz y geometría muy detalladas de serie",
+        "Programación visual, sin escribir código"
+      ],
+      "mal": [
+        "Exige un equipo potente",
+        "Proyectos muy pesados"
+      ],
+      "alternativas": [
+        "godot",
+        "unity"
+      ]
+    },
+    {
+      "id": "unity",
+      "nombre": "Unity",
+      "sigla": "Un",
+      "color": "#6d6d78",
+      "pago": [
+        "condiciones"
+      ],
+      "precio": "Personal es gratis hasta 200.000 $ de ingresos o financiación al año. Después, suscripción.",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://unity.com/",
+      "aprende": "https://learn.unity.com/",
+      "usos": {
+        "motor": "Juegos para móvil, realidad virtual, 2D y 3D."
+      },
+      "bien": [
+        "Funciona en casi cualquier plataforma",
+        "Muchos cursos oficiales gratuitos"
+      ],
+      "mal": [
+        "Para que se vea realista hay que trabajarlo",
+        "Hay que programar en C#"
+      ],
+      "alternativas": [
+        "godot",
+        "unreal"
+      ]
+    },
+    {
+      "id": "godot",
+      "nombre": "Godot",
+      "sigla": "Go",
+      "color": "#3f7fb5",
+      "pago": [
+        "gratis"
+      ],
+      "precio": "Gratis y de código abierto, sin comisiones.",
+      "nivel": 1,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux",
+        "android"
+      ],
+      "web": "https://godotengine.org/",
+      "aprende": "https://docs.godotengine.org/en/stable/getting_started/introduction/index.html",
+      "usos": {
+        "motor": "Aprender a hacer juegos y crear proyectos 2D o 3D sencillos."
+      },
+      "bien": [
+        "Se descarga y arranca en segundos",
+        "Excelente en 2D"
+      ],
+      "mal": [
+        "Por detrás de Unreal en 3D realista",
+        "Menos recursos listos para usar"
+      ],
+      "alternativas": [
+        "unity",
+        "unreal"
+      ]
+    }
+  ]
+}
