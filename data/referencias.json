@@ -3287,6 +3287,102 @@
           "h": 675
         }
       ]
+    },
+    {
+      "id": "aef6439b",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Entornos",
+      "tags": [
+        "enviroments",
+        "reality",
+        "reference"
+      ],
+      "notes": "",
+      "date": "2026-12-23T12:23:24.065Z",
+      "colors": [
+        "#534116",
+        "#919186",
+        "#030309",
+        "#342306",
+        "#69655d",
+        "#ab6b4f",
+        "#cbcbc3",
+        "#715a2e"
+      ],
+      "thumb": "imagenes/aef6439b/mini-fdc76f8b.webp",
+      "images": [
+        {
+          "src": "imagenes/aef6439b/a1812b4d.webp",
+          "w": 600,
+          "h": 400
+        }
+      ]
+    },
+    {
+      "id": "c2ec5c01",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Entornos",
+      "tags": [
+        "enviroments",
+        "reality",
+        "reference"
+      ],
+      "notes": "",
+      "date": "2026-12-23T12:23:24.079Z",
+      "colors": [
+        "#425b06",
+        "#7c6a3d",
+        "#435a4e",
+        "#233c04",
+        "#dcc482",
+        "#03030a",
+        "#5b4b1b",
+        "#43331b"
+      ],
+      "thumb": "imagenes/c2ec5c01/mini-25af33fa.webp",
+      "images": [
+        {
+          "src": "imagenes/c2ec5c01/1f55d879.webp",
+          "w": 540,
+          "h": 721
+        }
+      ]
+    },
+    {
+      "id": "61356a2e",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Entornos",
+      "tags": [
+        "enviroments",
+        "reality",
+        "reference"
+      ],
+      "notes": "",
+      "date": "2026-12-23T12:23:24.100Z",
+      "colors": [
+        "#f5f3f8",
+        "#7b8c4c",
+        "#1e2b2a",
+        "#495e3c",
+        "#aab575",
+        "#72736d",
+        "#374a49",
+        "#999d7c"
+      ],
+      "thumb": "imagenes/61356a2e/mini-c118e1a4.webp",
+      "images": [
+        {
+          "src": "imagenes/61356a2e/86bf95bb.webp",
+          "w": 415,
+          "h": 567
+        }
+      ]
     }
   ]
 }
