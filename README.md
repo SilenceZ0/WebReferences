@@ -19,5 +19,7 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 | `index.html`, `app.js`, `estilo.css` | Muro y ficha |
 | `data/referencias.json` | Datos de las fichas |
 | `imagenes/<id>/` | Imágenes y miniatura de cada ficha |
+| `board.js` | BOARD: tableros con imágenes. Se guardan en el navegador (IndexedDB), no en el proyecto |
+| `colores.js` | Extracción de paletas, común a la web y al editor |
 | `admin.html`, `admin.js` | Editor (solo guarda en local, con `serve.py`) |
 | `serve.py`, `editor.bat` | Servidor local y lanzador |

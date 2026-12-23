@@ -32,25 +32,6 @@
     if (!blob) throw new Error('no se pudo convertir');
     return { blob, ext: blob.type === 'image/webp' ? 'webp' : 'png' };   // Safari no codifica WebP
   }
-  function palette(img) {
-    const k = 72 / Math.max(img.width, img.height), w = Math.max(1, Math.round(img.width * k)), h = Math.max(1, Math.round(img.height * k));
-    const d = canvas(img, w, h).getContext('2d').getImageData(0, 0, w, h).data, bins = new Map();
-    let total = 0;
-    for (let i = 0; i < d.length; i += 4) {
-      if (d[i + 3] < 128) continue;
-      total++;
-      const key = (d[i] >> 5) << 6 | (d[i + 1] >> 5) << 3 | d[i + 2] >> 5, b = bins.get(key) || [0, 0, 0, 0];
-      b[0] += d[i]; b[1] += d[i + 1]; b[2] += d[i + 2]; b[3]++; bins.set(key, b);
-    }
-    // Los colores vivos pesan más: un acento pequeño también define la imagen
-    const all = [...bins.values()].filter((b) => b[3] > total * .008).map((b) => {
-      const c = b.slice(0, 3).map((v) => v / b[3]);
-      return { c, score: b[3] * (1 + 2 * (Math.max(...c) - Math.min(...c)) / 255) };
-    }).sort((a, b) => b.score - a.score);
-    const out = [];
-    for (const { c } of all) if (out.length < 6 && out.every((o) => Math.hypot(...o.map((v, i) => v - c[i])) > 48)) out.push(c);
-    return out.map((c) => '#' + c.map((v) => Math.round(v).toString(16).padStart(2, '0')).join(''));
-  }
   async function prepare(file) {
     const img = await createImageBitmap(file);
     const k = Math.min(1, MAX / Math.max(img.width, img.height)), w = Math.round(img.width * k), h = Math.round(img.height * k);
@@ -58,7 +39,7 @@
     const full = gif ? { blob: file, ext: 'gif' } : await encode(canvas(img, w, h), .88);
     const side = Math.min(THUMB, img.width, img.height);
     const thumb = await encode(canvas(img, side, side, true), .8);
-    const m = { w: gif ? img.width : w, h: gif ? img.height : h, full, thumb, colors: palette(img), url: URL.createObjectURL(full.blob) };
+    const m = { w: gif ? img.width : w, h: gif ? img.height : h, full, thumb, colors: Paleta.extract(img, 8).map((c) => c.hex), url: URL.createObjectURL(full.blob) };
     img.close();
     return m;
   }

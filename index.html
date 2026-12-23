@@ -28,14 +28,20 @@
       <button type="button" data-sort="">Recientes</button>
       <button type="button" data-sort="azar">Al azar</button>
       <button type="button" id="tab-build">BUiLD</button>
+      <button type="button" id="tab-board">BOARD</button>
     </div>
     <div class="colors" id="colors" role="group" aria-label="Filtrar por color"></div>
+    <div class="toggles" id="toggles">
+      <button type="button" id="t-tags" aria-controls="t-panel">Etiquetas</button>
+      <button type="button" id="t-whole" title="Ver cada imagen con su proporción real">Sin recortes</button>
+    </div>
     <p id="count" aria-live="polite"></p>
     <div class="b-btns" id="b-btns" hidden>
       <button type="button" id="b-random" title="Sacar una imagen al azar de la biblioteca">Random BUiLD</button>
       <button type="button" id="b-select" title="Elegir una imagen tuya o de la biblioteca">Select BUiLD</button>
     </div>
   </div>
+  <div class="t-panel" id="t-panel" role="group" aria-label="Filtrar por etiquetas" hidden></div>
   <section class="build" id="build" aria-label="BUiLD" hidden>
     <p id="b-hint">Pulsa Random BUiLD para sacar una imagen al azar, o Select BUiLD para elegir una tuya o de la biblioteca.</p>
     <figure id="b-pick" hidden>
@@ -63,6 +69,44 @@
       </div>
     </figure>
   </section>
+  <section class="board" id="board" aria-label="BOARD" hidden>
+    <div class="bd-bar">
+      <input id="bd-name" aria-label="Nombre del tablero" title="Cambiar el nombre" maxlength="80" autocomplete="off" spellcheck="false">
+      <details class="bd-menu" id="bd-boards"><summary>Tableros</summary><div><div id="bd-list"></div><button type="button" id="bd-new">+ Tablero nuevo</button></div></details>
+      <button type="button" id="bd-add" class="bd-main">Añadir imágenes</button>
+      <button type="button" id="bd-order" title="Juntar las imágenes sin que se pisen">Ordenar</button>
+      <button type="button" id="bd-undo" class="bd-ico" aria-label="Deshacer" title="Deshacer (Ctrl+Z)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4 12h11a5 5 0 0 1 0 10h-2"/></svg></button>
+      <button type="button" id="bd-redo" class="bd-ico" aria-label="Rehacer" title="Rehacer (Ctrl+Mayús+Z)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 7 5 5-5 5M20 12H9a5 5 0 0 0 0 10h2"/></svg></button>
+      <details class="bd-menu"><summary>Archivo</summary><div>
+        <button type="button" id="bd-png">Exportar como imagen</button>
+        <button type="button" id="bd-save">Guardar copia</button>
+        <button type="button" id="bd-open">Abrir copia</button>
+        <button type="button" id="bd-delete" class="bd-danger">Eliminar tablero</button>
+      </div></details>
+      <span id="bd-msg" role="status"></span>
+      <input type="file" id="bd-file" accept=".json,application/json" hidden>
+    </div>
+    <div class="bd-stage" id="bd-stage">
+      <div id="bd-world"></div>
+      <div id="bd-sel" hidden><i data-h="nw"></i><i data-h="ne"></i><i data-h="sw"></i><i data-h="se"></i></div>
+      <div id="bd-area" hidden></div>
+      <div class="bd-empty bd-over" id="bd-empty" hidden><p>Añade imágenes de la biblioteca, o arrastra y pega las tuyas.</p><button type="button" id="bd-add2" class="bd-main">Añadir imágenes</button><small>Arrastra el fondo para moverte y usa la rueda para el zoom. Con Mayús y arrastrar seleccionas varias.</small></div>
+      <div class="bd-acts bd-over" id="bd-acts" role="group" aria-label="Selección" hidden>
+        <span id="bd-count"></span>
+        <button type="button" id="bd-card">Ver ficha</button>
+        <button type="button" id="bd-dup" title="Ctrl+D">Duplicar</button>
+        <button type="button" id="bd-front">Al frente</button>
+        <button type="button" id="bd-back">Al fondo</button>
+        <button type="button" id="bd-del" title="Supr">Quitar</button>
+      </div>
+      <div class="bd-zoom bd-over" role="group" aria-label="Zoom">
+        <button type="button" id="bd-out" aria-label="Alejar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <output id="bd-level"></output>
+        <button type="button" id="bd-in" aria-label="Acercar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button type="button" id="bd-fit" title="Ver todo el tablero (F)">Ver todo</button>
+      </div>
+    </div>
+  </section>
   <div class="wall" id="wall"></div>
   <div id="more"></div>
   <section class="empty" id="empty" hidden><h1></h1><p></p><button type="button" id="clear">Quitar filtros</button></section>
@@ -80,7 +124,7 @@
   </div>
   <div class="p-own">
     <button type="button" id="p-own">Usar una imagen mía</button>
-    <p>También puedes arrastrarla o pegarla con Ctrl+V. No se sube a ningún sitio.</p>
+    <p id="p-note">También puedes arrastrarla o pegarla con Ctrl+V. No se sube a ningún sitio.</p>
     <input type="file" id="p-file" accept="image/*" hidden>
   </div>
   <p id="p-msg" role="status"></p>
@@ -105,7 +149,7 @@
     <p class="notes" id="v-notes"></p>
     <section id="v-pal"><h3>Paleta</h3><div class="palette"></div><p class="hint" aria-live="polite"></p></section>
     <section id="v-tags"><h3>Etiquetas</h3><div class="tags"></div></section>
-    <section id="v-rel"><h3></h3><div class="mini"></div></section>
+    <section id="v-rel"><h3>Imágenes parecidas</h3><div class="mini"></div></section>
   </aside>
   <div class="zoom" id="zoom" role="group" aria-label="Imagen ampliada" hidden>
     <img alt="" draggable="false">
@@ -118,6 +162,8 @@
     </div>
   </div>
 </dialog>
+<script src="colores.js"></script>
+<script src="board.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

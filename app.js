@@ -2,7 +2,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const COLORS = { rojo: '#c93a34', naranja: '#e0822f', amarillo: '#e6c53c', verde: '#4f9a4c', turquesa: '#3fb0a8', azul: '#3c6fc0', violeta: '#7d55b8', rosa: '#dd7fa8', marron: '#7a5236', negro: '#141414', gris: '#858585', blanco: '#f2f2f2' };
-  const PAGE = 120;
+  const PAGE = 120, { oklab, extract } = Paleta;
   let refs = [], shown = [], drawn = 0, shuffle = new Map(), loaded = false;
 
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
@@ -38,26 +38,28 @@
   let lastKey = null;
   function render() {
     if (!loaded) return;
-    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), build = get('ver') === 'build';
+    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), ver = get('ver'), build = ver === 'build', board = ver === 'board', tags = picked();
     if ($('q').value.trim() !== q) $('q').value = q;
-    const key = [canal, q, color, orden, build].join('\n');
+    const key = [canal, q, color, orden, ver, tags].join('\n');
     if (key !== lastKey) {
       lastKey = key;
       const words = norm(q).split(/\s+/).filter(Boolean);
-      shown = refs.filter((r) => (!canal || r.channel === canal) && (!color || r._colors.has(color)) && words.every((w) => r._text.includes(w)));
+      shown = refs.filter((r) => (!canal || r.channel === canal) && (!color || r._colors.has(color)) && tags.every((t) => r._tags.has(t)) && words.every((w) => r._text.includes(w)));
       if (orden === 'azar') shown.sort((a, b) => shuffle.get(a.id) - shuffle.get(b.id));
       for (const b of $('channels').children) b.setAttribute('aria-pressed', b.dataset.c === canal);
       for (const b of $('colors').children) b.setAttribute('aria-pressed', b.dataset.c === color);
-      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && b.dataset.sort === orden);
-      $('tab-build').setAttribute('aria-pressed', build);
+      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && !board && b.dataset.sort === orden);
+      $('tab-build').setAttribute('aria-pressed', build); $('tab-board').setAttribute('aria-pressed', board);
       $('build').hidden = $('b-btns').hidden = !build;
-      if (!build && $('picker').open) $('picker').close();
-      for (const id of ['channels', 'colors', 'count', 'wall', 'more']) $(id).hidden = build;
+      if ($('picker').open) $('picker').close();
+      Board.show(board, { refs, pick: openPicker, open: (id) => go({ r: id }) });
+      for (const id of ['channels', 'colors', 'count', 'wall', 'more', 'toggles']) $(id).hidden = build || board;
+      drawTags(tags, build || board);
       $('count').textContent = shown.length === 1 ? '1 referencia' : `${shown.length} referencias`;
       $('wall').textContent = ''; drawn = 0; draw();
-      const none = !shown.length && !(build && refs.length);
+      const none = !shown.length && !((build || board) && refs.length);
       $('empty').hidden = !none; $('tools').hidden = !refs.length; $('clear').hidden = !refs.length;
-      if (none) message(refs.length ? ['Nada con esos filtros', 'Prueba con otra palabra, otro color u otro canal.'] : ['El muro está vacío', 'Las referencias aparecerán aquí en cuanto se publique la primera.']);
+      if (none) message(refs.length ? ['Nada con esos filtros', 'Prueba con otra palabra, color, canal o etiqueta.'] : ['El muro está vacío', 'Las referencias aparecerán aquí en cuanto se publique la primera.']);
     }
     renderView(refs.find((r) => r.id === get('r')));
   }
@@ -72,7 +74,82 @@
     a.onclick = (e) => { if (plain(e)) { e.preventDefault(); go({ r: r.id }); } };
     return a;
   }
-  function draw() { $('wall').append(...shown.slice(drawn, drawn + PAGE).map((r) => tile(r, true))); drawn = Math.min(drawn + PAGE, shown.length); }
+  function draw() { $('wall').append(...shown.slice(drawn, drawn + PAGE).map(wallTile)); drawn = Math.min(drawn + PAGE, shown.length); layout(); }
+
+  /* Sin recortes: cada imagen con su proporción, en columnas. Se recuerda en este navegador */
+  let whole = false, wallWidth = 0;
+  try { whole = localStorage.getItem('sinRecortes') === '1'; } catch { /* bloqueado: empieza en cuadrados */ }
+  function wallTile(r) {
+    const a = tile(r, true), m = r.images[0];
+    if (whole) { a.firstChild.src = m.src; a.style.backgroundColor = r.colors[0] || ''; }   // la miniatura está recortada: hace falta la imagen
+    a._tall = m.h / m.w;
+    return a;
+  }
+  function layout() {
+    const wall = $('wall'); wall.classList.toggle('whole', whole);
+    if (!whole) { wall.style.height = ''; return; }
+    const css = getComputedStyle(wall), pad = parseFloat(css.paddingLeft), gap = parseFloat(css.columnGap) || 6, w = wall.clientWidth - pad * 2;
+    if (w <= 0) return;
+    const n = Math.max(2, Math.floor((w + gap) / (240 + gap))), size = (w - gap * (n - 1)) / n, cols = Array(n).fill(0);
+    for (const a of wall.children) {
+      const c = cols.indexOf(Math.min(...cols)), h = size * a._tall;   // siempre a la columna más corta
+      Object.assign(a.style, { left: `${pad + c * (size + gap)}px`, top: `${cols[c]}px`, width: `${size}px`, height: `${h}px` });
+      cols[c] += h + gap;
+    }
+    wall.style.height = `${Math.max(0, Math.max(...cols) - gap)}px`;
+  }
+  new ResizeObserver(() => { const w = $('wall').clientWidth; if (w !== wallWidth) { wallWidth = w; layout(); } }).observe($('wall'));
+  $('t-whole').setAttribute('aria-pressed', whole);
+  $('t-whole').onclick = () => {
+    whole = !whole; $('t-whole').setAttribute('aria-pressed', whole);
+    try { localStorage.setItem('sinRecortes', whole ? '1' : ''); } catch { /* dura hasta cerrar la página */ }
+    $('wall').replaceChildren(...shown.slice(0, drawn).map(wallTile)); layout();
+  };
+
+  /* Etiquetas: se combinan (tienen que estar todas). El número dice cuántas quedarían al añadirla */
+  let allTags = [], tagsOpen = false;   // allTags: [clave sin mayúsculas ni acentos, nombre]
+  const picked = () => get('tags').split(',').filter(Boolean);
+  function indexTags() {
+    const names = new Map();
+    for (const t of refs.flatMap((r) => r.tags)) { const k = norm(t), n = names.get(k) || new Map(); n.set(t, (n.get(t) || 0) + 1); names.set(k, n); }
+    const total = (n) => [...n.values()].reduce((a, b) => a + b, 0);
+    allTags = [...names].sort((a, b) => total(b[1]) - total(a[1]) || a[0].localeCompare(b[0], 'es')).map(([k, n]) => [k, [...n].sort((a, b) => b[1] - a[1])[0][0]]);
+    tagsOpen = picked().length > 0;
+  }
+  function drawTags(tags, build) {
+    const panel = $('t-panel');
+    $('t-tags').setAttribute('aria-expanded', tagsOpen); $('t-tags').setAttribute('aria-pressed', tagsOpen || tags.length > 0);
+    $('t-tags').textContent = tags.length ? `Etiquetas (${tags.length})` : 'Etiquetas';
+    panel.hidden = build || !tagsOpen;
+    if (panel.hidden) return;
+    const had = panel.contains(document.activeElement) && document.activeElement.dataset.t;
+    panel.replaceChildren(...allTags.map(([k, name]) => [k, name, shown.filter((r) => r._tags.has(k)).length]).filter(([k, , n]) => n || tags.includes(k)).map(([k, name, n]) => {
+      const on = tags.includes(k), b = el('button', { type: 'button' }, name, el('small', { textContent: n }));
+      b.dataset.t = k; b.setAttribute('aria-pressed', on);
+      b.onclick = () => go({ tags: (on ? tags.filter((t) => t !== k) : [...tags, k]).join(',') });
+      return b;
+    }));
+    if (tags.length) { const b = el('button', { type: 'button', className: 'none', textContent: 'Quitar todas' }); b.onclick = () => { go({ tags: '' }); $('t-tags').focus(); }; panel.append(b); }
+    if (had) [...panel.children].find((b) => b.dataset.t === had)?.focus();
+  }
+  $('t-tags').onclick = () => { tagsOpen = !tagsOpen; drawTags(picked(), false); };
+
+  /* Parecidas: mitad por colores y el resto por etiquetas (las raras cuentan más) y canal */
+  function colorGap(a, b) {
+    let sum = 0, all = 0;
+    a.forEach((p, i) => { const w = 1 / Math.sqrt(i + 1); sum += w * Math.min(...b.map((q) => Paleta.dist(p, q))); all += w; });
+    return sum / all;
+  }
+  function similar(r) {
+    const value = (t) => Math.log((refs.length + 1) / refs.filter((x) => x._tags.has(t)).length), worth = new Map(allTags.map(([k]) => [k, value(k)]));
+    const add = (ts) => ts.reduce((s, t) => s + worth.get(t), 0);
+    const score = (x) => {
+      const color = r._space.length && x._space.length ? 1 - Math.min(1, (colorGap(r._space, x._space) + colorGap(x._space, r._space)) / .3) : 0;
+      const any = add([...new Set([...r._tags, ...x._tags])]), tags = any ? add([...r._tags].filter((t) => x._tags.has(t))) / any : 0;
+      return .5 * color + .4 * tags + (r.channel && r.channel === x.channel ? .1 : 0);
+    };
+    return refs.filter((x) => x !== r).map((x) => [score(x), x]).sort((a, b) => b[0] - a[0]).slice(0, 9).map(([, x]) => x);
+  }
   const moreSeen = new IntersectionObserver((es) => { if (es[0].isIntersecting && drawn < shown.length) { draw(); moreSeen.unobserve($('more')); moreSeen.observe($('more')); } }, { rootMargin: '900px' });
 
   /* ---------- Ficha ---------- */
@@ -100,10 +177,9 @@
         return b;
       }));
       $('v-tags').hidden = !r.tags.length;
-      $('v-tags').querySelector('div').replaceChildren(...r.tags.map((t) => { const b = el('button', { type: 'button', textContent: t }); b.onclick = () => go({ r: '', ver: '', q: t, canal: '', color: '' }); return b; }));
-      const rel = refs.filter((x) => x !== r && x.channel && x.channel === r.channel).slice(0, 9);
+      $('v-tags').querySelector('div').replaceChildren(...r.tags.map((t) => { const b = el('button', { type: 'button', textContent: t }); b.onclick = () => { tagsOpen = true; go({ r: '', ver: '', q: '', canal: '', color: '', tags: norm(t) }); }; return b; }));
+      const rel = similar(r);
       $('v-rel').hidden = !rel.length;
-      $('v-rel').querySelector('h3').textContent = `Más de ${r.channel}`;
       $('v-rel').querySelector('div').replaceChildren(...rel.map((x) => tile(x)));
     }
     const i = shown.indexOf(r);
@@ -124,7 +200,8 @@
   addEventListener('keydown', (e) => { if (view.open && !e.altKey && !e.ctrlKey && !e.metaKey) { if (z) return zoomKey(e); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); } });
 
   /* ---------- BUiLD: herramientas para artistas ---------- */
-  $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '' });
+  $('tab-board').onclick = () => go({ ver: 'board', q: '', canal: '', color: '', orden: '', tags: '' });
+  $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '', tags: '' });
   // Baraja: no repite ninguna referencia hasta que han salido todas
   let deck = [], last = null;
   function deal() {
@@ -135,47 +212,6 @@
     }
     return last = deck.pop();
   }
-  // OKLab: distancias parecidas a las que percibe el ojo
-  function oklab(r, g, b) {
-    [r, g, b] = [r, g, b].map((v) => (v /= 255) <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
-    const l = Math.cbrt(.4122214708 * r + .5363325363 * g + .0514459929 * b), m = Math.cbrt(.2119034982 * r + .6806995451 * g + .1073969566 * b), s = Math.cbrt(.0883024619 * r + .2817188376 * g + .6299787005 * b);
-    return [.2104542553 * l + .793617785 * m - .0040720468 * s, 1.9779984951 * l - 2.428592205 * m + .4505937099 * s, .0259040371 * l + .7827717662 * m - .808675766 * s];
-  }
-  const dist = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2;
-  // Agrupa los colores (k-means) y de cada grupo toma el color real más cercano al centro. De claro a oscuro.
-  function extract(img, n) {
-    const k = Math.min(1, 160 / Math.max(img.naturalWidth, img.naturalHeight)), w = Math.max(1, Math.round(img.naturalWidth * k)), h = Math.max(1, Math.round(img.naturalHeight * k));
-    const x = el('canvas', { width: w, height: h }).getContext('2d', { willReadFrequently: true });
-    x.imageSmoothingQuality = 'high'; x.drawImage(img, 0, 0, w, h);
-    const d = x.getImageData(0, 0, w, h).data;
-    let pts = [];
-    for (const shift of [3, 1, 0]) {   // más detalle solo si la imagen tiene muy pocos colores
-      const bins = new Map();
-      for (let i = 0; i < d.length; i += 4) {
-        if (d[i + 3] < 128) continue;
-        const key = (d[i] >> shift) << 16 | (d[i + 1] >> shift) << 8 | d[i + 2] >> shift, b = bins.get(key) || [0, 0, 0, 0];
-        b[0] += d[i]; b[1] += d[i + 1]; b[2] += d[i + 2]; b[3]++; bins.set(key, b);
-      }
-      pts = [...bins.values()].map((b) => { const rgb = b.slice(0, 3).map((v) => Math.round(v / b[3])); return { rgb, lab: oklab(...rgb), n: b[3], near: Infinity }; });
-      if (pts.length >= n * 2) break;
-    }
-    if (!pts.length) return [];
-    // Semillas: colores abundantes y a la vez distintos de los ya elegidos, para no perder los acentos
-    const seeds = [pts.reduce((a, b) => b.n > a.n ? b : a).lab];
-    while (seeds.length < Math.min(n, pts.length)) {
-      let best = null, top = -1;
-      for (const p of pts) { p.near = Math.min(p.near, dist(p.lab, seeds.at(-1))); const s = p.near * Math.sqrt(p.n); if (s > top) { top = s; best = p; } }
-      seeds.push(best.lab);
-    }
-    let groups;
-    for (let turn = 0; turn < 10; turn++) {
-      groups = seeds.map(() => []);
-      for (const p of pts) { let g = 0, m = Infinity; seeds.forEach((c, i) => { const v = dist(p.lab, c); if (v < m) { m = v; g = i; } }); groups[g].push(p); }
-      groups.forEach((g, i) => { const t = g.reduce((s, p) => s + p.n, 0); if (t) seeds[i] = [0, 1, 2].map((c) => g.reduce((s, p) => s + p.lab[c] * p.n, 0) / t); });
-    }
-    return groups.map((g, i) => g.length && g.reduce((a, b) => dist(b.lab, seeds[i]) < dist(a.lab, seeds[i]) ? b : a)).filter(Boolean)
-      .sort((a, b) => b.lab[0] - a.lab[0]).map((p) => ({ hex: '#' + p.rgb.map((v) => v.toString(16).padStart(2, '0')).join(''), light: p.lab[0] > .62 }));
-  }
   let back;
   function note(text) { $('b-msg').textContent = text; clearTimeout(back); back = setTimeout(() => { $('b-msg').textContent = ''; }, 2200); }
   const copy = (hex) => navigator.clipboard.writeText(hex).then(() => note(`${hex} copiado`), () => note(`No se pudo copiar ${hex}`));
@@ -185,7 +221,7 @@
     b.onclick = () => copy(hex);
     return b;
   }
-  const isLight = (hex) => oklab(...[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)))[0] > .62;
+  const isLight = (hex) => oklab(...Paleta.rgbOf(hex))[0] > .62;
 
   /* Lupa de materiales: amplía la zona del cursor y guarda recortes con su color */
   const lens = $('l-view'), MAX_SAMPLES = 6;
@@ -338,7 +374,7 @@
     pane.replaceChildren(img); a.textContent = name;
     if (ref) { a.href = urlWith({ r: ref.id }); a.title = 'Abrir la ficha'; } else { a.removeAttribute('href'); a.title = ''; }
     a.onclick = ref && ((e) => { if (plain(e)) { e.preventDefault(); go({ r: ref.id }); } });
-    $('b-pal').replaceChildren(...extract(img, 16).map(({ hex, light }) => chip(hex, light)));
+    $('b-pal').replaceChildren(...extract(img, 16).sort((a, b) => b.L - a.L).map(({ hex, light }) => chip(hex, light)));
     inspect(img); focusOn();
     $('b-hint').hidden = true; $('b-pick').hidden = false;
     if (ownUrl) URL.revokeObjectURL(ownUrl);
@@ -362,12 +398,21 @@
     const some = refs.filter((r) => (!c || r.channel === c) && words.every((w) => r._text.includes(w)));
     $('p-wall').replaceChildren(...some.map((r) => {
       const b = el('button', { type: 'button', title: r.title || 'Sin título' }, el('img', { src: r.thumb, alt: r.title || 'Referencia sin título', loading: 'lazy', decoding: 'async', draggable: false }));
-      b.onclick = async () => { tell('Cargando…'); settle(await putRef(r)); };
+      b.onclick = async () => {
+        if (target) { target.ref(r); b.classList.add('added'); tell(`${++added} ${added === 1 ? 'añadida' : 'añadidas'} al tablero`); return; }
+        tell('Cargando…'); settle(await putRef(r));
+      };
       return b;
     }));
     tell(some.length ? '' : 'Nada con esa búsqueda.');
   }
-  function openPicker() {
+  let target = null, added = 0;   // target: el tablero que pide imágenes; sin él, son para BUiLD
+  function openPicker(to = null) {
+    target = to; added = 0;
+    $('p-title').textContent = to ? 'Añadir al tablero' : 'Elige una imagen';
+    $('p-own').textContent = to ? 'Añadir imágenes mías' : 'Usar una imagen mía';
+    $('p-note').textContent = to ? 'También puedes arrastrarlas o pegarlas con Ctrl+V. No se suben a ningún sitio.' : 'También puedes arrastrarla o pegarla con Ctrl+V. No se sube a ningún sitio.';
+    $('p-file').multiple = !!to;
     if ($('p-channel').length === 1) $('p-channel').append(...[...new Set(refs.map((r) => r.channel).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')).map((c) => el('option', { value: c, textContent: c })));
     drawPicker();
     if (!picker.open) picker.showModal();
@@ -394,11 +439,12 @@
     if (!done) URL.revokeObjectURL(url);
     settle(done);
   }
-  $('b-select').onclick = openPicker;
+  $('b-select').onclick = () => openPicker();
+  picker.addEventListener('close', () => { const t = target; target = null; t?.done(); });
   $('p-close').onclick = () => picker.close();
   $('p-q').oninput = $('p-channel').onchange = drawPicker;
   $('p-own').onclick = () => $('p-file').click();
-  $('p-file').onchange = (e) => { const f = e.target.files[0]; e.target.value = ''; if (f) putOwn(f); };
+  $('p-file').onchange = (e) => { const f = [...e.target.files]; e.target.value = ''; if (!f.length) return; if (target) { target.files(f); picker.close(); } else putOwn(f[0]); };
   // Pegar y arrastrar valen en todo BUiLD, con el selector abierto o no
   const building = () => loaded && get('ver') === 'build' && !view.open;
   addEventListener('paste', (e) => { const f = e.clipboardData.files[0]; if (f && building()) { e.preventDefault(); putOwn(f); } });
@@ -490,7 +536,7 @@
   /* ---------- Controles ---------- */
   $('q').oninput = () => go({ q: $('q').value.trim(), ver: '' }, true);
   $('home').onclick = (e) => { if (plain(e)) { e.preventDefault(); history.pushState(null, '', location.pathname); render(); scrollTo(0, 0); } };
-  $('clear').onclick = () => go({ q: '', canal: '', color: '' });
+  $('clear').onclick = () => go({ q: '', canal: '', color: '', tags: '' });
   for (const b of document.querySelectorAll('[data-sort]')) b.onclick = () => {
     if (b.dataset.sort) { mix(); lastKey = null; }
     go({ orden: b.dataset.sort, ver: '' });
@@ -499,8 +545,8 @@
 
   fetch('data/referencias.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((j) => {
     refs = j.referencias.map((r) => ({ ...r, colors: r.colors || [], tags: r.tags || [] })).sort((a, b) => b.date.localeCompare(a.date));
-    for (const r of refs) { r._colors = new Set(r.colors.map(colorName)); r._text = norm([r.title, r.author, r.channel, r.notes, ...r.tags].join(' ')); }
-    mix(); loaded = true;
+    for (const r of refs) { r._colors = new Set(r.colors.slice(0, 6).map(colorName)); r._space = r.colors.map((c) => Paleta.space(oklab(...Paleta.rgbOf(c)))); r._tags = new Set(r.tags.map(norm)); r._text = norm([r.title, r.author, r.channel, r.notes, ...r.tags].join(' ')); }
+    mix(); indexTags(); loaded = true;
     const covers = new Map();
     for (const r of refs) if (r.channel && !covers.has(r.channel)) covers.set(r.channel, r.thumb);
     const names = [...covers.keys()].sort((a, b) => a.localeCompare(b, 'es'));
