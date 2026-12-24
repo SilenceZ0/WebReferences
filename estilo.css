@@ -259,6 +259,50 @@ dialog h3{margin:0 0 10px;font-size:15px}
 .tl-alts button:hover{background:var(--line)}
 .tl-alts small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
 #tool .mini{grid-template-columns:repeat(6,1fr)}
+/* S0BREs */
+.pk{padding:4px 16px 0}
+.pk-intro{margin:4px 0 0;font-size:18px}
+#pk-msg{margin:0;color:var(--soft)}
+.pk-list{display:flex;flex-wrap:wrap;justify-content:center;gap:40px 56px;padding:44px 0 32px}
+.pk-card{display:flex;flex-direction:column;align-items:center;width:min(290px,70vw);text-align:center;text-decoration:none;border-radius:8px;outline-offset:14px}
+.pk-card strong{margin-top:22px;font-size:22px;line-height:1.2}
+.pk-card small{margin-top:4px;color:var(--soft);font-size:14px}
+.pk-env{position:relative;display:block;width:100%;aspect-ratio:2/3;perspective:900px}
+.pk-env i{position:absolute;inset:0;display:block}
+.pk-tilt{position:absolute;inset:0;display:block;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;filter:drop-shadow(0 18px 22px #0009)}
+.pk-body,.pk-strip{background:var(--art) center/100% 100% no-repeat}
+.pk-strip{display:none!important}
+.pk-sheen{-webkit-mask:var(--art) center/100% 100% no-repeat;mask:var(--art) center/100% 100% no-repeat;background:linear-gradient(112deg,#fff0 38%,#ffffff8c 49%,#fff3 53%,#fff0 64%) var(--shine,130%) 0/280% 100% no-repeat;mix-blend-mode:soft-light;transition:background-position .35s ease-out}
+.pk-env .pk-glow{inset:-12%;background:radial-gradient(closest-side,var(--glow),#0000);opacity:0;transition:opacity .3s}
+.pk-card:hover .pk-glow,.pk-card:focus-visible .pk-glow{opacity:.45}
+.pk-card:hover .pk-tilt,.pk-card:focus-visible .pk-tilt{transform:translateY(-6px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(1.03)}
+.pk-card:focus-visible .pk-sheen{background-position:50% 0}
+.torn .pk-strip{display:block!important;clip-path:polygon(0 0,100% 0,100% 10%,94% 11.200%,87% 9.800%,79% 11.400%,71% 10.200%,62% 11.600%,54% 10%,45% 11.300%,37% 9.900%,28% 11.500%,19% 10.100%,10% 11.200%,0 10%);transform-origin:100% 100%}
+.torn .pk-body{clip-path:polygon(0 100%,100% 100%,100% 10%,94% 11.200%,87% 9.800%,79% 11.400%,71% 10.200%,62% 11.600%,54% 10%,45% 11.300%,37% 9.900%,28% 11.500%,19% 10.100%,10% 11.200%,0 10%)}
+.torn .pk-sheen{display:none}
+.torn .pk-glow{inset:-22% -20% 62%;background:radial-gradient(closest-side,#fff7e4,var(--glow) 45%,#0000)}
+.pk-open{position:fixed;inset:0;z-index:20;overflow:hidden;cursor:pointer}
+.pk-open .pk-env{position:absolute;aspect-ratio:auto}
+.pk-back{position:absolute;inset:0;background:var(--bg)}
+#pk-in{max-width:1600px;margin:0 auto}
+#pk-all{display:flex;align-items:center;gap:4px;min-height:44px;margin-left:-6px;padding:0 10px 0 0;border:0;border-radius:5px;background:none;color:var(--soft);font-weight:600}
+#pk-all:hover{color:var(--ink)}
+.pk-head{display:grid;grid-template-columns:1fr minmax(220px,360px);align-items:end;gap:12px 40px;margin:6px 0 20px}
+.pk-head h1{margin:0;font-size:44px;line-height:1.05;outline:0}
+.pk-head p{margin:0}
+#pk-text{margin:8px 0 4px;max-width:60ch;font-size:18px}
+#pk-count{color:var(--soft);font-size:14px}
+.pk-head .hint{margin-top:6px}
+.pk-grid{display:flex;flex-direction:column;gap:6px}
+.pk-grid>div{display:flex;gap:6px}
+.pk-grid a{position:relative;display:block;height:100%;border-radius:4px;overflow:hidden}
+.pk-grid img{display:block;width:100%;height:100%;object-fit:cover}
+.pk-grid span{position:absolute;inset:auto 0 0;padding:36px 12px 10px;background:linear-gradient(#0000,#000000d9);font-weight:600;font-size:14px;line-height:1.25;opacity:0;transition:opacity .15s}
+.pk-grid small{display:block;font-weight:400;font-size:13px;color:#d4d4d4}
+.pk-grid a:hover span,.pk-grid a:focus-visible span{opacity:1}
+.pk-grid a:focus-visible{outline-offset:-3px}
+@media(max-width:700px){.pk-head{grid-template-columns:1fr}.pk-list{padding-top:28px}}
+@media(hover:none){.pk-grid span{display:none}}
 @media(max-width:1100px){.tl-phases{grid-template-columns:repeat(4,1fr)}}
 
 /* Los enfoques bajan a una fila bajo la imagen */
@@ -300,7 +344,7 @@ dialog h3{margin:0 0 10px;font-size:15px}
   .wall{grid-template-columns:repeat(3,1fr);gap:3px;padding:0 3px}
   .bd-bar{padding-inline:10px}#bd-name{width:130px}.bd-bar>button,.bd-bar summary{padding:0 10px;font-size:14px}
   .bd-acts{left:8px;right:8px;bottom:62px;max-width:none;justify-content:center}.bd-acts button{padding:0 9px;font-size:14px}.bd-zoom{right:8px;bottom:12px}
-  .sort{width:100%;gap:0;justify-content:space-between}.tools .sort button{padding:0 6px;font-size:15px}
+  .sort{width:100%;gap:0;justify-content:space-between}.tools .sort button{padding:0 3px;font-size:14px}
   .tl-phases{grid-template-columns:1fr 1fr}.tl-phases button{min-height:58px}
   #tool{padding:0 16px 16px}#tool dl{grid-template-columns:1fr;gap:0}#tool dd{margin-bottom:9px}.tl-two{grid-template-columns:1fr}
   .p-wall{grid-template-columns:repeat(3,1fr)}#picker{padding:0 12px 12px}

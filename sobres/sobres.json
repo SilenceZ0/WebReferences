@@ -1,0 +1,1048 @@
+{
+  "sobres": [
+    {
+      "id": "dune",
+      "nombre": "Dune",
+      "detalle": "Película, 2021",
+      "texto": "Arena, hormigón y silencio. Escala enorme, figuras diminutas y una luz que lo decide todo.",
+      "sobre": "sobres/dune/sobre.svg",
+      "colors": [
+        "#e4a35c",
+        "#f3e3b5",
+        "#bb7416",
+        "#7b4406",
+        "#5d534b",
+        "#8cbac4",
+        "#356275",
+        "#10201f"
+      ],
+      "referencias": [
+        {
+          "id": "sobre-dune-13",
+          "title": "Ornitóptero en vuelo",
+          "author": "Deak Ferrand",
+          "source": "https://filmsketchr.blogspot.com/2021/12/epic-dune-part-one-2021-concept-art-by.html",
+          "notes": "Concept art para Dune (2021).",
+          "colors": [
+            "#bfb8ad",
+            "#060402",
+            "#a88d6f",
+            "#402e14",
+            "#5a5246",
+            "#757066",
+            "#c3a98d",
+            "#d9bea1"
+          ],
+          "thumb": "sobres/dune/13-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/13.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-06",
+          "title": "Nave monumental y figuras diminutas",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#ccc9be",
+            "#5d534b",
+            "#a9a18f",
+            "#8a7867",
+            "#403935",
+            "#cabaa7",
+            "#705f54",
+            "#a08e7f"
+          ],
+          "thumb": "sobres/dune/06-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/06.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-15",
+          "title": "Esfera sobre Caladan",
+          "author": "Deak Ferrand",
+          "source": "https://filmsketchr.blogspot.com/2021/12/epic-dune-part-one-2021-concept-art-by.html",
+          "notes": "Concept art para Dune (2021).",
+          "colors": [
+            "#263139",
+            "#929eb0",
+            "#eff8fd",
+            "#556472",
+            "#bcc6d8",
+            "#071008",
+            "#444a4c",
+            "#7b848c"
+          ],
+          "thumb": "sobres/dune/15-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/15.webp",
+              "w": 2048,
+              "h": 1298
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-02",
+          "title": "Sala con celosías circulares",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#110706",
+            "#9d998c",
+            "#57503e",
+            "#ede5e2",
+            "#34291d",
+            "#8b724c",
+            "#cbc2b5",
+            "#4a3a25"
+          ],
+          "thumb": "sobres/dune/02-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/02.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-09",
+          "title": "Chani en luz ámbar",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#bb7416",
+            "#452306",
+            "#ecab29",
+            "#7b4406",
+            "#1b0605",
+            "#a2550d",
+            "#632603",
+            "#d28e1f"
+          ],
+          "thumb": "sobres/dune/09-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/09.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-11",
+          "title": "Figura blanca en la duna",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#c7d1ce",
+            "#4a3f40",
+            "#eff8f3",
+            "#7f9092",
+            "#bb9d84",
+            "#131419",
+            "#725d53",
+            "#a1b0af"
+          ],
+          "thumb": "sobres/dune/11-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/11.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-05",
+          "title": "Velo dorado",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#030408",
+            "#b98c4c",
+            "#804720",
+            "#45311d",
+            "#61594e",
+            "#946a34",
+            "#b4937b",
+            "#62361a"
+          ],
+          "thumb": "sobres/dune/05-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/05.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-08",
+          "title": "Dunas desde el aire",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#b4a48b",
+            "#65513e",
+            "#91765c",
+            "#cec0a7",
+            "#a38d73",
+            "#80664e",
+            "#c3b39c",
+            "#b1977a"
+          ],
+          "thumb": "sobres/dune/08-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/08.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ],
+          "grande": true
+        },
+        {
+          "id": "sobre-dune-18",
+          "title": "Transporte Harkonnen",
+          "author": "Steve Burg",
+          "source": "https://steveburg.artstation.com/projects/nEYYGK",
+          "notes": "Concept art temprano para Dune (2021).",
+          "colors": [
+            "#1f282e",
+            "#d4a86f",
+            "#826652",
+            "#593f2f",
+            "#b4825b",
+            "#413f48",
+            "#120a06",
+            "#412e24"
+          ],
+          "thumb": "sobres/dune/18-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/18.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-14",
+          "title": "Explosión nocturna",
+          "author": "Deak Ferrand",
+          "source": "https://filmsketchr.blogspot.com/2021/12/epic-dune-part-one-2021-concept-art-by.html",
+          "notes": "Concept art para Dune (2021).",
+          "colors": [
+            "#2c1b0e",
+            "#d49b64",
+            "#7c5b44",
+            "#4b403e",
+            "#ab744b",
+            "#edcc8b",
+            "#f4e4bb",
+            "#080608"
+          ],
+          "thumb": "sobres/dune/14-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/14.webp",
+              "w": 2048,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-01",
+          "title": "Arrakis desde el espacio",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#040404",
+            "#885f44",
+            "#512e22",
+            "#e2c3ad",
+            "#b18c6e",
+            "#64482f",
+            "#2a1b15",
+            "#987556"
+          ],
+          "thumb": "sobres/dune/01-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/01.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-10",
+          "title": "Ejército bajo la lluvia",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#2e4c52",
+            "#10201f",
+            "#586f81",
+            "#758e9a",
+            "#25343b",
+            "#030906",
+            "#455e71",
+            "#667f91"
+          ],
+          "thumb": "sobres/dune/10-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/10.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ],
+          "grande": true
+        },
+        {
+          "id": "sobre-dune-03",
+          "title": "Ceremonia en Caladan",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#356275",
+            "#031b29",
+            "#8cbac4",
+            "#6492a3",
+            "#24434a",
+            "#4e797a",
+            "#163134",
+            "#566778"
+          ],
+          "thumb": "sobres/dune/03-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/03.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-19",
+          "title": "Cargueros Atreides en órbita",
+          "author": "Steve Burg",
+          "source": "https://steveburg.artstation.com/projects/nEYYGK",
+          "notes": "Concept art temprano para Dune (2021).",
+          "colors": [
+            "#0b0d12",
+            "#ab7c63",
+            "#613e34",
+            "#f0dddb",
+            "#2d3641",
+            "#d1af90",
+            "#797779",
+            "#8c5c4b"
+          ],
+          "thumb": "sobres/dune/19-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/19.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-17",
+          "title": "Interior de hormigón y luz",
+          "author": "Deak Ferrand",
+          "source": "https://filmsketchr.blogspot.com/2021/12/epic-dune-part-one-2021-concept-art-by.html",
+          "notes": "Concept art para Dune (2021).",
+          "colors": [
+            "#180e05",
+            "#8b724e",
+            "#4d412d",
+            "#f3e3b5",
+            "#c3a47a",
+            "#3a261b",
+            "#72563b",
+            "#e3cc9b"
+          ],
+          "thumb": "sobres/dune/17-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/17.webp",
+              "w": 1280,
+              "h": 492
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-16",
+          "title": "Arquitectura en la roca",
+          "author": "Deak Ferrand",
+          "source": "https://filmsketchr.blogspot.com/2021/12/epic-dune-part-one-2021-concept-art-by.html",
+          "notes": "Concept art para Dune (2021).",
+          "colors": [
+            "#7b6a55",
+            "#e5d1ad",
+            "#3a3226",
+            "#959995",
+            "#edf4f5",
+            "#5c503e",
+            "#c5b294",
+            "#bfc5c8"
+          ],
+          "thumb": "sobres/dune/16-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/16.webp",
+              "w": 1280,
+              "h": 512
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-04",
+          "title": "Mano pintada a contraluz",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#f8cda4",
+            "#654126",
+            "#c37b44",
+            "#e4a35c",
+            "#8c6342",
+            "#231512",
+            "#fdf1cd",
+            "#c29d75"
+          ],
+          "thumb": "sobres/dune/04-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/04.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-07",
+          "title": "Relieve tallado",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#433324",
+            "#050301",
+            "#71563b",
+            "#2a1b0e",
+            "#5b432b",
+            "#8b6b45",
+            "#411c0b",
+            "#1c130c"
+          ],
+          "thumb": "sobres/dune/07-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/07.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-20",
+          "title": "Ornitóptero sobre dunas",
+          "author": "Steve Burg",
+          "source": "https://steveburg.artstation.com/projects/nEYYGK",
+          "notes": "Concept art temprano para Dune (2021).",
+          "colors": [
+            "#2e3841",
+            "#5b524c",
+            "#bb9b7c",
+            "#8b6c56",
+            "#070d10",
+            "#fbeecb",
+            "#444236",
+            "#6d6660"
+          ],
+          "thumb": "sobres/dune/20-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/20.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "id": "sobre-dune-12",
+          "title": "Remolino en la arena",
+          "author": "Greig Fraser (fotografía)",
+          "source": "https://film-grab.com/2022/06/24/dune-2021/",
+          "notes": "Fotograma de Dune (2021), de Denis Villeneuve.",
+          "colors": [
+            "#b8a487",
+            "#594a36",
+            "#85725c",
+            "#9d8b72",
+            "#725e46",
+            "#c8b7a2",
+            "#645442",
+            "#97805f"
+          ],
+          "thumb": "sobres/dune/12-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dune/12.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blade-runner-2049",
+      "nombre": "Blade Runner 2049",
+      "detalle": "Película, 2017",
+      "texto": "Neón entre la niebla, bruma naranja y soledad a gran escala. Cada lugar tiene su propio color.",
+      "sobre": "sobres/blade-runner-2049/sobre.svg",
+      "colors": [
+        "#d94fb0",
+        "#6b2a8c",
+        "#2f7f8c",
+        "#0b2a33",
+        "#9fb5ac",
+        "#f0921e",
+        "#c24a08",
+        "#5a3a0c"
+      ],
+      "referencias": [
+        {
+          "id": "sobre-br2049-02",
+          "title": "Campo solar en espiral",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#0f2222",
+            "#446265",
+            "#789693",
+            "#1f4143",
+            "#5d7a7a",
+            "#173232",
+            "#345153",
+            "#88a7a5"
+          ],
+          "thumb": "sobres/blade-runner-2049/02-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/02.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-04",
+          "title": "Neones de Los Ángeles",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#0f1c23",
+            "#cc6c6b",
+            "#732335",
+            "#f5e3c5",
+            "#434363",
+            "#aa3540",
+            "#4b1d23",
+            "#77789e"
+          ],
+          "thumb": "sobres/blade-runner-2049/04-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/04.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-03",
+          "title": "Árbol seco en la niebla",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#9cac9b",
+            "#394748",
+            "#7f7436",
+            "#6c7a6d",
+            "#0e191a",
+            "#4e6161",
+            "#534e34",
+            "#8b8d6a"
+          ],
+          "thumb": "sobres/blade-runner-2049/03-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/03.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-01",
+          "title": "Iris verde",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#715b56",
+            "#051819",
+            "#1f4837",
+            "#4a2e2a",
+            "#446955",
+            "#848077",
+            "#331e19",
+            "#153631"
+          ],
+          "thumb": "sobres/blade-runner-2049/01-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/01.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-11",
+          "title": "Sala de agua y reflejos",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#050404",
+            "#644306",
+            "#402706",
+            "#9b7415",
+            "#bca56a",
+            "#291704",
+            "#81560a",
+            "#a3894b"
+          ],
+          "thumb": "sobres/blade-runner-2049/11-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/11.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-08",
+          "title": "Figura en la bruma naranja",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#cb6c05",
+            "#741700",
+            "#a23d03",
+            "#e49206",
+            "#4e1301",
+            "#8b2b03",
+            "#b85305",
+            "#621602"
+          ],
+          "thumb": "sobres/blade-runner-2049/08-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/08.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ],
+          "grande": true
+        },
+        {
+          "id": "sobre-br2049-09",
+          "title": "Salón en ruinas de Las Vegas",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#130a07",
+            "#9b4c03",
+            "#6b2502",
+            "#442204",
+            "#b16d05",
+            "#7c3b03",
+            "#d38a0b",
+            "#341903"
+          ],
+          "thumb": "sobres/blade-runner-2049/09-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/09.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-05",
+          "title": "Sala ámbar con estatuas",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#692f02",
+            "#b8840e",
+            "#241305",
+            "#836423",
+            "#3e3817",
+            "#e8cb8d",
+            "#634b16",
+            "#c4a154"
+          ],
+          "thumb": "sobres/blade-runner-2049/05-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/05.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-20",
+          "title": "MGM entre el polvo",
+          "author": "Jeremy Paillotin",
+          "source": "https://jeremypaillotin.artstation.com/projects/EGmXq",
+          "notes": "Concept art para Blade Runner 2049 (2017).",
+          "colors": [
+            "#ca8836",
+            "#6b3b15",
+            "#9b591f",
+            "#421d07",
+            "#b4722e",
+            "#e19c45",
+            "#58260c",
+            "#854a16"
+          ],
+          "thumb": "sobres/blade-runner-2049/20-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/20.webp",
+              "w": 1600,
+              "h": 682
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-15",
+          "title": "Las Vegas sepultada",
+          "author": "Chris Guise, Wētā Workshop",
+          "source": "https://wetaworkshopdesignstudio.artstation.com/projects/0WAkV",
+          "notes": "Concept art para Blade Runner 2049 (2017).",
+          "colors": [
+            "#90754f",
+            "#010101",
+            "#63513f",
+            "#c1ad7b",
+            "#392d1e",
+            "#6e7165",
+            "#b1946a",
+            "#17180f"
+          ],
+          "thumb": "sobres/blade-runner-2049/15-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/15.webp",
+              "w": 2048,
+              "h": 871
+            }
+          ],
+          "grande": true
+        },
+        {
+          "id": "sobre-br2049-13",
+          "title": "Siluetas en la noche",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#091314",
+            "#446b6c",
+            "#0e3b41",
+            "#79a08f",
+            "#1f5359",
+            "#b4c9b5",
+            "#5d827b",
+            "#072b2f"
+          ],
+          "thumb": "sobres/blade-runner-2049/13-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/13.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-17",
+          "title": "Publicidad de luz entre bloques",
+          "author": "Jeremy Hanna, Wētā Workshop",
+          "source": "https://wetaworkshopdesignstudio.artstation.com/projects/GGxKV",
+          "notes": "Concept art para Blade Runner 2049 (2017).",
+          "colors": [
+            "#17393a",
+            "#6d9ba3",
+            "#4a6672",
+            "#02070a",
+            "#ccf4fe",
+            "#8dc1c5",
+            "#46827b",
+            "#2d4553"
+          ],
+          "thumb": "sobres/blade-runner-2049/17-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/17.webp",
+              "w": 2048,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-10",
+          "title": "Escenario con holograma",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#020203",
+            "#b9a59d",
+            "#032943",
+            "#8c7679",
+            "#cdd3bb",
+            "#194e67",
+            "#5f4c5a",
+            "#8a9d93"
+          ],
+          "thumb": "sobres/blade-runner-2049/10-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/10.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-14",
+          "title": "Escalera bajo la nieve",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#7b9087",
+            "#1b2c2c",
+            "#466163",
+            "#617e84",
+            "#334a4e",
+            "#081816",
+            "#594b46",
+            "#423c35"
+          ],
+          "thumb": "sobres/blade-runner-2049/14-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/14.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-16",
+          "title": "Rostro proyectado en el cielo",
+          "author": "Jeremy Hanna, Wētā Workshop",
+          "source": "https://wetaworkshopdesignstudio.artstation.com/projects/GGxKV",
+          "notes": "Concept art para Blade Runner 2049 (2017).",
+          "colors": [
+            "#f9ec9d",
+            "#3e5658",
+            "#ac9b6c",
+            "#16292d",
+            "#dac47d",
+            "#7b7364",
+            "#89544f",
+            "#577973"
+          ],
+          "thumb": "sobres/blade-runner-2049/16-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/16.webp",
+              "w": 2048,
+              "h": 817
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-12",
+          "title": "Holograma gigante rosa",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#ae2c82",
+            "#2c0d53",
+            "#6b1396",
+            "#342a93",
+            "#7c0c5a",
+            "#5a0764",
+            "#d774b0",
+            "#5e5da8"
+          ],
+          "thumb": "sobres/blade-runner-2049/12-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/12.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ],
+          "grande": true
+        },
+        {
+          "id": "sobre-br2049-07",
+          "title": "Bosque recreado",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#747b5b",
+            "#0c2307",
+            "#f1e2be",
+            "#3b4c24",
+            "#a5a34b",
+            "#b4b28c",
+            "#53634b",
+            "#243b2b"
+          ],
+          "thumb": "sobres/blade-runner-2049/07-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/07.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-19",
+          "title": "Las Vegas, plano general",
+          "author": "Adam Baines",
+          "source": "https://adamb.artstation.com/projects/Oe38k",
+          "notes": "Concept art para Blade Runner 2049 (2017).",
+          "colors": [
+            "#eb983f",
+            "#7a3e19",
+            "#391706",
+            "#ca6e30",
+            "#febb4e",
+            "#a95623",
+            "#532a0f",
+            "#d38137"
+          ],
+          "thumb": "sobres/blade-runner-2049/19-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/19.webp",
+              "w": 1600,
+              "h": 676
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-06",
+          "title": "Pasillo de luz rayada",
+          "author": "Roger Deakins (fotografía)",
+          "source": "https://film-grab.com/2019/05/24/blade-runner-2049/",
+          "notes": "Fotograma de Blade Runner 2049 (2017), de Denis Villeneuve.",
+          "colors": [
+            "#120c06",
+            "#d8c287",
+            "#9a4d04",
+            "#4b2c04",
+            "#ad9a66",
+            "#86724a",
+            "#5d5233",
+            "#b47105"
+          ],
+          "thumb": "sobres/blade-runner-2049/06-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/06.webp",
+              "w": 1280,
+              "h": 546
+            }
+          ]
+        },
+        {
+          "id": "sobre-br2049-18",
+          "title": "Ola contra el muro marino",
+          "author": "Dane Madgwick, Wētā Workshop",
+          "source": "https://wetaworkshopdesignstudio.artstation.com/projects/GGxKV",
+          "notes": "Concept art para Blade Runner 2049 (2017).",
+          "colors": [
+            "#242b34",
+            "#938c95",
+            "#545463",
+            "#946262",
+            "#b5b3bc",
+            "#714b4b",
+            "#171520",
+            "#3b3b44"
+          ],
+          "thumb": "sobres/blade-runner-2049/18-mini.webp",
+          "images": [
+            {
+              "src": "sobres/blade-runner-2049/18.webp",
+              "w": 2048,
+              "h": 726
+            }
+          ],
+          "grande": true
+        }
+      ]
+    }
+  ]
+}

@@ -21,6 +21,7 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 | `imagenes/<id>/` | Imágenes y miniatura de cada ficha |
 | `board.js` | BOARD: tableros con imágenes. Se guardan en el navegador (IndexedDB), no en el proyecto |
 | `tools.js`, `data/herramientas.json` | T00Ls: programas por fase, con precio, nivel y alternativas |
+| `sobres.js`, `sobres/` | S0BREs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su dibujo (`sobre.svg`). El editor no los gestiona ni los publica |
 | `iconos/` | Icono oficial de cada programa de T00Ls (campo `icono`; sin él salen las iniciales) |
 | `colores.js` | Extracción de paletas, común a la web y al editor |
 | `admin.html`, `admin.js` | Editor (solo guarda en local, con `serve.py`) |

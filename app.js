@@ -32,6 +32,7 @@
   }
   function go(changes, replace) {
     if ('ver' in changes && changes.ver !== 'tools') changes = { ...changes, t: '', f: '', fase: '' };   // filtros propios de T00Ls
+    if ('ver' in changes && changes.ver !== 'sobres') changes = { ...changes, s: '' };   // sobre abierto
     history[replace ? 'replaceState' : 'pushState'](null, '', urlWith(changes)); render();
   }
   addEventListener('popstate', () => render());
@@ -41,31 +42,33 @@
   let lastKey = null;
   function render() {
     if (!loaded) return;
-    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), ver = get('ver'), build = ver === 'build', board = ver === 'board', tools = ver === 'tools', tags = picked();
+    const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), ver = get('ver'), build = ver === 'build', board = ver === 'board', tools = ver === 'tools', packs = ver === 'sobres', apart = build || board || tools || packs, tags = picked();
     if ($('q').value.trim() !== q) $('q').value = q;
-    const key = [canal, q, color, orden, ver, tags].join('\n');
+    const key = [canal, q, color, orden, ver, get('s'), tags].join('\n');
     if (key !== lastKey) {
       lastKey = key;
       const words = norm(q).split(/\s+/).filter(Boolean);
       shown = refs.filter((r) => (!canal || r.channel === canal) && (!color || r._colors.has(color)) && tags.every((t) => r._tags.has(t)) && words.every((w) => r._text.includes(w)));
+      if (packs) shown = Sobres.list(get('s'));   // la ficha pasa de una a otra dentro del sobre
       if (orden === 'azar') shown.sort((a, b) => shuffle.get(a.id) - shuffle.get(b.id));
       for (const b of $('channels').children) b.setAttribute('aria-pressed', b.dataset.c === canal);
       for (const b of $('colors').children) b.setAttribute('aria-pressed', b.dataset.c === color);
-      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !build && !board && !tools && b.dataset.sort === orden);
-      $('tab-build').setAttribute('aria-pressed', build); $('tab-board').setAttribute('aria-pressed', board); $('tab-tools').setAttribute('aria-pressed', tools);
+      for (const b of document.querySelectorAll('[data-sort]')) b.setAttribute('aria-pressed', !apart && b.dataset.sort === orden);
+      $('tab-build').setAttribute('aria-pressed', build); $('tab-board').setAttribute('aria-pressed', board); $('tab-tools').setAttribute('aria-pressed', tools); $('tab-packs').setAttribute('aria-pressed', packs);
       $('build').hidden = $('b-btns').hidden = !build;
       if ($('picker').open) $('picker').close();
       Board.show(board, { refs, pick: openPicker, open: (id) => go({ r: id }) });
-      for (const id of ['channels', 'colors', 'count', 'wall', 'more', 'toggles']) $(id).hidden = build || board || tools;
-      drawTags(tags, build || board || tools);
+      for (const id of ['channels', 'colors', 'count', 'wall', 'more', 'toggles']) $(id).hidden = apart;
+      drawTags(tags, apart);
       $('count').textContent = shown.length === 1 ? '1 referencia' : `${shown.length} referencias`;
-      $('wall').textContent = ''; drawn = 0; draw();
-      const none = !shown.length && !((build || board || tools) && refs.length);
+      $('wall').textContent = ''; drawn = 0; if (!packs) draw();
+      const none = !shown.length && !(apart && refs.length);
       $('empty').hidden = !none; $('tools').hidden = !refs.length; $('clear').hidden = !refs.length;
       if (none) message(refs.length ? ['Nada con esos filtros', 'Prueba con otra palabra, color, canal o etiqueta.'] : ['El muro está vacío', 'Las referencias aparecerán aquí en cuanto se publique la primera.']);
     }
     Tools.show(tools, { refs, get, go, url: urlWith, plain, norm, tile });
-    renderView(refs.find((r) => r.id === get('r')));
+    Sobres.show(packs, { get, go, url: urlWith, plain, tile, ready, refresh: () => { lastKey = null; render(); } });
+    renderView(refs.find((r) => r.id === get('r')) || Sobres.find(get('r')));
   }
   function message([t, p]) { $('empty').hidden = false; $('empty').querySelector('h1').textContent = t; $('empty').querySelector('p').textContent = p; }
 
@@ -205,6 +208,7 @@
 
   /* ---------- BUiLD: herramientas para artistas ---------- */
   $('tab-tools').onclick = () => go({ ver: 'tools', q: '', canal: '', color: '', orden: '', tags: '', t: '', f: '', fase: '' });
+  $('tab-packs').onclick = () => go({ ver: 'sobres', q: '', canal: '', color: '', orden: '', tags: '', s: '' });
   $('tab-board').onclick = () => go({ ver: 'board', q: '', canal: '', color: '', orden: '', tags: '' });
   $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '', tags: '' });
   // Baraja: no repite ninguna referencia hasta que han salido todas
@@ -548,9 +552,15 @@
   };
   const mix = () => { shuffle = new Map(refs.map((r) => [r.id, Math.random()])); };
 
+  // Añade a cada ficha lo que usan los filtros y las parecidas
+  function ready(r) {
+    r = { ...r, colors: r.colors || [], tags: r.tags || [] };
+    r._colors = new Set(r.colors.slice(0, 6).map(colorName)); r._space = r.colors.map((c) => Paleta.space(oklab(...Paleta.rgbOf(c)))); r._tags = new Set(r.tags.map(norm)); r._text = norm([r.title, r.author, r.channel, r.notes, ...r.tags].join(' '));
+    return r;
+  }
+
   fetch('data/referencias.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((j) => {
-    refs = j.referencias.map((r) => ({ ...r, colors: r.colors || [], tags: r.tags || [] })).sort((a, b) => b.date.localeCompare(a.date));
-    for (const r of refs) { r._colors = new Set(r.colors.slice(0, 6).map(colorName)); r._space = r.colors.map((c) => Paleta.space(oklab(...Paleta.rgbOf(c)))); r._tags = new Set(r.tags.map(norm)); r._text = norm([r.title, r.author, r.channel, r.notes, ...r.tags].join(' ')); }
+    refs = j.referencias.map(ready).sort((a, b) => b.date.localeCompare(a.date));
     mix(); indexTags(); loaded = true;
     const covers = new Map();
     for (const r of refs) if (r.channel && !covers.has(r.channel)) covers.set(r.channel, r.thumb);
