@@ -1055,6 +1055,531 @@
         "y": 0.5,
         "zoom": 1
       }
+    },
+    {
+      "id": "tsutomu-nihei",
+      "nombre": "Tsutomu Nihei",
+      "detalle": "Artista, 1971",
+      "texto": "Megaestructuras sin fin, pasarelas al vacío y figuras diminutas. Arquitectura convertida en personaje, a golpe de tinta negra.",
+      "sobre": "sobres/tsutomu-nihei/sobre-3c8b9ac1.svg",
+      "colors": [
+        "#cb8444",
+        "#ffffff",
+        "#060409",
+        "#5a5453",
+        "#bfc1b9",
+        "#a43239",
+        "#332a26",
+        "#998e89"
+      ],
+      "portada": {
+        "src": "sobres/tsutomu-nihei/30c2b44e.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#ffffff",
+            "#030303",
+            "#747474",
+            "#c4c4c4",
+            "#3b3b3b",
+            "#9c9c9c",
+            "#545454",
+            "#e4e4e4"
+          ],
+          "id": "sobre-tsutomu-nihei-6433c89b",
+          "thumb": "sobres/tsutomu-nihei/6433c89b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/6433c89b.webp",
+              "w": 736,
+              "h": 981
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#dc9c53",
+            "#2e0504",
+            "#835333",
+            "#d44b32",
+            "#f9eeeb",
+            "#bb6d3c",
+            "#eccb73",
+            "#4b3a24"
+          ],
+          "id": "sobre-tsutomu-nihei-88176385",
+          "thumb": "sobres/tsutomu-nihei/88176385-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/88176385.webp",
+              "w": 800,
+              "h": 1169
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#b5b1a5",
+            "#43322e",
+            "#83756b",
+            "#1b070a",
+            "#8da1bc",
+            "#d7d8d3",
+            "#6c3335",
+            "#625659"
+          ],
+          "id": "sobre-tsutomu-nihei-f703d959",
+          "thumb": "sobres/tsutomu-nihei/f703d959-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/f703d959.webp",
+              "w": 1000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#2a2b25",
+            "#ebeade",
+            "#929286",
+            "#605e52",
+            "#bbbaae",
+            "#43433b",
+            "#7a7a6e",
+            "#d3d1c5"
+          ],
+          "id": "sobre-tsutomu-nihei-1004d68d",
+          "thumb": "sobres/tsutomu-nihei/1004d68d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/1004d68d.webp",
+              "w": 720,
+              "h": 1127
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#f9faf6",
+            "#5e6669",
+            "#a6b1b4",
+            "#1e2329",
+            "#7e898a",
+            "#3f4449",
+            "#cfd5d8",
+            "#bdc4c9"
+          ],
+          "id": "sobre-tsutomu-nihei-b077a48f",
+          "thumb": "sobres/tsutomu-nihei/b077a48f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/b077a48f.webp",
+              "w": 736,
+              "h": 1044
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#070419",
+            "#747c8b",
+            "#c2bdc2",
+            "#3b4354",
+            "#f8f5f1",
+            "#32252b",
+            "#4c627b",
+            "#939db2"
+          ],
+          "id": "sobre-tsutomu-nihei-6cde9d08",
+          "thumb": "sobres/tsutomu-nihei/6cde9d08-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/6cde9d08.webp",
+              "w": 800,
+              "h": 1159
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#29291f",
+            "#aaa99e",
+            "#67695e",
+            "#d3d2cd",
+            "#87897e",
+            "#4a493f",
+            "#f0ede6",
+            "#bab9ae"
+          ],
+          "id": "sobre-tsutomu-nihei-30c2b44e",
+          "thumb": "sobres/tsutomu-nihei/30c2b44e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/30c2b44e.webp",
+              "w": 736,
+              "h": 703
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#ffffff",
+            "#291618",
+            "#d0c9c6",
+            "#817574",
+            "#534749",
+            "#a9a19f",
+            "#6a5e5d",
+            "#412f2f"
+          ],
+          "id": "sobre-tsutomu-nihei-459bba8e",
+          "thumb": "sobres/tsutomu-nihei/459bba8e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/459bba8e.webp",
+              "w": 636,
+              "h": 900
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#030303",
+            "#fbfbfb",
+            "#6b6b6b",
+            "#333333",
+            "#b4b4b4",
+            "#8c8c8c",
+            "#dcdcdc",
+            "#4b4b4b"
+          ],
+          "id": "sobre-tsutomu-nihei-efd5bfb4",
+          "thumb": "sobres/tsutomu-nihei/efd5bfb4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/efd5bfb4.webp",
+              "w": 659,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#ffffff",
+            "#030303",
+            "#8b8b8b",
+            "#434343",
+            "#c3c3c3",
+            "#646464",
+            "#232323",
+            "#acacac"
+          ],
+          "id": "sobre-tsutomu-nihei-09d6f264",
+          "thumb": "sobres/tsutomu-nihei/09d6f264-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/09d6f264.webp",
+              "w": 1000,
+              "h": 1539
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#0c0708",
+            "#e0dedf",
+            "#706e6f",
+            "#adabac",
+            "#3d3a3b",
+            "#fefefe",
+            "#918f90",
+            "#555253"
+          ],
+          "id": "sobre-tsutomu-nihei-2321b1d5",
+          "thumb": "sobres/tsutomu-nihei/2321b1d5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/2321b1d5.webp",
+              "w": 1170,
+              "h": 1864
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#ffffff",
+            "#020202",
+            "#949494",
+            "#4b4b4b",
+            "#2b2b2b",
+            "#cccccc",
+            "#6c6c6c",
+            "#e4e4e4"
+          ],
+          "id": "sobre-tsutomu-nihei-7e41eb6f",
+          "thumb": "sobres/tsutomu-nihei/7e41eb6f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/7e41eb6f.webp",
+              "w": 1024,
+              "h": 1076
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#160e19",
+            "#53535b",
+            "#322f41",
+            "#7a746b",
+            "#434136",
+            "#695e4e",
+            "#2a221e",
+            "#3e424a"
+          ],
+          "id": "sobre-tsutomu-nihei-6167f91a",
+          "thumb": "sobres/tsutomu-nihei/6167f91a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/6167f91a.webp",
+              "w": 735,
+              "h": 1051
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#fcf9f5",
+            "#0b0303",
+            "#745a33",
+            "#aba29c",
+            "#422c13",
+            "#daced2",
+            "#8a7e7b",
+            "#54453b"
+          ],
+          "id": "sobre-tsutomu-nihei-8dab9beb",
+          "thumb": "sobres/tsutomu-nihei/8dab9beb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/8dab9beb.webp",
+              "w": 675,
+              "h": 900
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#ffffff",
+            "#000000",
+            "#545454",
+            "#2c2c2c",
+            "#9c9c9c",
+            "#7b7b7b",
+            "#cbcbcb",
+            "#131313"
+          ],
+          "id": "sobre-tsutomu-nihei-38bedf02",
+          "thumb": "sobres/tsutomu-nihei/38bedf02-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/38bedf02.webp",
+              "w": 1033,
+              "h": 1523
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#010101",
+            "#fdfdfd",
+            "#949494",
+            "#4c4c4c",
+            "#242424",
+            "#c3c3c3",
+            "#747474",
+            "#ababab"
+          ],
+          "id": "sobre-tsutomu-nihei-904e951a",
+          "thumb": "sobres/tsutomu-nihei/904e951a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/904e951a.webp",
+              "w": 736,
+              "h": 1039
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#ffffff",
+            "#a22424",
+            "#ec3c33",
+            "#99979b",
+            "#010101",
+            "#c5c1bd",
+            "#5c5a57",
+            "#79777a"
+          ],
+          "id": "sobre-tsutomu-nihei-cfca9199",
+          "thumb": "sobres/tsutomu-nihei/cfca9199-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/cfca9199.webp",
+              "w": 1200,
+              "h": 1636
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#c0c0c0",
+            "#3f4241",
+            "#7a7171",
+            "#9a9a9a",
+            "#ececec",
+            "#282827",
+            "#645455",
+            "#acacac"
+          ],
+          "id": "sobre-tsutomu-nihei-0f618040",
+          "thumb": "sobres/tsutomu-nihei/0f618040-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/0f618040.webp",
+              "w": 736,
+              "h": 1162
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#0d0722",
+            "#786f61",
+            "#fafaee",
+            "#a39c83",
+            "#403735",
+            "#d1ccbd",
+            "#54534c",
+            "#464c63"
+          ],
+          "id": "sobre-tsutomu-nihei-836cba5d",
+          "thumb": "sobres/tsutomu-nihei/836cba5d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/836cba5d.webp",
+              "w": 736,
+              "h": 966
+            }
+          ]
+        },
+        {
+          "title": "",
+          "author": "Tsutomu Nihei art",
+          "source": "",
+          "notes": "",
+          "colors": [
+            "#202020",
+            "#fefefe",
+            "#8b8b8b",
+            "#535353",
+            "#c3c3c3",
+            "#3b3b3b",
+            "#6c6c6c",
+            "#a4a4a4"
+          ],
+          "id": "sobre-tsutomu-nihei-1838c0d3",
+          "thumb": "sobres/tsutomu-nihei/1838c0d3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tsutomu-nihei/1838c0d3.webp",
+              "w": 1170,
+              "h": 1560
+            }
+          ]
+        }
+      ]
     }
   ]
 }
