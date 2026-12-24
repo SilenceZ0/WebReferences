@@ -12,6 +12,14 @@ Los filtros de «Guardadas» muestran las fichas a las que les falta título, au
 
 Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crean solos al escribir uno nuevo.
 
+## Crear sobres
+
+1. En el editor, entra en **Sobres** y pulsa **Nuevo sobre**.
+2. Ponle nombre, detalle y texto, y añade las imágenes. Elige la portada y arrástrala para encuadrarla.
+3. **Guardar sobre** lo guarda en tu PC. **Publicar** sube todo lo pendiente, también las referencias.
+
+Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden en el estante.
+
 ## Archivos
 
 | Archivo | Qué hace |
@@ -21,8 +29,10 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 | `imagenes/<id>/` | Imágenes y miniatura de cada ficha |
 | `board.js` | BOARD: tableros con imágenes. Se guardan en el navegador (IndexedDB), no en el proyecto |
 | `tools.js`, `data/herramientas.json` | T00Ls: programas por fase, con precio, nivel y alternativas |
-| `sobres.js`, `sobres/` | S0BREs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su dibujo (`sobre.svg`). El editor no los gestiona ni los publica |
+| `sobres.js`, `sobres/` | S0BREs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su envoltorio en SVG, con la portada dentro |
 | `iconos/` | Icono oficial de cada programa de T00Ls (campo `icono`; sin él salen las iniciales) |
 | `colores.js` | Extracción de paletas, común a la web y al editor |
-| `admin.html`, `admin.js` | Editor (solo guarda en local, con `serve.py`) |
+| `admin.html`, `admin.js` | Editor de referencias (solo guarda en local, con `serve.py`) |
+| `admin-sobres.html`, `admin-sobres.js`, `envoltorio.js` | Editor de sobres y dibujo del envoltorio |
+| `editor.js`, `editor.css` | Lo común a los dos editores |
 | `serve.py`, `editor.bat` | Servidor local y lanzador |

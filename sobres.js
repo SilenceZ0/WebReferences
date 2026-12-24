@@ -10,6 +10,8 @@ window.Sobres = (() => {
   const find = (id) => packs?.flatMap((p) => p.referencias).find((r) => r.id === id);
   const count = (p) => p.referencias.length === 1 ? '1 imagen' : `${p.referencias.length} imágenes`;
 
+  const about = (p, sep = ' · ') => [p.detalle, count(p)].filter(Boolean).join(sep);
+
   /* El dibujo es un solo SVG. Al rasgarse se ve dos veces, recortado por la misma línea dentada */
   function envelope(p) {
     const e = el('span', { className: 'pk-env' }, el('i', { className: 'pk-glow' }), el('span', { className: 'pk-tilt' }, el('i', { className: 'pk-body' }), el('i', { className: 'pk-strip' }), el('i', { className: 'pk-sheen' })));
@@ -19,9 +21,9 @@ window.Sobres = (() => {
     return e;
   }
   function card(p) {
-    const env = envelope(p), a = el('a', { className: 'pk-card', href: app.url({ s: p.id }) }, env, el('strong', { textContent: p.nombre }), el('small', { textContent: `${p.detalle} · ${count(p)}` }));
+    const env = envelope(p), a = el('a', { className: 'pk-card', href: app.url({ s: p.id }) }, env, el('strong', { textContent: p.nombre }), el('small', { textContent: about(p) }));
     a.dataset.s = p.id;
-    a.setAttribute('aria-label', `Abrir el sobre ${p.nombre}. ${p.detalle}, ${count(p)}`);
+    a.setAttribute('aria-label', `Abrir el sobre ${p.nombre}. ${about(p, ', ')}`);
     // Las imágenes se piden al acercarse, para que estén listas al abrir
     a.onpointerenter = a.onfocus = () => { for (const r of p.referencias) new Image().src = r.thumb; a.onpointerenter = a.onfocus = null; };
     a.onpointermove = (e) => {
@@ -104,7 +106,7 @@ window.Sobres = (() => {
       if (before) $('pk-list').querySelector(`[data-s="${before}"]`)?.focus();
       return;
     }
-    $('pk-title').textContent = p.nombre; $('pk-text').textContent = p.texto; $('pk-count').textContent = `${p.detalle} · ${count(p)}`;
+    $('pk-title').textContent = p.nombre; $('pk-text').textContent = p.texto; $('pk-count').textContent = about(p);
     const hint = $('pk-hint'); hint.textContent = '';
     $('pk-pal').replaceChildren(...p.colors.map((c) => {
       const b = el('button', { type: 'button', title: `Copiar ${c}` }); b.style.background = c; b.setAttribute('aria-label', `Copiar ${c}`);

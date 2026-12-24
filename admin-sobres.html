@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editor de sobres · WebReferences</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="top">
+  <span class="brand"><img src="icono.svg" alt="" width="30" height="30">Editor</span>
+  <nav class="tabs" aria-label="Editor"><a href="admin.html">Referencias</a><a href="admin-sobres.html" aria-current="page">Sobres</a></nav>
+  <div class="space" id="space" hidden><span></span><meter min="0" max="1000" high="500"></meter></div>
+  <a href="./?ver=sobres" target="_blank">Ver la web</a>
+  <button class="btn" id="publish" type="button" disabled>Publicar</button>
+</header>
+<main>
+  <div class="bar"><p id="status" role="status"></p>
+    <button class="btn main" id="new" type="button">Nuevo sobre</button>
+    <button class="btn" id="close" type="button" hidden>Cerrar</button>
+    <button class="btn main" id="save" type="button" hidden>Guardar sobre</button>
+  </div>
+  <section id="shelf"><div class="packs" id="packs"></div></section>
+  <section id="edit" hidden>
+    <div class="pack">
+      <div class="cover">
+        <div id="env"></div>
+        <label id="zoom-box">Zoom de la portada<input type="range" id="zoom" min="1" max="3" step=".01"></label>
+        <p>Arrastra la foto para encuadrarla. También con las flechas del teclado.</p>
+      </div>
+      <div>
+        <div class="f">
+          <label>Nombre<input id="nombre" placeholder="Alien"></label>
+          <label>Detalle<input id="detalle" placeholder="Película, 1979"></label>
+          <label class="wide">Texto<textarea id="texto" placeholder="Una o dos frases sobre qué se aprende de estas imágenes"></textarea></label>
+        </div>
+        <div class="drop">
+          <strong>Arrastra imágenes o pégalas con Ctrl+V</strong>
+          <p>La primera será la portada. Luego puedes elegir otra.</p>
+          <button class="btn main" id="pick" type="button">Elegir imágenes</button>
+          <input type="file" id="files" accept="image/*" multiple hidden>
+        </div>
+        <button class="btn del" id="remove" type="button">Eliminar este sobre</button>
+      </div>
+    </div>
+    <h2 id="refs-title"></h2>
+    <div class="all" id="all"><div class="f">
+      <label>Autor para las que no tienen<input id="all-author"></label>
+      <label>Enlace para las que no tienen<input id="all-source" placeholder="https://"></label>
+      <span></span>
+      <button class="btn" id="apply" type="button">Aplicar</button>
+    </div></div>
+    <div class="refs" id="refs"></div>
+  </section>
+</main>
+<script src="colores.js"></script>
+<script src="editor.js"></script>
+<script src="envoltorio.js"></script>
+<script src="admin-sobres.js"></script>
+</body>
+</html>

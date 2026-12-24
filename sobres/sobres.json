@@ -519,7 +519,13 @@
             }
           ]
         }
-      ]
+      ],
+      "portada": {
+        "src": "sobres/dune/09.webp",
+        "x": 0.365,
+        "y": 0.5,
+        "zoom": 1
+      }
     },
     {
       "id": "blade-runner-2049",
@@ -1042,7 +1048,13 @@
           ],
           "grande": true
         }
-      ]
+      ],
+      "portada": {
+        "src": "sobres/blade-runner-2049/12.webp",
+        "x": 0.39,
+        "y": 0.5,
+        "zoom": 1
+      }
     }
   ]
 }
