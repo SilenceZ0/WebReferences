@@ -1581,6 +1581,282 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tower-dungeon",
+      "nombre": "Tower Dungeon",
+      "detalle": "Manga, tomo 1, 2024",
+      "texto": "Una torre caída del cielo, armaduras abolladas y monstruos en la penumbra. Fantasía medieval dibujada con ojo de arquitecto.",
+      "sobre": "sobres/tower-dungeon/sobre-302042bd.svg",
+      "colors": [
+        "#6e8c94",
+        "#000001",
+        "#d4dee2",
+        "#4d493e",
+        "#b5b19e",
+        "#6c6b63",
+        "#26211b",
+        "#fefefe"
+      ],
+      "portada": {
+        "src": "sobres/tower-dungeon/0bac256e.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 0.91
+      },
+      "referencias": [
+        {
+          "title": "Portada inglesa",
+          "author": "Tsutomu Nihei",
+          "source": "https://www.anime-atelier.com/review-tower-dungeon-vol-1/",
+          "notes": "Portada del tomo 1, edición inglesa.",
+          "colors": [
+            "#000000",
+            "#9da3aa",
+            "#fcfcfc",
+            "#36353a",
+            "#7f7a75",
+            "#e1d3ce",
+            "#5d5956",
+            "#b8bdc2"
+          ],
+          "id": "sobre-tower-dungeon-0bac256e",
+          "thumb": "sobres/tower-dungeon/0bac256e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/0bac256e.webp",
+              "w": 1502,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Portada japonesa",
+          "author": "Tsutomu Nihei",
+          "source": "https://www.kodansha.co.jp/comic/products/0000386075",
+          "notes": "Portada del tomo 1, edición japonesa (Kodansha, 2024).",
+          "colors": [
+            "#010102",
+            "#7491a1",
+            "#f6f9fa",
+            "#264b54",
+            "#4e7174",
+            "#cecbd0",
+            "#152731",
+            "#9bacba"
+          ],
+          "id": "sobre-tower-dungeon-3c42aa34",
+          "thumb": "sobres/tower-dungeon/3c42aa34-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/3c42aa34.webp",
+              "w": 640,
+              "h": 911
+            }
+          ]
+        },
+        {
+          "title": "Caballero de armadura negra",
+          "author": "Tsutomu Nihei",
+          "source": "https://www.thecomiccrush.com/crush-manga/tower-dungeon-vol-1",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#000000",
+            "#dcdcdc",
+            "#747474",
+            "#343434",
+            "#acacac",
+            "#ffffff",
+            "#545454",
+            "#1b1b1b"
+          ],
+          "id": "sobre-tower-dungeon-ae8cf72e",
+          "thumb": "sobres/tower-dungeon/ae8cf72e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/ae8cf72e.webp",
+              "w": 1022,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Yuva con el sombrero en la mano",
+          "author": "Tsutomu Nihei",
+          "source": "https://www.thecomiccrush.com/crush-manga/tower-dungeon-vol-1",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#000000",
+            "#dddddd",
+            "#747474",
+            "#3b3b3b",
+            "#acacac",
+            "#fefefe",
+            "#1b1b1b",
+            "#545454"
+          ],
+          "id": "sobre-tower-dungeon-e04eebd0",
+          "thumb": "sobres/tower-dungeon/e04eebd0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/e04eebd0.webp",
+              "w": 777,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Emisarios ante la capitana",
+          "author": "Tsutomu Nihei",
+          "source": "https://www.thecomiccrush.com/crush-manga/tower-dungeon-vol-1",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#000000",
+            "#fefefe",
+            "#949494",
+            "#cccccc",
+            "#434343",
+            "#6c6c6c",
+            "#232323",
+            "#e1e1e1"
+          ],
+          "id": "sobre-tower-dungeon-26fe216c",
+          "thumb": "sobres/tower-dungeon/26fe216c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/26fe216c.webp",
+              "w": 775,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "La princesa y la torre",
+          "author": "Tsutomu Nihei",
+          "source": "https://www.thecomiccrush.com/crush-manga/tower-dungeon-vol-1",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#fefefe",
+            "#000000",
+            "#d3d3d3",
+            "#949494",
+            "#323232",
+            "#646464",
+            "#b4b4b4",
+            "#4b4b4b"
+          ],
+          "id": "sobre-tower-dungeon-4bfd959c",
+          "thumb": "sobres/tower-dungeon/4bfd959c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/4bfd959c.webp",
+              "w": 886,
+              "h": 1377
+            }
+          ]
+        },
+        {
+          "title": "Columnas y arcos de la torre",
+          "author": "Tsutomu Nihei",
+          "source": "https://librarycomic.com/graphic-novel-review-tower-dungeon-volume-1-by-tsutomu-nihei/",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#aaa28e",
+            "#524c44",
+            "#e0e3d5",
+            "#76786f",
+            "#231e1a",
+            "#c9c6b4",
+            "#6d624f",
+            "#42382e"
+          ],
+          "grande": true,
+          "id": "sobre-tower-dungeon-6999c64d",
+          "thumb": "sobres/tower-dungeon/6999c64d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/6999c64d.webp",
+              "w": 2000,
+              "h": 1345
+            }
+          ]
+        },
+        {
+          "title": "Combate en la oscuridad",
+          "author": "Tsutomu Nihei",
+          "source": "https://librarycomic.com/graphic-novel-review-tower-dungeon-volume-1-by-tsutomu-nihei/",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#30271e",
+            "#e2e4d5",
+            "#91826f",
+            "#c2b197",
+            "#555046",
+            "#9da29b",
+            "#bf926a",
+            "#c6c8b6"
+          ],
+          "id": "sobre-tower-dungeon-6ea36dcc",
+          "thumb": "sobres/tower-dungeon/6ea36dcc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/6ea36dcc.webp",
+              "w": 2000,
+              "h": 1465
+            }
+          ]
+        },
+        {
+          "title": "La guardia real",
+          "author": "Tsutomu Nihei",
+          "source": "https://animeuknews.net/2025/11/tower-dungeon-volumes-1-2-review",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#ebece4",
+            "#73715e",
+            "#49483f",
+            "#b1a99f",
+            "#cac9be",
+            "#8e9185",
+            "#a77939",
+            "#5c5b54"
+          ],
+          "id": "sobre-tower-dungeon-20326384",
+          "thumb": "sobres/tower-dungeon/20326384-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/20326384.webp",
+              "w": 1178,
+              "h": 1780
+            }
+          ]
+        },
+        {
+          "title": "Guerreros esqueleto",
+          "author": "Tsutomu Nihei",
+          "source": "https://animeuknews.net/2025/11/tower-dungeon-volumes-1-2-review",
+          "notes": "Página del tomo 1 de Tower Dungeon.",
+          "colors": [
+            "#504f4b",
+            "#dbd5c7",
+            "#959ea0",
+            "#2d2d30",
+            "#767975",
+            "#b6b9ac",
+            "#f4f9f4",
+            "#68655f"
+          ],
+          "id": "sobre-tower-dungeon-c3e9c378",
+          "thumb": "sobres/tower-dungeon/c3e9c378-mini.webp",
+          "images": [
+            {
+              "src": "sobres/tower-dungeon/c3e9c378.webp",
+              "w": 1386,
+              "h": 2048
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -7,10 +7,13 @@ window.Envoltorio = (() => {
   const vivid = (h) => { const c = rgb(h); return (Math.max(...c) - Math.min(...c)) * Math.min(1, light(h) / 70); };
   const range = (from, to, step) => Array.from({ length: Math.ceil((to - from) / step) }, (_, i) => from + i * step);
 
+  // Lo más que se puede alejar: la foto llega hasta debajo de las dos bandas metalizadas (46 px cada una)
+  const minZoom = (iw, ih) => Math.max(W / iw, (H - 90) / ih) / Math.max(W / iw, H / ih);
+
   /* Encuadre: x, y son el centro (0 a 1) y zoom 1 es la foto cubriendo justo el sobre */
   function frame(iw, ih, { x, y, zoom }) {
     const k = Math.max(W / iw, H / ih) * zoom, w = iw * k, h = ih * k;
-    const cx = Math.min(w - W / 2, Math.max(W / 2, x * w)), cy = Math.min(h - H / 2, Math.max(H / 2, y * h));
+    const cx = Math.min(w - W / 2, Math.max(W / 2, x * w)), cy = h < H ? h / 2 : Math.min(h - H / 2, Math.max(H / 2, y * h));
     return { left: W / 2 - cx, top: H / 2 - cy, w, h, x: cx / w, y: cy / h };
   }
 
@@ -40,5 +43,5 @@ window.Envoltorio = (() => {
     x.imageSmoothingQuality = 'high'; x.drawImage(img, b.left * k, b.top * k, b.w * k, b.h * k);
     return svg(c.toDataURL('image/jpeg', .87), { left: 0, top: 0, w: W, h: H }, colors);
   }
-  return { W, H, frame, svg, bake, vivid };
+  return { W, H, minZoom, frame, svg, bake, vivid };
 })();

@@ -92,6 +92,8 @@
       photo = { ref: c, img };
       box.innerHTML = Envoltorio.svg(c.url, { left: 0, top: 0, w: 1, h: 1 }, c.colors);
     }
+    // Se redondea hacia arriba, al paso del control, para que nunca quede hueco
+    $('zoom').min = Math.ceil(Envoltorio.minZoom(photo.img.naturalWidth, photo.img.naturalHeight) * 100) / 100; $('zoom').value = pack.crop.zoom;
     place();
   }
   function place() {
