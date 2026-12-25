@@ -1879,6 +1879,533 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sergey-kolesov",
+      "nombre": "Sergey Kolesov",
+      "categoria": "artistas",
+      "detalle": "Artista, Dishonored 2",
+      "texto": "Uno de los artistas principales de Dishonored 2. Caras talladas a planos, luz teatral y color que manda sobre la línea.",
+      "sobre": "sobres/sergey-kolesov/sobre-b71108a0.svg",
+      "colors": [
+        "#d24421",
+        "#12061c",
+        "#f1e473",
+        "#4b9cd3",
+        "#712c22",
+        "#adb38d",
+        "#4c3fb9",
+        "#aa6e42"
+      ],
+      "portada": {
+        "src": "sobres/sergey-kolesov/1e74fbd9.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Emily al ataque",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/1ZBmG",
+          "notes": "Ilustración para la portada de Game Informer. Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#18070c",
+            "#4a545c",
+            "#53331c",
+            "#7b8d93",
+            "#1f2739",
+            "#a5cac2",
+            "#62695d",
+            "#724522"
+          ],
+          "id": "sobre-sergey-kolesov-fdbf779c",
+          "thumb": "sobres/sergey-kolesov/fdbf779c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/fdbf779c.webp",
+              "w": 1920,
+              "h": 1263
+            }
+          ]
+        },
+        {
+          "title": "Corvo al ataque",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/8ZyB6",
+          "notes": "Ilustración para la portada de Game Informer. Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#e5f8ed",
+            "#22070c",
+            "#74897c",
+            "#524d3c",
+            "#c3c38c",
+            "#666956",
+            "#aba26c",
+            "#34291e"
+          ],
+          "id": "sobre-sergey-kolesov-aaf7c76a",
+          "thumb": "sobres/sergey-kolesov/aaf7c76a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/aaf7c76a.webp",
+              "w": 1920,
+              "h": 1267
+            }
+          ]
+        },
+        {
+          "title": "Emily Kaldwin, retrato",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/n1JPe",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#010101",
+            "#a2755c",
+            "#5a3325",
+            "#c2b196",
+            "#242730",
+            "#8d4e41",
+            "#7d655b",
+            "#45494a"
+          ],
+          "id": "sobre-sergey-kolesov-4c0d6b67",
+          "thumb": "sobres/sergey-kolesov/4c0d6b67-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/4c0d6b67.webp",
+              "w": 1280,
+              "h": 1806
+            }
+          ]
+        },
+        {
+          "title": "Corvo Attano, retrato",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/n1JPe",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#010101",
+            "#85614e",
+            "#c2a692",
+            "#31272b",
+            "#623d2c",
+            "#a27d6a",
+            "#535353",
+            "#0f1620"
+          ],
+          "id": "sobre-sergey-kolesov-e9dc7087",
+          "thumb": "sobres/sergey-kolesov/e9dc7087-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/e9dc7087.webp",
+              "w": 1280,
+              "h": 1806
+            }
+          ]
+        },
+        {
+          "title": "Emily Kaldwin en guardia",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/n1JPe",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#576b88",
+            "#2c1e30",
+            "#3f4854",
+            "#88929a",
+            "#050102",
+            "#75595e",
+            "#5b5453",
+            "#32343c"
+          ],
+          "id": "sobre-sergey-kolesov-44509490",
+          "thumb": "sobres/sergey-kolesov/44509490-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/44509490.webp",
+              "w": 1920,
+              "h": 1103
+            }
+          ]
+        },
+        {
+          "title": "Traje de Corvo",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/n1JPe",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#625a54",
+            "#0c0f20",
+            "#92938d",
+            "#363942",
+            "#707679",
+            "#895d50",
+            "#464c53",
+            "#222532"
+          ],
+          "id": "sobre-sergey-kolesov-431bf246",
+          "thumb": "sobres/sergey-kolesov/431bf246-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/431bf246.webp",
+              "w": 1920,
+              "h": 1364
+            }
+          ]
+        },
+        {
+          "title": "El duque en su palanquín",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/3mOXE",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#b9bc8d",
+            "#2a161b",
+            "#795e42",
+            "#8b8c73",
+            "#921613",
+            "#3f4148",
+            "#b98649",
+            "#5b1c16"
+          ],
+          "grande": true,
+          "id": "sobre-sergey-kolesov-f02b7566",
+          "thumb": "sobres/sergey-kolesov/f02b7566-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/f02b7566.webp",
+              "w": 1920,
+              "h": 695
+            }
+          ]
+        },
+        {
+          "title": "El trono",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/vwYZa",
+          "notes": "Ilustración de la sala del trono. Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#0e1c2a",
+            "#7d898c",
+            "#45525c",
+            "#edf5f9",
+            "#263649",
+            "#556d81",
+            "#62331a",
+            "#422b23"
+          ],
+          "id": "sobre-sergey-kolesov-198185cf",
+          "thumb": "sobres/sergey-kolesov/198185cf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/198185cf.webp",
+              "w": 1600,
+              "h": 1757
+            }
+          ]
+        },
+        {
+          "title": "Luca Abele, retrato",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/8ngXw",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#030303",
+            "#ccc8ac",
+            "#8b2c24",
+            "#918976",
+            "#523629",
+            "#9d6a4c",
+            "#714f22",
+            "#bb8d6b"
+          ],
+          "id": "sobre-sergey-kolesov-e0fdeb5e",
+          "thumb": "sobres/sergey-kolesov/e0fdeb5e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/e0fdeb5e.webp",
+              "w": 1288,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Kirin Jindosh, retrato",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/Vl2lg",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#01010c",
+            "#cba37c",
+            "#363944",
+            "#935d4b",
+            "#e1dcae",
+            "#713825",
+            "#9d8472",
+            "#4c1b0e"
+          ],
+          "id": "sobre-sergey-kolesov-03e4c67b",
+          "thumb": "sobres/sergey-kolesov/03e4c67b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/03e4c67b.webp",
+              "w": 941,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Alexandria Hypatia, retrato",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/8ngXw",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#020001",
+            "#8c6c59",
+            "#42261a",
+            "#cbbcab",
+            "#ac9582",
+            "#733e30",
+            "#162029",
+            "#544a44"
+          ],
+          "id": "sobre-sergey-kolesov-2be96c92",
+          "thumb": "sobres/sergey-kolesov/2be96c92-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/2be96c92.webp",
+              "w": 1058,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Aramis Stilton",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/zRZLZ",
+          "notes": "Dishonored 2 (2016), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#1b050b",
+            "#933d2a",
+            "#e4b285",
+            "#4b3532",
+            "#c27c5b",
+            "#c4431c",
+            "#fcdcbc",
+            "#846662"
+          ],
+          "id": "sobre-sergey-kolesov-191f9237",
+          "thumb": "sobres/sergey-kolesov/191f9237-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/191f9237.webp",
+              "w": 921,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Daud, retrato",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/ldPWz",
+          "notes": "Dishonored: La muerte del Forastero (2017), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#000000",
+            "#7b4a3d",
+            "#ceb89f",
+            "#421c1d",
+            "#9e8876",
+            "#e6e2ce",
+            "#5a342d",
+            "#956957"
+          ],
+          "id": "sobre-sergey-kolesov-b573fce4",
+          "thumb": "sobres/sergey-kolesov/b573fce4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/b573fce4.webp",
+              "w": 910,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Luca Abele según Delilah",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/8zAzw",
+          "notes": "Cuadro pintado por Delilah dentro de Dishonored 2. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#dd491f",
+            "#e6cb73",
+            "#3040c5",
+            "#530608",
+            "#940603",
+            "#274262",
+            "#814396",
+            "#05051c"
+          ],
+          "id": "sobre-sergey-kolesov-1e74fbd9",
+          "thumb": "sobres/sergey-kolesov/1e74fbd9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/1e74fbd9.webp",
+              "w": 990,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Breanna Ashworth según Delilah",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/8zAzw",
+          "notes": "Cuadro pintado por Delilah dentro de Dishonored 2. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#130304",
+            "#57b0be",
+            "#8b452a",
+            "#f5764a",
+            "#9aeaec",
+            "#ac8aa6",
+            "#aa7b5d",
+            "#5b7e83"
+          ],
+          "id": "sobre-sergey-kolesov-8c9c9d43",
+          "thumb": "sobres/sergey-kolesov/8c9c9d43-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/8c9c9d43.webp",
+              "w": 990,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Delilah y el emperador",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/5OAO1",
+          "notes": "Cuadro pintado por Delilah dentro de Dishonored 2. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#4a9bd3",
+            "#1b0d35",
+            "#234582",
+            "#9c4253",
+            "#356bb4",
+            "#633153",
+            "#84c4d2",
+            "#2f4057"
+          ],
+          "id": "sobre-sergey-kolesov-ee6eab6f",
+          "thumb": "sobres/sergey-kolesov/ee6eab6f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/ee6eab6f.webp",
+              "w": 1263,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Delilah y el guardia",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/5OAO1",
+          "notes": "Cuadro pintado por Delilah dentro de Dishonored 2. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#0e0630",
+            "#3cbad5",
+            "#691e24",
+            "#dad59b",
+            "#3e626d",
+            "#9c8255",
+            "#1a3532",
+            "#3b93ab"
+          ],
+          "id": "sobre-sergey-kolesov-962c98df",
+          "thumb": "sobres/sergey-kolesov/962c98df-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/962c98df.webp",
+              "w": 1263,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "La sala del trono según Delilah",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/YxNz3",
+          "notes": "Cuadro pintado por Delilah dentro de Dishonored 2. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#74321b",
+            "#e9493e",
+            "#1d0711",
+            "#d1c3bc",
+            "#6b739c",
+            "#859176",
+            "#433b53",
+            "#531312"
+          ],
+          "id": "sobre-sergey-kolesov-a19d1ac2",
+          "thumb": "sobres/sergey-kolesov/a19d1ac2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/a19d1ac2.webp",
+              "w": 1600,
+              "h": 965
+            }
+          ]
+        },
+        {
+          "title": "El árbol",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/YxNz3",
+          "notes": "Cuadro pintado por Delilah dentro de Dishonored 2. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#b4351c",
+            "#7db254",
+            "#070512",
+            "#2b542d",
+            "#72241c",
+            "#847a34",
+            "#441513",
+            "#b9da8c"
+          ],
+          "id": "sobre-sergey-kolesov-8c1df4b5",
+          "thumb": "sobres/sergey-kolesov/8c1df4b5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/8c1df4b5.webp",
+              "w": 1600,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Pintura para Deathloop",
+          "author": "Sergey Kolesov",
+          "source": "https://www.artstation.com/artwork/rAnObe",
+          "notes": "Deathloop (2021), Arkane Studios. Dirección de arte: Sébastien Mitton.",
+          "colors": [
+            "#f3e86f",
+            "#d0773f",
+            "#000000",
+            "#4c311e",
+            "#8c613f",
+            "#eba334",
+            "#842b1c",
+            "#ae9a71"
+          ],
+          "id": "sobre-sergey-kolesov-a940d6cc",
+          "thumb": "sobres/sergey-kolesov/a940d6cc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/sergey-kolesov/a940d6cc.webp",
+              "w": 1920,
+              "h": 1253
+            }
+          ]
+        }
+      ]
     }
   ]
 }
