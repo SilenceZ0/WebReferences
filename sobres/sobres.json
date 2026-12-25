@@ -3409,6 +3409,1036 @@
           ]
         }
       ]
+    },
+    {
+      "id": "star-wars-jedi-survivor",
+      "nombre": "Star Wars Jedi: Survivor",
+      "categoria": "videojuegos",
+      "detalle": "Respawn, 2023",
+      "texto": "Del boceto al modelo: los mundos, personajes, criaturas y droides que el equipo creó para el viaje de Cal Kestis.",
+      "sobre": "sobres/star-wars-jedi-survivor/sobre-60e88086.svg",
+      "colors": [
+        "#ba946e",
+        "#140e19",
+        "#f3fcfd",
+        "#735c4c",
+        "#8aa4bb",
+        "#323e53",
+        "#195a3e",
+        "#d5ccc3"
+      ],
+      "portada": {
+        "src": "sobres/star-wars-jedi-survivor/866cbab5.webp",
+        "x": 0.8125,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Cal y BD-1 ante Koboh, arte de portada",
+          "author": "Bruno Werneck",
+          "source": "https://www.artstation.com/artwork/NyOmDb",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#cfdaf0",
+            "#49362a",
+            "#bb9573",
+            "#75818d",
+            "#e3c4ab",
+            "#7b5b45",
+            "#a1afc9",
+            "#fcfaf4"
+          ],
+          "grande": true,
+          "id": "sobre-star-wars-jedi-survivor-866cbab5",
+          "thumb": "sobres/star-wars-jedi-survivor/866cbab5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/866cbab5.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Coruscant, escena inicial",
+          "author": "George Rushing",
+          "source": "https://www.artstation.com/artwork/QX4Eql",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#6a96b2",
+            "#332b25",
+            "#b7d8e3",
+            "#736a5c",
+            "#5a453b",
+            "#a2a9a6",
+            "#8dbad3",
+            "#ecf3f2"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-8edf3e9a",
+          "thumb": "sobres/star-wars-jedi-survivor/8edf3e9a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/8edf3e9a.webp",
+              "w": 1920,
+              "h": 920
+            }
+          ]
+        },
+        {
+          "title": "Barrio pobre de Coruscant",
+          "author": "George Rushing",
+          "source": "https://www.artstation.com/artwork/8bArEw",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#180707",
+            "#456293",
+            "#9db9c5",
+            "#824c2a",
+            "#3b4354",
+            "#5b848b",
+            "#442a1c",
+            "#957b66"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-f7b5fecb",
+          "thumb": "sobres/star-wars-jedi-survivor/f7b5fecb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/f7b5fecb.webp",
+              "w": 1920,
+              "h": 1065
+            }
+          ]
+        },
+        {
+          "title": "Cámara fría en Coruscant",
+          "author": "Gaëlle Seguillon",
+          "source": "https://www.artstation.com/artwork/DvgeV0",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#040f20",
+            "#0f5b3a",
+            "#4ac19c",
+            "#558a9b",
+            "#3c8364",
+            "#233c34",
+            "#3c6264",
+            "#edfcf9"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-71e1550c",
+          "thumb": "sobres/star-wars-jedi-survivor/71e1550c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/71e1550c.webp",
+              "w": 1920,
+              "h": 817
+            }
+          ]
+        },
+        {
+          "title": "Camarero de varios brazos, idea inicial",
+          "author": "Gabriel Yeganyan",
+          "source": "https://www.artstation.com/artwork/L4DeJR",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#171e28",
+            "#b3754c",
+            "#b3c3c3",
+            "#62341e",
+            "#435b63",
+            "#8a969c",
+            "#745b4b",
+            "#e1f2ef"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-a00c2abe",
+          "thumb": "sobres/star-wars-jedi-survivor/a00c2abe-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/a00c2abe.webp",
+              "w": 1920,
+              "h": 1048
+            }
+          ]
+        },
+        {
+          "title": "Escenario de la cantina de Pyloon",
+          "author": "George Rushing",
+          "source": "https://www.artstation.com/artwork/290owy",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#220706",
+            "#94a4bb",
+            "#835d11",
+            "#4b3213",
+            "#b47d7c",
+            "#63758c",
+            "#823936",
+            "#cae5f2"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-0b5515fd",
+          "thumb": "sobres/star-wars-jedi-survivor/0b5515fd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/0b5515fd.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Exterior de la cantina de Pyloon",
+          "author": "George Rushing",
+          "source": "https://www.artstation.com/artwork/QX4w38",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#b4686e",
+            "#1b2434",
+            "#4d5a74",
+            "#633b2b",
+            "#c36b2c",
+            "#82757d",
+            "#e5d5c4",
+            "#e4a46b"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-8e6861f2",
+          "thumb": "sobres/star-wars-jedi-survivor/8e6861f2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/8e6861f2.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Campamento de los Bedlam Raiders",
+          "author": "George Rushing",
+          "source": "https://www.artstation.com/artwork/49nGx1",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#321e0d",
+            "#827d72",
+            "#634c2b",
+            "#bba46d",
+            "#b3743a",
+            "#110704",
+            "#453923",
+            "#8a6d43"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-7da0415f",
+          "thumb": "sobres/star-wars-jedi-survivor/7da0415f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/7da0415f.webp",
+              "w": 1920,
+              "h": 998
+            }
+          ]
+        },
+        {
+          "title": "Pasillo de la Lucrehulk",
+          "author": "Gaëlle Seguillon",
+          "source": "https://www.artstation.com/artwork/xD8Z9R",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#230d0e",
+            "#b33e42",
+            "#535b63",
+            "#c1ae99",
+            "#6b3333",
+            "#3b3334",
+            "#857c7b",
+            "#735b4e"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-b738db4e",
+          "thumb": "sobres/star-wars-jedi-survivor/b738db4e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/b738db4e.webp",
+              "w": 1920,
+              "h": 818
+            }
+          ]
+        },
+        {
+          "title": "Prospector's Folly, la montaña de Koboh",
+          "author": "Bruno Werneck",
+          "source": "https://www.artstation.com/artwork/zPZDxq",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#a5b2c4",
+            "#3d3d49",
+            "#faf4f6",
+            "#7c7c53",
+            "#161b22",
+            "#6b6c73",
+            "#8e95a4",
+            "#d0cfe2"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-1022499e",
+          "thumb": "sobres/star-wars-jedi-survivor/1022499e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/1022499e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Bygone Settlement, en Koboh",
+          "author": "Bruno Werneck",
+          "source": "https://www.artstation.com/artwork/qeWl6n",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#fbf5f3",
+            "#3c3225",
+            "#bc916c",
+            "#030201",
+            "#6a6255",
+            "#dab799",
+            "#271807",
+            "#a37554"
+          ],
+          "grande": true,
+          "id": "sobre-star-wars-jedi-survivor-6dff0e6f",
+          "thumb": "sobres/star-wars-jedi-survivor/6dff0e6f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/6dff0e6f.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El polvo de Koboh, fases",
+          "author": "Gabriel Yeganyan",
+          "source": "https://www.artstation.com/artwork/n0k1x6",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#c3c1b5",
+            "#2a2316",
+            "#91764b",
+            "#5b4c3b",
+            "#aa9a7c",
+            "#e0decf",
+            "#73736c",
+            "#c4b28c"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-07aa6984",
+          "thumb": "sobres/star-wars-jedi-survivor/07aa6984-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/07aa6984.webp",
+              "w": 1920,
+              "h": 627
+            }
+          ]
+        },
+        {
+          "title": "Estructuras del pantano",
+          "author": "Gabriel Yeganyan",
+          "source": "https://www.artstation.com/artwork/XgK64D",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#86a2ba",
+            "#221615",
+            "#4b5e72",
+            "#b4573d",
+            "#343c43",
+            "#bccbdd",
+            "#9c7d73",
+            "#6b3d33"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-2b8b9844",
+          "thumb": "sobres/star-wars-jedi-survivor/2b8b9844-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/2b8b9844.webp",
+              "w": 1920,
+              "h": 767
+            }
+          ]
+        },
+        {
+          "title": "Cámara Jedi, exploración",
+          "author": "Gabriel Yeganyan",
+          "source": "https://www.artstation.com/artwork/6NlKZ5",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#0f110d",
+            "#444a44",
+            "#919683",
+            "#6b746b",
+            "#2c291e",
+            "#65563b",
+            "#556156",
+            "#457d82"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-ceb005ea",
+          "thumb": "sobres/star-wars-jedi-survivor/ceb005ea-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/ceb005ea.webp",
+              "w": 1920,
+              "h": 860
+            }
+          ]
+        },
+        {
+          "title": "Observatorio de Koboh, entorno 3D",
+          "author": "Ben Armstrong",
+          "source": "https://www.artstation.com/artwork/DvQRo0",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#000000",
+            "#b9cfdb",
+            "#4c6374",
+            "#64a2c5",
+            "#291e13",
+            "#2a3d4b",
+            "#8dbfd8",
+            "#6b8393"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-7085e2b1",
+          "thumb": "sobres/star-wars-jedi-survivor/7085e2b1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/7085e2b1.webp",
+              "w": 1920,
+              "h": 810
+            }
+          ]
+        },
+        {
+          "title": "Entre asteroides, exploración inicial",
+          "author": "Bruno Werneck",
+          "source": "https://www.artstation.com/artwork/obL2yk",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#0c1620",
+            "#2bd3ed",
+            "#256689",
+            "#e4f3c3",
+            "#839b8b",
+            "#1c425c",
+            "#2393b4",
+            "#b4cbab"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-778d8126",
+          "thumb": "sobres/star-wars-jedi-survivor/778d8126-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/778d8126.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Tanalorr al atardecer",
+          "author": "Bruno Werneck",
+          "source": "https://www.artstation.com/artwork/OGWbGJ",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#000000",
+            "#7b7483",
+            "#4b3a26",
+            "#cca36c",
+            "#8bc1a3",
+            "#43455b",
+            "#b4a4aa",
+            "#94744b"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-9ff33fd0",
+          "thumb": "sobres/star-wars-jedi-survivor/9ff33fd0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/9ff33fd0.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Tanalorr, vista general",
+          "author": "Bruno Werneck",
+          "source": "https://www.artstation.com/artwork/OGWbGJ",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#4b333b",
+            "#000000",
+            "#d9bbc6",
+            "#627cb4",
+            "#835e72",
+            "#ac8b9b",
+            "#eee4e9",
+            "#9cb3b3"
+          ],
+          "grande": true,
+          "id": "sobre-star-wars-jedi-survivor-b697c6c8",
+          "thumb": "sobres/star-wars-jedi-survivor/b697c6c8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/b697c6c8.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Cal Kestis",
+          "author": "Jordan Lamarre-Wan",
+          "source": "https://www.artstation.com/artwork/29R4PY",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#180e08",
+            "#6e797b",
+            "#373c40",
+            "#9fa3a8",
+            "#1c4d83",
+            "#ebfcfd",
+            "#a67961",
+            "#79523e"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-fe34f91d",
+          "thumb": "sobres/star-wars-jedi-survivor/fe34f91d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/fe34f91d.webp",
+              "w": 1920,
+              "h": 1312
+            }
+          ]
+        },
+        {
+          "title": "Bode Akuna",
+          "author": "Jordan Lamarre-Wan",
+          "source": "https://www.artstation.com/artwork/VJEqOR",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#363b42",
+            "#76797c",
+            "#29150e",
+            "#745136",
+            "#a37c5b",
+            "#abacad",
+            "#53534c",
+            "#dfe0df"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-88c8d731",
+          "thumb": "sobres/star-wars-jedi-survivor/88c8d731-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/88c8d731.webp",
+              "w": 1536,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Dagan Gera",
+          "author": "Jordan Lamarre-Wan",
+          "source": "https://www.artstation.com/artwork/Ry2ovv",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#1b1b1c",
+            "#6f7579",
+            "#8c332b",
+            "#5b3b2d",
+            "#fbf6ea",
+            "#896d45",
+            "#d14934",
+            "#b9ad9d"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-57a32a46",
+          "thumb": "sobres/star-wars-jedi-survivor/57a32a46-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/57a32a46.webp",
+              "w": 1920,
+              "h": 1312
+            }
+          ]
+        },
+        {
+          "title": "Dagan Gera en el tanque de bacta",
+          "author": "Jordan Lamarre-Wan",
+          "source": "https://www.artstation.com/artwork/PX91J4",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#000002",
+            "#4b6d82",
+            "#a4babd",
+            "#263844",
+            "#7496a9",
+            "#0d2027",
+            "#35536a",
+            "#636363"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-a1cbca39",
+          "thumb": "sobres/star-wars-jedi-survivor/a1cbca39-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/a1cbca39.webp",
+              "w": 1920,
+              "h": 1312
+            }
+          ]
+        },
+        {
+          "title": "Santari Khri",
+          "author": "Jordan Lamarre-Wan",
+          "source": "https://www.artstation.com/artwork/n0KP64",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#606770",
+            "#240b14",
+            "#343e48",
+            "#a7a89b",
+            "#6b4236",
+            "#8b6c4b",
+            "#4a2523",
+            "#898375"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-3c3fa061",
+          "thumb": "sobres/star-wars-jedi-survivor/3c3fa061-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/3c3fa061.webp",
+              "w": 1400,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Cere Junda",
+          "author": "Theo Stylianides",
+          "source": "https://www.artstation.com/artwork/GemOwQ",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#273a5a",
+            "#010d23",
+            "#ecfbfc",
+            "#007b03",
+            "#015219",
+            "#332b24",
+            "#85827d",
+            "#5d534a"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-ce4b824a",
+          "thumb": "sobres/star-wars-jedi-survivor/ce4b824a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/ce4b824a.webp",
+              "w": 1436,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Rayvis, el Gen'dai",
+          "author": "Theo Stylianides",
+          "source": "https://www.artstation.com/artwork/zPDY8m",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#f5f5f2",
+            "#2c2217",
+            "#c1baad",
+            "#746c63",
+            "#52453c",
+            "#95928d",
+            "#ddd9ce",
+            "#433226"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-eab75d55",
+          "thumb": "sobres/star-wars-jedi-survivor/eab75d55-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/eab75d55.webp",
+              "w": 1920,
+              "h": 1730
+            }
+          ]
+        },
+        {
+          "title": "Bedlam Raiders, variantes",
+          "author": "Theo Stylianides",
+          "source": "https://www.artstation.com/artwork/39baxA",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#ebe4db",
+            "#583027",
+            "#998d7e",
+            "#1c0e0b",
+            "#c5b9a6",
+            "#6b6255",
+            "#312917",
+            "#e1d0a7"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-6c00c375",
+          "thumb": "sobres/star-wars-jedi-survivor/6c00c375-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/6c00c375.webp",
+              "w": 1920,
+              "h": 966
+            }
+          ]
+        },
+        {
+          "title": "Lugarteniente con sable de luz",
+          "author": "Jordan Lamarre-Wan",
+          "source": "https://www.artstation.com/artwork/3900dY",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#191107",
+            "#878298",
+            "#74393c",
+            "#fbf5db",
+            "#bb6b3d",
+            "#4c381d",
+            "#5b5464",
+            "#2c2c32"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-bb780b0b",
+          "thumb": "sobres/star-wars-jedi-survivor/bb780b0b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/bb780b0b.webp",
+              "w": 1401,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Criatura con plumas, diseño",
+          "author": "Theo Stylianides",
+          "source": "https://www.artstation.com/artwork/AlkwJq",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#333c44",
+            "#be7a40",
+            "#843b1c",
+            "#6c635c",
+            "#230b05",
+            "#bcb6b2",
+            "#5c9495"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-2846e47c",
+          "thumb": "sobres/star-wars-jedi-survivor/2846e47c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/2846e47c.webp",
+              "w": 1920,
+              "h": 1404
+            }
+          ]
+        },
+        {
+          "title": "Bestia de Jedha, diseño",
+          "author": "Theo Stylianides",
+          "source": "https://www.artstation.com/artwork/AlkwJq",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#f9faf5",
+            "#8c5c24",
+            "#2c0e06",
+            "#dbbb21",
+            "#c3bdb5",
+            "#5b3b1b",
+            "#c29233",
+            "#bc6c22"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-c12442ca",
+          "thumb": "sobres/star-wars-jedi-survivor/c12442ca-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/c12442ca.webp",
+              "w": 1920,
+              "h": 1305
+            }
+          ]
+        },
+        {
+          "title": "Caza Z-95",
+          "author": "Theo Stylianides",
+          "source": "https://www.artstation.com/artwork/LRk2wR",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#060924",
+            "#2d4463",
+            "#8b2b26",
+            "#8d99a2",
+            "#626771",
+            "#cbced2",
+            "#1c2443",
+            "#455f8b"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-a201fe71",
+          "thumb": "sobres/star-wars-jedi-survivor/a201fe71-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/a201fe71.webp",
+              "w": 1920,
+              "h": 1121
+            }
+          ]
+        },
+        {
+          "title": "Cal Kestis, modelo",
+          "author": "Damon Woods",
+          "source": "https://www.artstation.com/artwork/8bRovm",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#35281e",
+            "#bb833b",
+            "#d4b29d",
+            "#83553b",
+            "#a00e19",
+            "#c4747c",
+            "#545a5c",
+            "#8c9493"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-2f800bcd",
+          "thumb": "sobres/star-wars-jedi-survivor/2f800bcd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/2f800bcd.webp",
+              "w": 1920,
+              "h": 1574
+            }
+          ]
+        },
+        {
+          "title": "Doma Dendra, modelo en el juego",
+          "author": "Jinho Jang",
+          "source": "https://www.artstation.com/artwork/ZlzOzX",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#745a45",
+            "#111721",
+            "#e1a56b",
+            "#4b352c",
+            "#ab7e5b",
+            "#548c82",
+            "#52556b",
+            "#dbf3f5"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-d720711a",
+          "thumb": "sobres/star-wars-jedi-survivor/d720711a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/d720711a.webp",
+              "w": 1920,
+              "h": 813
+            }
+          ]
+        },
+        {
+          "title": "DDEC, el droide DJ, modelo",
+          "author": "Evan Cwiertny",
+          "source": "https://www.artstation.com/artwork/8bPVEn",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#2c1c39",
+            "#cb6c64",
+            "#fddfab",
+            "#8d2d94",
+            "#7c2b32",
+            "#f25fe8",
+            "#9bb4ac",
+            "#eca295"
+          ],
+          "grande": true,
+          "id": "sobre-star-wars-jedi-survivor-3b2ef266",
+          "thumb": "sobres/star-wars-jedi-survivor/3b2ef266-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/3b2ef266.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Droideka de los Bedlam Raiders, modelo",
+          "author": "Evan Cwiertny",
+          "source": "https://www.artstation.com/artwork/NygVBN",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#0b192b",
+            "#d59b8b",
+            "#744136",
+            "#343c3a",
+            "#73726c",
+            "#a05d50",
+            "#dcd9ce",
+            "#9d9383"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-5de10fac",
+          "thumb": "sobres/star-wars-jedi-survivor/5de10fac-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/5de10fac.webp",
+              "w": 1529,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "BD-1, modelo",
+          "author": "Tim Wallace",
+          "source": "https://www.artstation.com/artwork/EvZ8z4",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#1d2d32",
+            "#000000",
+            "#a9937e",
+            "#434c4b",
+            "#791b1d",
+            "#b3dce6",
+            "#7b6e59",
+            "#c7c0b2"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-6e8688fc",
+          "thumb": "sobres/star-wars-jedi-survivor/6e8688fc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/6e8688fc.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Zee, droide de la Alta República, modelo",
+          "author": "Tim Wallace",
+          "source": "https://www.artstation.com/artwork/LRgwRK",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#000000",
+            "#9c733c",
+            "#444234",
+            "#c3b4a3",
+            "#cb9d53",
+            "#537592",
+            "#847c73",
+            "#f8f7f3"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-7c09655e",
+          "thumb": "sobres/star-wars-jedi-survivor/7c09655e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/7c09655e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Deslizador de Merrin, modelo",
+          "author": "Tim Wallace",
+          "source": "https://www.artstation.com/artwork/ao9Va0",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#000000",
+            "#bccde4",
+            "#685a39",
+            "#8592a3",
+            "#363933",
+            "#646c73",
+            "#9daec8",
+            "#201e0e"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-f0405447",
+          "thumb": "sobres/star-wars-jedi-survivor/f0405447-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/f0405447.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Bestia de Jedha, modelo",
+          "author": "Little Red Zombies",
+          "source": "https://www.artstation.com/artwork/6NoO4O",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#000000",
+            "#cb9b6a",
+            "#6b5333",
+            "#a47344",
+            "#ddc14e",
+            "#32261b",
+            "#a3936c",
+            "#4c3b24"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-2e6acf2b",
+          "thumb": "sobres/star-wars-jedi-survivor/2e6acf2b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/2e6acf2b.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Skriton, modelo",
+          "author": "Damon Woods",
+          "source": "https://www.artstation.com/artwork/aoDz0J",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#23190e",
+            "#584f51",
+            "#9a8565",
+            "#353539",
+            "#7a664c",
+            "#4d412e",
+            "#6a6568",
+            "#411e18"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-d5d02094",
+          "thumb": "sobres/star-wars-jedi-survivor/d5d02094-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/d5d02094.webp",
+              "w": 1920,
+              "h": 1050
+            }
+          ]
+        },
+        {
+          "title": "Sable de luz de Dagan Gera, modelo",
+          "author": "Evan Cwiertny",
+          "source": "https://www.artstation.com/artwork/kQm3Kl",
+          "notes": "Trabajo para Star Wars Jedi: Survivor (2023), de Respawn Entertainment.",
+          "colors": [
+            "#280d0b",
+            "#92765a",
+            "#dcdee3",
+            "#63442a",
+            "#b1aeac",
+            "#646867",
+            "#f2b589",
+            "#34312e"
+          ],
+          "id": "sobre-star-wars-jedi-survivor-aa503fbb",
+          "thumb": "sobres/star-wars-jedi-survivor/aa503fbb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-wars-jedi-survivor/aa503fbb.webp",
+              "w": 1920,
+              "h": 823
+            }
+          ]
+        }
+      ]
     }
   ]
 }
