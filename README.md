@@ -14,7 +14,7 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 
 ## Crear sobres
 
-1. En el editor, entra en **Sobres** y pulsa **Nuevo sobre**.
+1. En el editor, entra en **C0LLECTIONs** y pulsa **Nuevo sobre**.
 2. Ponle nombre, detalle y texto, y añade las imágenes. Elige la portada y arrástrala para encuadrarla.
 3. **Guardar sobre** lo guarda en tu PC. **Publicar** sube todo lo pendiente, también las referencias.
 
@@ -29,7 +29,7 @@ Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden en el es
 | `imagenes/<id>/` | Imágenes y miniatura de cada ficha |
 | `board.js` | BOARD: tableros con imágenes. Se guardan en el navegador (IndexedDB), no en el proyecto |
 | `tools.js`, `data/herramientas.json` | T00Ls: programas por fase, con precio, nivel y alternativas |
-| `sobres.js`, `sobres/` | S0BREs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su envoltorio en SVG, con la portada dentro |
+| `sobres.js`, `sobres/` | C0LLECTIONs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su envoltorio en SVG, con la portada dentro |
 | `iconos/` | Icono oficial de cada programa de T00Ls (campo `icono`; sin él salen las iniciales) |
 | `colores.js` | Extracción de paletas, común a la web y al editor |
 | `admin.html`, `admin.js` | Editor de referencias (solo guarda en local, con `serve.py`) |

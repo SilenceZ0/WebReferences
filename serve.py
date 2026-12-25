@@ -4,7 +4,7 @@ Uso:  python serve.py   (o doble clic en editor.bat)
   POST /__save     -> guarda una ficha en data/referencias.json y sus imágenes en imagenes/<id>/
   POST /__delete   -> elimina una ficha y su carpeta
   GET  /__publish  -> cambios pendientes de subir
-  POST /__sobre-save, /__sobre-delete, /__sobre-order -> lo mismo para S0BREs, en sobres/
+  POST /__sobre-save, /__sobre-delete, /__sobre-order -> lo mismo para C0LLECTIONs, en sobres/
   POST /__publish  -> git commit + push de data/, imagenes/ y sobres/
 Solo escucha en 127.0.0.1: no es accesible desde otros equipos.
 """

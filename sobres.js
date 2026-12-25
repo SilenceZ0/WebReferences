@@ -1,4 +1,4 @@
-/* S0BREs: packs temáticos que se abren. Datos en sobres/sobres.json; el sobre abierto (s) vive en la URL. */
+/* C0LLECTIONs: packs temáticos que se abren. Datos en sobres/sobres.json; el sobre abierto (s) vive en la URL. */
 window.Sobres = (() => {
   const $ = (id) => document.getElementById(id);
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };

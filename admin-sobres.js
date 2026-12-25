@@ -1,4 +1,4 @@
-/* Editor de S0BREs: crea, edita, ordena y borra sobres en local a través de serve.py. */
+/* Editor de C0LLECTIONs: crea, edita, ordena y borra sobres en local a través de serve.py. */
 (() => {
   const $ = (id) => document.getElementById(id);
   const { el, slug, uid, api, b64, canvas, encode, titleOf } = Editor;

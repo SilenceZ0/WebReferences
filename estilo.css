@@ -259,7 +259,7 @@ dialog h3{margin:0 0 10px;font-size:15px}
 .tl-alts button:hover{background:var(--line)}
 .tl-alts small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
 #tool .mini{grid-template-columns:repeat(6,1fr)}
-/* S0BREs */
+/* C0LLECTIONs */
 .pk{padding:4px 16px 0}
 .pk-intro{margin:4px 0 0;font-size:18px}
 #pk-msg{margin:0;color:var(--soft)}
@@ -344,7 +344,7 @@ dialog h3{margin:0 0 10px;font-size:15px}
   .wall{grid-template-columns:repeat(3,1fr);gap:3px;padding:0 3px}
   .bd-bar{padding-inline:10px}#bd-name{width:130px}.bd-bar>button,.bd-bar summary{padding:0 10px;font-size:14px}
   .bd-acts{left:8px;right:8px;bottom:62px;max-width:none;justify-content:center}.bd-acts button{padding:0 9px;font-size:14px}.bd-zoom{right:8px;bottom:12px}
-  .sort{width:100%;gap:0;justify-content:space-between}.tools .sort button{padding:0 3px;font-size:14px}
+  .tools .sort{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:0}.tools .sort button{padding:0 3px;font-size:15px}
   .tl-phases{grid-template-columns:1fr 1fr}.tl-phases button{min-height:58px}
   #tool{padding:0 16px 16px}#tool dl{grid-template-columns:1fr;gap:0}#tool dd{margin-bottom:9px}.tl-two{grid-template-columns:1fr}
   .p-wall{grid-template-columns:repeat(3,1fr)}#picker{padding:0 12px 12px}
