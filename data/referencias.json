@@ -6287,6 +6287,108 @@
           "h": 1200
         }
       ]
+    },
+    {
+      "id": "a1808bff",
+      "title": "",
+      "author": "Denis Melnychenko",
+      "source": "https://www.artstation.com/deniboy",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-25T22:02:24.508Z",
+      "colors": [
+        "#fdfcf4",
+        "#f67e71",
+        "#e22e19",
+        "#64120e",
+        "#9fa096",
+        "#55635e",
+        "#172d39",
+        "#e2cebc"
+      ],
+      "thumb": "imagenes/a1808bff/mini-e6bf79b7.webp",
+      "images": [
+        {
+          "src": "imagenes/a1808bff/17eb1716.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "9357b4b9",
+      "title": "",
+      "author": "Denis Melnychenko",
+      "source": "https://www.artstation.com/deniboy",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-25T22:02:24.533Z",
+      "colors": [
+        "#faf6f2",
+        "#f4453b",
+        "#0e2430",
+        "#f4897d",
+        "#7d8a86",
+        "#670708",
+        "#b22214",
+        "#344e59"
+      ],
+      "thumb": "imagenes/9357b4b9/mini-4a5531a0.webp",
+      "images": [
+        {
+          "src": "imagenes/9357b4b9/a7b88acd.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "id": "59bfdb07",
+      "title": "",
+      "author": "Denis Melnychenko",
+      "source": "https://www.artstation.com/deniboy",
+      "channel": "Armas",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-25T22:02:24.555Z",
+      "colors": [
+        "#f2472a",
+        "#fefefe",
+        "#726a5e",
+        "#cdccd3",
+        "#ba3615",
+        "#a49996",
+        "#8c3c2b",
+        "#342e2d"
+      ],
+      "thumb": "imagenes/59bfdb07/mini-6497ce9c.webp",
+      "images": [
+        {
+          "src": "imagenes/59bfdb07/766f57db.webp",
+          "w": 1200,
+          "h": 568
+        }
+      ]
     }
   ]
 }
