@@ -2406,6 +2406,1009 @@
           ]
         }
       ]
+    },
+    {
+      "id": "demon-s-souls",
+      "nombre": "Demon's Souls",
+      "categoria": "videojuegos",
+      "detalle": "Remake, PS5, 2020",
+      "texto": "Fantasía oscura iluminada a contraluz: niebla, brasas y piedra húmeda. Cada mundo se reconoce por el color de su luz.",
+      "sobre": "sobres/demon-s-souls/sobre-d7bf518d.svg",
+      "colors": [
+        "#ad9264",
+        "#04050a",
+        "#7b6343",
+        "#b3bcbc",
+        "#333c3c",
+        "#557c93",
+        "#632b0c",
+        "#f3fbf6"
+      ],
+      "portada": {
+        "src": "sobres/demon-s-souls/3829f794.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "El Nexo y la gran estatua",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/3dmNLm",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#030007",
+            "#3e6659",
+            "#5ea98d",
+            "#2c311f",
+            "#73d3b3",
+            "#394b3c",
+            "#4c826c",
+            "#737475"
+          ],
+          "grande": true,
+          "id": "sobre-demon-s-souls-3829f794",
+          "thumb": "sobres/demon-s-souls/3829f794-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/3829f794.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Arco entre la maleza",
+          "author": "Christian de los Santos",
+          "source": "https://www.artstation.com/artwork/q9N5Nz",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#1b1a0e",
+            "#4c6b7b",
+            "#ace1ec",
+            "#7aaec2",
+            "#364143",
+            "#698fa1",
+            "#525b54",
+            "#607e6c"
+          ],
+          "id": "sobre-demon-s-souls-0fcecfff",
+          "thumb": "sobres/demon-s-souls/0fcecfff-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/0fcecfff.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Niebla en el prólogo",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/nYv9vK",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#5b849c",
+            "#172330",
+            "#9ed7f8",
+            "#3e5269",
+            "#77a9c3",
+            "#feffff",
+            "#46513c",
+            "#313d44"
+          ],
+          "id": "sobre-demon-s-souls-54322551",
+          "thumb": "sobres/demon-s-souls/54322551-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/54322551.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Frente a Vanguardia",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/nYv9vK",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#010102",
+            "#5e7282",
+            "#273843",
+            "#724215",
+            "#4c2a0c",
+            "#b3b1ad",
+            "#0e1c2a",
+            "#455668"
+          ],
+          "id": "sobre-demon-s-souls-0b1ad067",
+          "thumb": "sobres/demon-s-souls/0b1ad067-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/0b1ad067.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Vanguardia, modelo",
+          "author": "Bob Wallace",
+          "source": "https://www.artstation.com/artwork/0n6GWe",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#000000",
+            "#735b4c",
+            "#34301f",
+            "#d2bebb",
+            "#a38d84",
+            "#6b7684",
+            "#f4f3f6",
+            "#141a28"
+          ],
+          "id": "sobre-demon-s-souls-cf5b8ad7",
+          "thumb": "sobres/demon-s-souls/cf5b8ad7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/cf5b8ad7.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "El Nexo desde arriba",
+          "author": "Alexis Boyer",
+          "source": "https://www.artstation.com/artwork/18Z3ZG",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#242117",
+            "#8c7444",
+            "#544126",
+            "#eea260",
+            "#aacda1",
+            "#557157",
+            "#06020b",
+            "#2e4135"
+          ],
+          "id": "sobre-demon-s-souls-fb3e7a2e",
+          "thumb": "sobres/demon-s-souls/fb3e7a2e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/fb3e7a2e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Balcones del Nexo",
+          "author": "Alexis Boyer",
+          "source": "https://www.artstation.com/artwork/18Z3ZG",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#2b2a1e",
+            "#ac783f",
+            "#724c26",
+            "#41554a",
+            "#030205",
+            "#e3a255",
+            "#54816e",
+            "#503317"
+          ],
+          "id": "sobre-demon-s-souls-93f262e0",
+          "thumb": "sobres/demon-s-souls/93f262e0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/93f262e0.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Escaleras del Nexo",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/3dmNLm",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#030201",
+            "#6b5523",
+            "#3c3115",
+            "#a68a3a",
+            "#6b836b",
+            "#2b1705",
+            "#4b5b44",
+            "#693b17"
+          ],
+          "id": "sobre-demon-s-souls-e64426e9",
+          "thumb": "sobres/demon-s-souls/e64426e9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/e64426e9.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Agujas de Boletaria",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/3dmGJB",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#f9f9f6",
+            "#232c32",
+            "#668798",
+            "#495760",
+            "#a3c3cc",
+            "#02060b",
+            "#cbe4e3",
+            "#36424a"
+          ],
+          "id": "sobre-demon-s-souls-73f1deaf",
+          "thumb": "sobres/demon-s-souls/73f1deaf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/73f1deaf.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El dragón rojo en el puente",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/3dmGJB",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#7f9da8",
+            "#101722",
+            "#cdf2fd",
+            "#fda473",
+            "#525c5c",
+            "#fefc94",
+            "#a7c8d5",
+            "#fecc73"
+          ],
+          "grande": true,
+          "id": "sobre-demon-s-souls-ab033cf2",
+          "thumb": "sobres/demon-s-souls/ab033cf2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/ab033cf2.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Boletaria en llamas",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/D5QRao",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#7694a1",
+            "#faf6f4",
+            "#2b211e",
+            "#f4a38a",
+            "#a36c5c",
+            "#525b5d",
+            "#baddee",
+            "#9db8be"
+          ],
+          "id": "sobre-demon-s-souls-591490d8",
+          "thumb": "sobres/demon-s-souls/591490d8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/591490d8.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Caballero en Boletaria",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/3dmGJB",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#263239",
+            "#9ebcc9",
+            "#02030e",
+            "#4e5b61",
+            "#52432b",
+            "#cbe3e5",
+            "#728c95",
+            "#ae5c3d"
+          ],
+          "id": "sobre-demon-s-souls-dbe4d1d3",
+          "thumb": "sobres/demon-s-souls/dbe4d1d3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/dbe4d1d3.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El dragón rojo",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/mDmeWe",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#9eb9c3",
+            "#172023",
+            "#65787e",
+            "#3c4c52",
+            "#612524",
+            "#93755a",
+            "#7e99a4",
+            "#441817"
+          ],
+          "id": "sobre-demon-s-souls-f5a9e54e",
+          "thumb": "sobres/demon-s-souls/f5a9e54e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/f5a9e54e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Asedio al palacio de Boletaria",
+          "author": "Christian de los Santos",
+          "source": "https://www.artstation.com/artwork/ZGxZWX",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#1e3238",
+            "#aec8c9",
+            "#6f8288",
+            "#465961",
+            "#93634d",
+            "#8ea5aa",
+            "#5c4c43",
+            "#bb986f"
+          ],
+          "id": "sobre-demon-s-souls-8d3b23f8",
+          "thumb": "sobres/demon-s-souls/8d3b23f8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/8d3b23f8.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El dragón azul",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/mDmeWe",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#1e292c",
+            "#6583a2",
+            "#e5f1f2",
+            "#4c5c5b",
+            "#a3866a",
+            "#a1b6ba",
+            "#6a4734",
+            "#2d414c"
+          ],
+          "id": "sobre-demon-s-souls-e07a5b4d",
+          "thumb": "sobres/demon-s-souls/e07a5b4d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/e07a5b4d.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Puertas del palacio",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/D5QRao",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#240c12",
+            "#62757a",
+            "#e5fefe",
+            "#3f4845",
+            "#8da19e",
+            "#4c5b6a",
+            "#27303a",
+            "#bbdef1"
+          ],
+          "id": "sobre-demon-s-souls-0032b61a",
+          "thumb": "sobres/demon-s-souls/0032b61a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/0032b61a.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Escalinata del palacio",
+          "author": "Audrey Born",
+          "source": "https://www.artstation.com/artwork/GaddGd",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#374142",
+            "#86a2a8",
+            "#5e7274",
+            "#201f1b",
+            "#bcd6d9",
+            "#59594d",
+            "#495662",
+            "#748d92"
+          ],
+          "id": "sobre-demon-s-souls-001b1a7d",
+          "thumb": "sobres/demon-s-souls/001b1a7d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/001b1a7d.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Fuego en las murallas",
+          "author": "Christian de los Santos",
+          "source": "https://www.artstation.com/artwork/ZGxZWX",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#843b1c",
+            "#dde1dc",
+            "#4f605f",
+            "#4b2417",
+            "#cb7c2c",
+            "#8ea3a9",
+            "#eeaa23",
+            "#a3643b"
+          ],
+          "id": "sobre-demon-s-souls-27f6e27a",
+          "thumb": "sobres/demon-s-souls/27f6e27a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/27f6e27a.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Entrada a Stonefang",
+          "author": "Christian de los Santos",
+          "source": "https://www.artstation.com/artwork/rAD4PJ",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#7c613e",
+            "#e1d2ad",
+            "#b0905f",
+            "#483723",
+            "#fcf7e9",
+            "#c9b285",
+            "#8d826b",
+            "#99754c"
+          ],
+          "id": "sobre-demon-s-souls-a779b1d1",
+          "thumb": "sobres/demon-s-souls/a779b1d1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/a779b1d1.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "La araña acorazada",
+          "author": "Patrick Sullivan",
+          "source": "https://www.artstation.com/artwork/D5Q8v9",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#010100",
+            "#7b320d",
+            "#343117",
+            "#749a74",
+            "#d45b23",
+            "#4b5e41",
+            "#8b6b53",
+            "#d2c3b5"
+          ],
+          "id": "sobre-demon-s-souls-4b374cab",
+          "thumb": "sobres/demon-s-souls/4b374cab-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/4b374cab.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Flamelurker, modelo",
+          "author": "Brian King",
+          "source": "https://www.artstation.com/artwork/oAyqym",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#010000",
+            "#f45c3b",
+            "#8b2d1b",
+            "#fefd6b",
+            "#fdab4b",
+            "#4a4d54",
+            "#4c1b14",
+            "#74454a"
+          ],
+          "id": "sobre-demon-s-souls-0c4df698",
+          "thumb": "sobres/demon-s-souls/0c4df698-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/0c4df698.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Círculo de brasas en Stonefang",
+          "author": "Christian de los Santos",
+          "source": "https://www.artstation.com/artwork/8eZDOO",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#200704",
+            "#93441a",
+            "#f9cd63",
+            "#d3762a",
+            "#5c321b",
+            "#eaa442",
+            "#fefecc",
+            "#d3aba5"
+          ],
+          "id": "sobre-demon-s-souls-0886cb48",
+          "thumb": "sobres/demon-s-souls/0886cb48-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/0886cb48.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El Dios Dragón",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/3dmN92",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#2a0e02",
+            "#763410",
+            "#541e08",
+            "#cb3e1d",
+            "#a5511d",
+            "#514e4c",
+            "#e56235",
+            "#6d6b6a"
+          ],
+          "id": "sobre-demon-s-souls-c9a5e353",
+          "thumb": "sobres/demon-s-souls/c9a5e353-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/c9a5e353.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Torres de Latria",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/Krgb3y",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#000200",
+            "#ab712e",
+            "#3b614f",
+            "#fef4dc",
+            "#63441d",
+            "#16352a",
+            "#d39d42",
+            "#86541c"
+          ],
+          "id": "sobre-demon-s-souls-e6c5b07c",
+          "thumb": "sobres/demon-s-souls/e6c5b07c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/e6c5b07c.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Vidrieras de Latria",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/Krgb3y",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#07110b",
+            "#426955",
+            "#27402f",
+            "#6c9a73",
+            "#332415",
+            "#534e4a",
+            "#817e7b",
+            "#2e544a"
+          ],
+          "id": "sobre-demon-s-souls-a9ff951f",
+          "thumb": "sobres/demon-s-souls/a9ff951f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/a9ff951f.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Haz de luz en Latria",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/Krgb3y",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#030000",
+            "#3c4a4a",
+            "#a3b29d",
+            "#1e2926",
+            "#d2dbc4",
+            "#6c7b6c",
+            "#280f00",
+            "#5b6459"
+          ],
+          "id": "sobre-demon-s-souls-6c561dec",
+          "thumb": "sobres/demon-s-souls/6c561dec-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/6c561dec.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Maquinaria de Latria",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/9mP9Ba",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#020100",
+            "#42522d",
+            "#9aad6b",
+            "#3b2305",
+            "#633c11",
+            "#e9f2ce",
+            "#79864a",
+            "#bacb8a"
+          ],
+          "id": "sobre-demon-s-souls-d3a0377c",
+          "thumb": "sobres/demon-s-souls/d3a0377c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/d3a0377c.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Sala del trono de Yormedaar",
+          "author": "Patrick Sullivan",
+          "source": "https://www.artstation.com/artwork/xJv05R",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#010100",
+            "#6a4204",
+            "#27382c",
+            "#8b2e15",
+            "#231b14",
+            "#522b1c",
+            "#666866",
+            "#4b3c03"
+          ],
+          "id": "sobre-demon-s-souls-d382e6db",
+          "thumb": "sobres/demon-s-souls/d382e6db-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/d382e6db.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Santuario de las Tormentas",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/oAz59B",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#220f08",
+            "#667973",
+            "#644224",
+            "#35391f",
+            "#945b2d",
+            "#455555",
+            "#96998d",
+            "#7e6955"
+          ],
+          "id": "sobre-demon-s-souls-2820de64",
+          "thumb": "sobres/demon-s-souls/2820de64-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/2820de64.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Rayo sobre el Santuario",
+          "author": "Christian de los Santos",
+          "source": "https://www.artstation.com/artwork/mD0w0Y",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#212217",
+            "#828d85",
+            "#e0ad6a",
+            "#4c5146",
+            "#d6d9d5",
+            "#ac8154",
+            "#a4b6b1",
+            "#647066"
+          ],
+          "id": "sobre-demon-s-souls-9f53f760",
+          "thumb": "sobres/demon-s-souls/9f53f760-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/9f53f760.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Guardián en el trono",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/Vga6G8",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#001412",
+            "#0e4641",
+            "#2b694e",
+            "#062e29",
+            "#444543",
+            "#8a8b87",
+            "#325e5e",
+            "#3a311e"
+          ],
+          "id": "sobre-demon-s-souls-efae0b5d",
+          "thumb": "sobres/demon-s-souls/efae0b5d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/efae0b5d.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Esqueleto dorado",
+          "author": "Michael Kahn-Rose",
+          "source": "https://www.artstation.com/artwork/mDmeWe",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#0c2f30",
+            "#ca9d34",
+            "#2e8681",
+            "#1a5552",
+            "#000907",
+            "#866b54",
+            "#56c1bb",
+            "#d4e1b3"
+          ],
+          "id": "sobre-demon-s-souls-79e5ea4b",
+          "thumb": "sobres/demon-s-souls/79e5ea4b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/79e5ea4b.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Astraea y Garl Vinland",
+          "author": "Myriah Higgins",
+          "source": "https://www.artstation.com/artwork/xJeDBR",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#4b1d06",
+            "#230401",
+            "#bc7439",
+            "#743b24",
+            "#f6f7f8",
+            "#8c6c53",
+            "#bba6a1",
+            "#f7b86a"
+          ],
+          "id": "sobre-demon-s-souls-3028b338",
+          "thumb": "sobres/demon-s-souls/3028b338-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/3028b338.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "La doncella Astraea",
+          "author": "Myriah Higgins",
+          "source": "https://www.artstation.com/artwork/xJeDBR",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#230401",
+            "#a3745c",
+            "#6b3619",
+            "#f3f6f9",
+            "#fde455",
+            "#3a2e2a",
+            "#735a4e",
+            "#c0b7b8"
+          ],
+          "id": "sobre-demon-s-souls-ba8c4954",
+          "thumb": "sobres/demon-s-souls/ba8c4954-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/ba8c4954.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Lagarto de cristal",
+          "author": "Alexis Boyer",
+          "source": "https://www.artstation.com/artwork/Kr4JVW",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#3d3126",
+            "#7cf6fc",
+            "#0a0619",
+            "#faabf3",
+            "#f4fdfd",
+            "#5aa4b3",
+            "#837363",
+            "#72cce3"
+          ],
+          "id": "sobre-demon-s-souls-60b46953",
+          "thumb": "sobres/demon-s-souls/60b46953-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/60b46953.webp",
+              "w": 1920,
+              "h": 1145
+            }
+          ]
+        },
+        {
+          "title": "Garrapata gigante, diseño",
+          "author": "Daniel Jiménez Villalba",
+          "source": "https://www.artstation.com/artwork/3dZDQA",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#3d3a2f",
+            "#eb5b3d",
+            "#8c1a15",
+            "#eda103",
+            "#bb422c",
+            "#220707",
+            "#641c1a",
+            "#e48a75"
+          ],
+          "id": "sobre-demon-s-souls-66ec9a69",
+          "thumb": "sobres/demon-s-souls/66ec9a69-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/66ec9a69.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Armadura acanalada",
+          "author": "Randy Forsyth",
+          "source": "https://www.artstation.com/artwork/XgYXJw",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#090706",
+            "#413634",
+            "#82828d",
+            "#575862",
+            "#25211e",
+            "#a4a5ae",
+            "#524a45",
+            "#7c726c"
+          ],
+          "id": "sobre-demon-s-souls-5320419b",
+          "thumb": "sobres/demon-s-souls/5320419b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/5320419b.webp",
+              "w": 1920,
+              "h": 668
+            }
+          ]
+        },
+        {
+          "title": "Coraza de placas, concept art",
+          "author": "Toph Gorham",
+          "source": "https://www.artstation.com/artwork/39vxlm",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#c1b6b2",
+            "#6c5955",
+            "#29100e",
+            "#63181e",
+            "#a48571",
+            "#3a3e42",
+            "#6e786f",
+            "#e1c3a5"
+          ],
+          "id": "sobre-demon-s-souls-99f0779a",
+          "thumb": "sobres/demon-s-souls/99f0779a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/99f0779a.webp",
+              "w": 1920,
+              "h": 1446
+            }
+          ]
+        },
+        {
+          "title": "Ruinas en la playa, bajo el Nexo",
+          "author": "Alexis Boyer",
+          "source": "https://www.artstation.com/artwork/oAylxq",
+          "notes": "Trabajo para el remake de Demon's Souls (PS5, 2020), de Bluepoint Games.",
+          "colors": [
+            "#829da4",
+            "#37494c",
+            "#577478",
+            "#162123",
+            "#b3cad4",
+            "#4b5b5c",
+            "#78897e",
+            "#97b1b8"
+          ],
+          "id": "sobre-demon-s-souls-86561877",
+          "thumb": "sobres/demon-s-souls/86561877-mini.webp",
+          "images": [
+            {
+              "src": "sobres/demon-s-souls/86561877.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        }
+      ]
     }
   ]
 }
