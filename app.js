@@ -32,7 +32,7 @@
   }
   function go(changes, replace) {
     if ('ver' in changes && changes.ver !== 'tools') changes = { ...changes, t: '', f: '', fase: '' };   // filtros propios de T00Ls
-    if ('ver' in changes && changes.ver !== 'sobres') changes = { ...changes, s: '' };   // sobre abierto
+    if ('ver' in changes && changes.ver !== 'sobres') changes = { ...changes, s: '', cat: '' };   // sobre y categoría abiertos
     history[replace ? 'replaceState' : 'pushState'](null, '', urlWith(changes)); render();
   }
   addEventListener('popstate', () => render());
@@ -44,7 +44,7 @@
     if (!loaded) return;
     const canal = get('canal'), q = get('q'), color = get('color'), orden = get('orden'), ver = get('ver'), build = ver === 'build', board = ver === 'board', tools = ver === 'tools', packs = ver === 'sobres', apart = build || board || tools || packs, tags = picked();
     if ($('q').value.trim() !== q) $('q').value = q;
-    const key = [canal, q, color, orden, ver, get('s'), tags].join('\n');
+    const key = [canal, q, color, orden, ver, get('s'), get('cat'), tags].join('\n');
     if (key !== lastKey) {
       lastKey = key;
       const words = norm(q).split(/\s+/).filter(Boolean);
@@ -208,7 +208,7 @@
 
   /* ---------- BUiLD: herramientas para artistas ---------- */
   $('tab-tools').onclick = () => go({ ver: 'tools', q: '', canal: '', color: '', orden: '', tags: '', t: '', f: '', fase: '' });
-  $('tab-packs').onclick = () => go({ ver: 'sobres', q: '', canal: '', color: '', orden: '', tags: '', s: '' });
+  $('tab-packs').onclick = () => go({ ver: 'sobres', q: '', canal: '', color: '', orden: '', tags: '', s: '', cat: '' });
   $('tab-board').onclick = () => go({ ver: 'board', q: '', canal: '', color: '', orden: '', tags: '' });
   $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '', tags: '' });
   // Baraja: no repite ninguna referencia hasta que han salido todas

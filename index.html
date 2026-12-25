@@ -118,13 +118,17 @@
     <p class="tl-note">Datos de diciembre de 2026. Precios y condiciones cambian: confírmalos en la web oficial. El nivel y los consejos son orientativos. Los iconos y nombres pertenecen a sus respectivos dueños; esta web no está afiliada a ellos.</p>
   </section>
   <section class="pk" id="packs" aria-label="C0LLECTIONs" hidden>
-    <div id="pk-shelf">
-      <p class="pk-intro">Elige un sobre y ábrelo. Dentro hay una selección de referencias de un mismo mundo.</p>
-      <p id="pk-msg" role="status"></p>
+    <p id="pk-msg" role="status"></p>
+    <div id="pk-home">
+      <div class="bx-list" id="bx-list"></div>
+    </div>
+    <div id="pk-shelf" hidden>
+      <button type="button" class="pk-up" id="pk-cats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Todas las categorías</button>
+      <h1 id="pk-cat" tabindex="-1"></h1>
       <div class="pk-list" id="pk-list"></div>
     </div>
     <div id="pk-in" hidden>
-      <button type="button" id="pk-all"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Todos los sobres</button>
+      <button type="button" class="pk-up" id="pk-all"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span id="pk-all-name"></span></button>
       <div class="pk-head">
         <div><h1 id="pk-title" tabindex="-1"></h1><p id="pk-text"></p><p id="pk-count"></p></div>
         <div><div class="palette" id="pk-pal" role="group" aria-label="Paleta del sobre"></div><p class="hint" id="pk-hint" aria-live="polite"></p></div>
@@ -198,6 +202,7 @@
 <script src="colores.js"></script>
 <script src="board.js"></script>
 <script src="tools.js"></script>
+<script src="cajas.js"></script>
 <script src="sobres.js"></script>
 <script src="app.js"></script>
 </body>

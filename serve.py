@@ -4,7 +4,7 @@ Uso:  python serve.py   (o doble clic en editor.bat)
   POST /__save     -> guarda una ficha en data/referencias.json y sus imágenes en imagenes/<id>/
   POST /__delete   -> elimina una ficha y su carpeta
   GET  /__publish  -> cambios pendientes de subir
-  POST /__sobre-save, /__sobre-delete, /__sobre-order -> lo mismo para C0LLECTIONs, en sobres/
+  POST /__sobre-save, /__sobre-delete, /__sobre-order, /__sobre-category -> lo mismo para C0LLECTIONs, en sobres/
   POST /__publish  -> git commit + push de data/, imagenes/ y sobres/
 Solo escucha en 127.0.0.1: no es accesible desde otros equipos.
 """
@@ -96,6 +96,21 @@ def load_sobres():
     return load(SOBRES_DATA) if os.path.isfile(SOBRES_DATA) else {"sobres": []}
 
 
+def check_category(data, cid):
+    if cid not in [c["id"] for c in data.get("categorias", [])]:
+        raise ValueError("Elige una categoría para el sobre.")
+
+
+def categorize_sobre(pid, cid):
+    data = load_sobres()
+    check_category(data, cid)
+    pack = next((p for p in data["sobres"] if p["id"] == pid), None)
+    if not pack:
+        raise ValueError("Ese sobre ya no existe.")
+    pack["categoria"] = cid
+    store(data, SOBRES_DATA)
+
+
 def save_sobre(body):
     pack, files = body["sobre"], body.get("files", {})
     pid, refs = pack["id"], pack["referencias"]
@@ -109,6 +124,7 @@ def save_sobre(body):
         raise ValueError("El sobre no tiene imágenes válidas.")
     decoded = {n: base64.b64decode(b, validate=True) for n, b in files.items()}
     data = load_sobres()               # si el JSON está dañado, falla aquí sin tocar nada
+    check_category(data, pack.get("categoria"))
     packs = data["sobres"]
     i = next((i for i, p in enumerate(packs) if p["id"] == pid), None)
     if body.get("nuevo") and i is not None:
@@ -264,6 +280,8 @@ class Handler(SimpleHTTPRequestHandler):
                     delete_sobre(body["id"])
                 elif self.path == "/__sobre-order":
                     order_sobres(body["ids"])
+                elif self.path == "/__sobre-category":
+                    categorize_sobre(body["id"], body["categoria"])
                 elif self.path == "/__publish":
                     publish()
                 else:

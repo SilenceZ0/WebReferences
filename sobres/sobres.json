@@ -1,8 +1,27 @@
 {
+  "categorias": [
+    {
+      "id": "cine",
+      "nombre": "Cine"
+    },
+    {
+      "id": "comic",
+      "nombre": "Cómic/Manga"
+    },
+    {
+      "id": "videojuegos",
+      "nombre": "Videojuegos"
+    },
+    {
+      "id": "artistas",
+      "nombre": "Artistas"
+    }
+  ],
   "sobres": [
     {
       "id": "dune",
       "nombre": "Dune",
+      "categoria": "cine",
       "detalle": "Película, 2021",
       "texto": "Arena, hormigón y silencio. Escala enorme, figuras diminutas y una luz que lo decide todo.",
       "sobre": "sobres/dune/sobre.svg",
@@ -530,6 +549,7 @@
     {
       "id": "blade-runner-2049",
       "nombre": "Blade Runner 2049",
+      "categoria": "cine",
       "detalle": "Película, 2017",
       "texto": "Neón entre la niebla, bruma naranja y soledad a gran escala. Cada lugar tiene su propio color.",
       "sobre": "sobres/blade-runner-2049/sobre.svg",
@@ -1059,6 +1079,7 @@
     {
       "id": "tsutomu-nihei",
       "nombre": "Tsutomu Nihei",
+      "categoria": "artistas",
       "detalle": "Artista, 1971",
       "texto": "Megaestructuras sin fin, pasarelas al vacío y figuras diminutas. Arquitectura convertida en personaje, a golpe de tinta negra.",
       "sobre": "sobres/tsutomu-nihei/sobre-3c8b9ac1.svg",
@@ -1585,6 +1606,7 @@
     {
       "id": "tower-dungeon",
       "nombre": "Tower Dungeon",
+      "categoria": "comic",
       "detalle": "Manga, tomo 1, 2024",
       "texto": "Una torre caída del cielo, armaduras abolladas y monstruos en la penumbra. Fantasía medieval dibujada con ojo de arquitecto.",
       "sobre": "sobres/tower-dungeon/sobre-302042bd.svg",

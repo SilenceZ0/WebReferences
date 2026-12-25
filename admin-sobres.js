@@ -3,7 +3,7 @@
   const $ = (id) => document.getElementById(id);
   const { el, slug, uid, api, b64, canvas, encode, titleOf } = Editor;
   const MAX = 2048, THUMB = 1000;
-  let packs = [], pack = null, dirty = false, busy = false, photo = null, dragged = null;
+  let packs = [], cats = [], pack = null, dirty = false, busy = false, photo = null, dragged = null;
 
   const say = (t) => { $('status').textContent = t; };
   const touch = () => { dirty = true; };
@@ -14,24 +14,36 @@
 
   /* ---------- Estante ---------- */
   async function load() {
-    try { const r = await fetch('sobres/sobres.json', { cache: 'no-store' }); if (!r.ok) throw 0; packs = (await r.json()).sobres; }
+    try { const r = await fetch('sobres/sobres.json', { cache: 'no-store' }); if (!r.ok) throw 0; ({ sobres: packs, categorias: cats } = await r.json()); }
     catch { return say('No se pudieron leer los sobres. Abre el editor con editor.bat.'); }
     shelf(); checkPublish();
   }
   function shelf() {
-    $('packs').replaceChildren(...packs.map((p, i) => el('article', {},
-      button('', () => edit(p), 'env', `Editar ${p.nombre}`),
-      el('strong', { textContent: p.nombre }), el('small', { textContent: `${p.referencias.length} ${p.referencias.length === 1 ? 'imagen' : 'imágenes'}` }),
-      el('div', { className: 'row' }, Object.assign(button('←', () => move(i, -1), 'btn', `Mover ${p.nombre} antes`), { disabled: !i }), button('Editar', () => edit(p)), Object.assign(button('→', () => move(i, 1), 'btn', `Mover ${p.nombre} después`), { disabled: i === packs.length - 1 })))));
-    packs.forEach((p, i) => $('packs').children[i].firstChild.append(el('img', { src: p.sobre, alt: '' })));
-    if (!packs.length) $('packs').append(el('p', { textContent: 'Aún no hay sobres. Pulsa «Nuevo sobre».' }));
+    const card = (p, i, mine) => {
+      const env = button('', () => edit(p), 'env', `Editar ${p.nombre}`), pickCat = options(el('select', { onchange: () => recategorize(p, pickCat.value) }), p.categoria);
+      env.append(el('img', { src: p.sobre, alt: '' })); pickCat.setAttribute('aria-label', `Categoría de ${p.nombre}`);
+      return el('article', {}, env,
+        el('strong', { textContent: p.nombre }), el('small', { textContent: `${p.referencias.length} ${p.referencias.length === 1 ? 'imagen' : 'imágenes'}` }), pickCat,
+        el('div', { className: 'row' }, Object.assign(button('←', () => swap(p, mine[i - 1]), 'btn', `Mover ${p.nombre} antes`), { disabled: !i }), button('Editar', () => edit(p)), Object.assign(button('→', () => swap(p, mine[i + 1]), 'btn', `Mover ${p.nombre} después`), { disabled: i === mine.length - 1 })));
+    };
+    $('packs').replaceChildren(...cats.flatMap((c) => {
+      const mine = packs.filter((p) => p.categoria === c.id);
+      return [el('h2', { textContent: c.nombre }), ...mine.length ? mine.map((p, i) => card(p, i, mine)) : [el('p', { textContent: 'Aún no hay sobres en esta categoría.' })]];
+    }));
   }
-  async function move(i, d) {
-    const ids = packs.map((p) => p.id); [ids[i], ids[i + d]] = [ids[i + d], ids[i]];
+  function options(select, value) {
+    if (!value) select.append(el('option', { value: '', textContent: 'Elige una' }));
+    select.append(...cats.map((c) => el('option', { value: c.id, textContent: c.nombre }))); select.value = value || '';
+    return select;
+  }
+  async function send(path, body, done) {
     lock(true);
-    try { await api('/__sobre-order', { ids }); say('Orden guardado en tu PC.'); } catch (e) { say(e.message); }
+    try { await api(path, body); say(done); } catch (e) { say(e.message); }
     lock(false); await load();
   }
+  const recategorize = (p, categoria) => send('/__sobre-category', { id: p.id, categoria }, `«${p.nombre}» movido a ${cats.find((c) => c.id === categoria).nombre}. Guardado en tu PC.`);
+  // El orden es de cada categoría: se intercambia con el sobre vecino de la misma
+  const swap = (p, q) => send('/__sobre-order', { ids: packs.map((r) => (r === p ? q : r === q ? p : r).id) }, 'Orden guardado en tu PC.');
 
   /* ---------- Sobre abierto ---------- */
   function open(p) {
@@ -40,6 +52,7 @@
     for (const id of ['shelf', 'new']) $(id).hidden = !!p;
     if (!p) return shelf();
     for (const k of ['nombre', 'detalle', 'texto']) $(k).value = p[k];
+    $('categoria').replaceChildren(); options($('categoria'), p.categoria);
     $('remove').hidden = p.isNew; $('all-author').value = $('all-source').value = '';
     scrollTo(0, 0); say(''); draw();
   }
@@ -47,9 +60,9 @@
     const refs = p.referencias.map((r) => ({ ...r, url: r.images[0].src, mini: r.thumb }));
     open({ ...p, isNew: false, refs, cover: refs.find((r) => r.url === p.portada?.src) || refs[0], crop: { x: .5, y: .5, zoom: 1, ...p.portada } });
   }
-  $('new').onclick = () => { open({ id: '', isNew: true, nombre: '', detalle: '', texto: '', refs: [], cover: null, crop: { x: .5, y: .5, zoom: 1 } }); $('nombre').focus(); };
+  $('new').onclick = () => { open({ id: '', isNew: true, nombre: '', categoria: '', detalle: '', texto: '', refs: [], cover: null, crop: { x: .5, y: .5, zoom: 1 } }); $('nombre').focus(); };
   $('close').onclick = () => { if (!dirty || confirm('¿Cerrar sin guardar los cambios de este sobre?')) { say(''); open(null); } };
-  for (const k of ['nombre', 'detalle', 'texto']) $(k).oninput = () => { pack[k] = $(k).value; touch(); };
+  for (const k of ['nombre', 'categoria', 'detalle', 'texto']) $(k).oninput = () => { pack[k] = $(k).value; touch(); };
 
   const FIELDS = [['title', 'Título'], ['author', 'Autor'], ['source', 'Enlace a la fuente', 'https://'], ['notes', 'Notas']];
   function draw() {
@@ -144,6 +157,7 @@
     if (busy) return;
     const p = pack, name = p.nombre.trim();
     if (!name) { say('Falta el nombre del sobre.'); return $('nombre').focus(); }
+    if (!p.categoria) { say('Elige una categoría.'); return $('categoria').focus(); }
     if (!p.refs.length) return say('Añade al menos una imagen.');
     const bad = p.refs.findIndex((r) => r.source?.trim() && !/^https?:\/\//i.test(r.source.trim()));
     if (bad >= 0) { say(`El enlace de la imagen ${bad + 1} debe empezar por https://`); return $('refs').children[bad].querySelectorAll('.f input')[2].focus(); }
@@ -170,7 +184,7 @@
       }
       if (!old || old.referencias.map((r) => r.id).sort().join() !== refs.map((r) => r.id).sort().join()) colors = await palette(p.refs);
       const round = (v) => Math.round(v * 1e4) / 1e4, { x, y, zoom } = p.crop;
-      await api('/__sobre-save', { nuevo: p.isNew, files, sobre: { id, nombre: name, detalle: p.detalle.trim(), texto: p.texto.trim(), sobre, colors, portada: { src, x: round(x), y: round(y), zoom }, referencias: refs } });
+      await api('/__sobre-save', { nuevo: p.isNew, files, sobre: { id, nombre: name, categoria: p.categoria, detalle: p.detalle.trim(), texto: p.texto.trim(), sobre, colors, portada: { src, x: round(x), y: round(y), zoom }, referencias: refs } });
       for (const r of p.refs) if (r.full) { URL.revokeObjectURL(r.url); URL.revokeObjectURL(r.mini); }
       lock(false); open(null); await load(); say(`«${name}» guardado en tu PC. Pulsa Publicar para subirlo.`);
     } catch (e) { lock(false); say(`No se ha guardado: ${e.message}`); }

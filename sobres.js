@@ -1,9 +1,9 @@
-/* C0LLECTIONs: packs temáticos que se abren. Datos en sobres/sobres.json; el sobre abierto (s) vive en la URL. */
+/* C0LLECTIONs: packs temáticos que se abren. Datos en sobres/sobres.json; la categoría (cat) y el sobre abierto (s) viven en la URL. */
 window.Sobres = (() => {
   const $ = (id) => document.getElementById(id);
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
   const GAP = 6, calm = matchMedia('(prefers-reduced-motion:reduce)');
-  let app = null, packs = null, loading = null, lastKey = null, tiles = [], width = 0, stop = null;
+  let app = null, packs = null, cats = [], loading = null, lastKey = null, tiles = [], width = 0, stop = null;
 
   const byId = (id) => packs?.find((p) => p.id === id);
   const list = (id) => byId(id)?.referencias || [];
@@ -95,17 +95,38 @@ window.Sobres = (() => {
   }
   new ResizeObserver(() => { const w = $('pk-grid').clientWidth; if (w && w !== width) { width = w; stop?.(); layout(); } }).observe($('pk-grid'));
 
+  /* De la caja al estante: cada sobre sale de donde asomaba en la caja */
+  function enter(c, box) {
+    const from = new Map([...box.querySelectorAll('[data-pack]')].map((e) => [e.dataset.pack, e.getBoundingClientRect()]));
+    app.go({ cat: c.id }); scrollTo(0, 0);
+    $('pk-cat').focus({ preventScroll: true });
+    if (calm.matches) return;
+    [...$('pk-list').querySelectorAll('.pk-card')].forEach((a, i) => {
+      const env = a.querySelector('.pk-env'), r = env.getBoundingClientRect(), f = from.get(a.dataset.s), timing = { delay: i * 60, duration: 560, easing: 'cubic-bezier(.2,.9,.25,1)', fill: 'backwards' };
+      env.animate(f ? [{ transform: `translate(${f.left + f.width / 2 - r.left - r.width / 2}px,${f.top + f.height / 2 - r.top - r.height / 2}px) scale(${f.height / r.height})` }, { transform: 'none' }] : [{ opacity: 0, transform: 'translateY(40px)' }, { opacity: 1, transform: 'none' }], timing);
+      for (const t of a.querySelectorAll('strong,small')) t.animate([{ opacity: 0 }, { opacity: 1 }], { ...timing, delay: 260 + i * 60, duration: 300 });
+    });
+  }
+
   function draw() {
-    const p = byId(app.get('s')), key = p?.id || '';
+    const p = byId(app.get('s')), cat = cats.find((c) => c.id === (p ? p.categoria : app.get('cat'))), key = p ? `s:${p.id}` : cat ? `c:${cat.id}` : '';
     if (key === lastKey) return;
     const before = lastKey; lastKey = key; stop?.();
-    $('pk-shelf').hidden = !!p; $('pk-in').hidden = !p;
+    $('pk-home').hidden = !!(p || cat); $('pk-shelf').hidden = !!p || !cat; $('pk-in').hidden = !p;
     if (!p) {
       tiles = []; $('pk-grid').replaceChildren();
-      $('pk-list').replaceChildren(...packs.map(card));
-      if (before) $('pk-list').querySelector(`[data-s="${before}"]`)?.focus();
+      if (!cat) {
+        $('bx-list').replaceChildren(...cats.map((c) => Cajas.box(c, packs.filter((q) => q.categoria === c.id), { calm, href: app.url({ cat: c.id }), enter: (e, box) => { if (!app.plain(e)) return; e.preventDefault(); enter(c, box); } })));
+        if (before?.startsWith('c:')) $('bx-list').querySelector(`[data-cat="${before.slice(2)}"]`)?.focus();
+        return;
+      }
+      const mine = packs.filter((q) => q.categoria === cat.id);
+      $('pk-cat').textContent = cat.nombre;
+      $('pk-list').replaceChildren(...mine.length ? mine.map(card) : [el('p', { textContent: 'Todavía no hay sobres en esta categoría.' })]);
+      if (before?.startsWith('s:')) $('pk-list').querySelector(`[data-s="${before.slice(2)}"]`)?.focus();
       return;
     }
+    $('pk-all-name').textContent = cat ? cat.nombre : 'Todas las categorías';
     $('pk-title').textContent = p.nombre; $('pk-text').textContent = p.texto; $('pk-count').textContent = about(p);
     const hint = $('pk-hint'); hint.textContent = '';
     $('pk-pal').replaceChildren(...p.colors.map((c) => {
@@ -116,14 +137,15 @@ window.Sobres = (() => {
     tiles = p.referencias.map((r) => { const t = app.tile(r, true); t.firstChild.loading = 'eager'; if (r.grande) t.firstChild.src = r.images[0].src; t.style.backgroundColor = r.colors[0] || ''; return t; });
     layout(); width = $('pk-grid').clientWidth; layout();   // la segunda, ya con la barra de scroll puesta
   }
-  $('pk-all').onclick = () => { app.go({ s: '' }); scrollTo(0, 0); };
+  $('pk-all').onclick = () => { app.go({ cat: byId(app.get('s'))?.categoria || '', s: '' }); scrollTo(0, 0); };
+  $('pk-cats').onclick = () => { app.go({ cat: '' }); scrollTo(0, 0); };
 
   function show(on, a) {
     app = a; $('packs').hidden = !on;
     if (!on) { stop?.(); lastKey = null; return; }
     if (!packs) {
       loading ||= fetch('sobres/sobres.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-        .then((j) => { packs = j.sobres.map((p) => ({ ...p, referencias: p.referencias.map(app.ready) })); app.refresh(); }, (e) => { console.error(e); loading = null; $('pk-msg').textContent = 'No se han podido cargar los sobres. Recarga la página.'; });
+        .then((j) => { cats = j.categorias; packs = j.sobres.map((p) => ({ ...p, referencias: p.referencias.map(app.ready) })); app.refresh(); }, (e) => { console.error(e); loading = null; $('pk-msg').textContent = 'No se han podido cargar los sobres. Recarga la página.'; });
       return;
     }
     draw();

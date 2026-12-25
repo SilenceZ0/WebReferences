@@ -15,10 +15,10 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 ## Crear sobres
 
 1. En el editor, entra en **C0LLECTIONs** y pulsa **Nuevo sobre**.
-2. Ponle nombre, detalle y texto, y añade las imágenes. Elige la portada y arrástrala para encuadrarla.
+2. Ponle nombre, categoría, detalle y texto, y añade las imágenes. Elige la portada y arrástrala para encuadrarla.
 3. **Guardar sobre** lo guarda en tu PC. **Publicar** sube todo lo pendiente, también las referencias.
 
-Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden en el estante.
+Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden dentro de su categoría y el desplegable lo pasa a otra.
 
 ## Archivos
 
@@ -29,6 +29,7 @@ Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden en el es
 | `imagenes/<id>/` | Imágenes y miniatura de cada ficha |
 | `board.js` | BOARD: tableros con imágenes. Se guardan en el navegador (IndexedDB), no en el proyecto |
 | `tools.js`, `data/herramientas.json` | T00Ls: programas por fase, con precio, nivel y alternativas |
+| `cajas.js` | Las cajas en 3D de cada categoría de C0LLECTIONs. Las categorías se definen en `sobres/sobres.json` |
 | `sobres.js`, `sobres/` | C0LLECTIONs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su envoltorio en SVG, con la portada dentro |
 | `iconos/` | Icono oficial de cada programa de T00Ls (campo `icono`; sin él salen las iniciales) |
 | `colores.js` | Extracción de paletas, común a la web y al editor |
