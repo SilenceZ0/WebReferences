@@ -4439,6 +4439,1036 @@
           ]
         }
       ]
+    },
+    {
+      "id": "deathloop",
+      "nombre": "Deathloop",
+      "categoria": "videojuegos",
+      "detalle": "Arkane Lyon, 2021",
+      "texto": "Los sesenta más descarados atrapados en un bucle: naranja, máscaras y hormigón bajo la nieve de Blackreef.",
+      "sobre": "sobres/deathloop/sobre-6fd7edbc.svg",
+      "colors": [
+        "#dfa41b",
+        "#7a736c",
+        "#1b0504",
+        "#9d3807",
+        "#d7d8ca",
+        "#632512",
+        "#be8c4c",
+        "#43413e"
+      ],
+      "portada": {
+        "src": "sobres/deathloop/509bce4c.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Colt contra Julianna",
+          "author": "Arkane Lyon",
+          "source": "https://www.artstation.com/artwork/gJv9Gx",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#fb9817",
+            "#8c4405",
+            "#210728",
+            "#d46518",
+            "#ece9af",
+            "#563925",
+            "#bb4330",
+            "#897349"
+          ],
+          "grande": true,
+          "id": "sobre-deathloop-55b5b63e",
+          "thumb": "sobres/deathloop/55b5b63e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/55b5b63e.webp",
+              "w": 1920,
+              "h": 1167
+            }
+          ]
+        },
+        {
+          "title": "Colt, póster",
+          "author": "Sergey Kolesov y Basile Moulin",
+          "source": "https://www.artstation.com/artwork/K3b3oW",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#bd6227",
+            "#010101",
+            "#d7e0bd",
+            "#522c16",
+            "#863005",
+            "#c3a37d",
+            "#8a6443",
+            "#6c4451"
+          ],
+          "id": "sobre-deathloop-d09f7a05",
+          "thumb": "sobres/deathloop/d09f7a05-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/d09f7a05.webp",
+              "w": 851,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Julianna, póster",
+          "author": "Sergey Kolesov y Basile Moulin",
+          "source": "https://www.artstation.com/artwork/K3b3oW",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#b8541d",
+            "#000000",
+            "#d3c9af",
+            "#434033",
+            "#7c2104",
+            "#d39a4e",
+            "#8c5b1d",
+            "#656353"
+          ],
+          "id": "sobre-deathloop-8a108377",
+          "thumb": "sobres/deathloop/8a108377-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/8a108377.webp",
+              "w": 1280,
+              "h": 1921
+            }
+          ]
+        },
+        {
+          "title": "Aleksis, póster",
+          "author": "Sergey Kolesov y Basile Moulin",
+          "source": "https://www.artstation.com/artwork/K3b3oW",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#c3682f",
+            "#641e09",
+            "#dad8b7",
+            "#040303",
+            "#8c330a",
+            "#332728",
+            "#8f907f",
+            "#925946"
+          ],
+          "id": "sobre-deathloop-596ffd4c",
+          "thumb": "sobres/deathloop/596ffd4c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/596ffd4c.webp",
+              "w": 959,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "Portada para Game Informer",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/3ENEXo",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#b45d29",
+            "#c7e8e1",
+            "#cda554",
+            "#3c3124",
+            "#798d8b",
+            "#745a44",
+            "#a48b5c",
+            "#9ec0bf"
+          ],
+          "id": "sobre-deathloop-859464ac",
+          "thumb": "sobres/deathloop/859464ac-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/859464ac.webp",
+              "w": 1920,
+              "h": 1252
+            }
+          ]
+        },
+        {
+          "title": "Julianna Blake",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#7a736d",
+            "#000000",
+            "#de4115",
+            "#afcad9",
+            "#5c3c2c",
+            "#17202b",
+            "#a97635",
+            "#859aaa"
+          ],
+          "id": "sobre-deathloop-8af6365a",
+          "thumb": "sobres/deathloop/8af6365a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/8af6365a.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Frank Spicer",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#7b7973",
+            "#000000",
+            "#dd4016",
+            "#3c2f11",
+            "#6a5b3e",
+            "#b09e82",
+            "#6a3224",
+            "#1f180d"
+          ],
+          "id": "sobre-deathloop-5d9ea057",
+          "thumb": "sobres/deathloop/5d9ea057-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/5d9ea057.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Wenjie Evans",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#6e7a78",
+            "#000000",
+            "#de4016",
+            "#d4f0ef",
+            "#bb9b63",
+            "#adb5b3",
+            "#73562e",
+            "#2a1e1c"
+          ],
+          "id": "sobre-deathloop-8093c5de",
+          "thumb": "sobres/deathloop/8093c5de-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/8093c5de.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Fia Zborowska",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#757d7b",
+            "#000000",
+            "#de4115",
+            "#6c211d",
+            "#332a25",
+            "#a2483f",
+            "#225955",
+            "#725a4d"
+          ],
+          "id": "sobre-deathloop-7c054e34",
+          "thumb": "sobres/deathloop/7c054e34-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/7c054e34.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Charlie Montague",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#827779",
+            "#000000",
+            "#de4016",
+            "#493c35",
+            "#abbcda",
+            "#c39786",
+            "#2d1509",
+            "#645e5a"
+          ],
+          "id": "sobre-deathloop-06ad8b2e",
+          "thumb": "sobres/deathloop/06ad8b2e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/06ad8b2e.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Harriet Morse",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#170a04",
+            "#de4115",
+            "#4a464a",
+            "#abb2b3",
+            "#d3dada",
+            "#332b2d",
+            "#7a481f",
+            "#a17e6b"
+          ],
+          "id": "sobre-deathloop-828c1839",
+          "thumb": "sobres/deathloop/828c1839-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/828c1839.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Egor Serling",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#6e7b7a",
+            "#000000",
+            "#de4015",
+            "#7b362c",
+            "#312f38",
+            "#354b74",
+            "#d3ccc4",
+            "#b99484"
+          ],
+          "id": "sobre-deathloop-d9b86361",
+          "thumb": "sobres/deathloop/d9b86361-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/d9b86361.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Julianna, estudio de rostro",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/AZxZY5",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#2f281f",
+            "#de4016",
+            "#92a09e",
+            "#744e31",
+            "#0b0302",
+            "#bb893f",
+            "#79746e",
+            "#c9b392"
+          ],
+          "id": "sobre-deathloop-fd52c74c",
+          "thumb": "sobres/deathloop/fd52c74c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/fd52c74c.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Eternalistas, vestuario",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/rlmlmm",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#7b7974",
+            "#000000",
+            "#dd4015",
+            "#443225",
+            "#b4bbae",
+            "#854b20",
+            "#654564",
+            "#d7e2d8"
+          ],
+          "id": "sobre-deathloop-b9d1fcdd",
+          "thumb": "sobres/deathloop/b9d1fcdd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/b9d1fcdd.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "La antena de Blackreef",
+          "author": "Arkane Lyon",
+          "source": "https://www.artstation.com/artwork/gJv9Gx",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#dcd48d",
+            "#a34a2c",
+            "#000000",
+            "#d37d3b",
+            "#a6a18e",
+            "#44332c",
+            "#e5ab4b",
+            "#f9f6db"
+          ],
+          "id": "sobre-deathloop-ae2e2377",
+          "thumb": "sobres/deathloop/ae2e2377-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/ae2e2377.webp",
+              "w": 1920,
+              "h": 1194
+            }
+          ]
+        },
+        {
+          "title": "Fiesta en Blackreef",
+          "author": "Arkane Lyon",
+          "source": "https://www.artstation.com/artwork/gJv9Gx",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#d1cbb5",
+            "#a33212",
+            "#d5913c",
+            "#000000",
+            "#a56a5d",
+            "#354253",
+            "#735323",
+            "#6a2611"
+          ],
+          "id": "sobre-deathloop-61637433",
+          "thumb": "sobres/deathloop/61637433-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/61637433.webp",
+              "w": 1920,
+              "h": 1194
+            }
+          ]
+        },
+        {
+          "title": "Filmando la isla, antes del bucle",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/oJ69dW",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#000000",
+            "#e3896b",
+            "#5d534e",
+            "#cbc4d3",
+            "#3b2521",
+            "#837d8b",
+            "#95533e",
+            "#6dabc5"
+          ],
+          "grande": true,
+          "id": "sobre-deathloop-6ca1f9d5",
+          "thumb": "sobres/deathloop/6ca1f9d5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/6ca1f9d5.webp",
+              "w": 1920,
+              "h": 802
+            }
+          ]
+        },
+        {
+          "title": "Búnker en la nieve",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/5W8ZlW",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#211005",
+            "#fcfbf4",
+            "#928d7a",
+            "#733b2b",
+            "#c4c1b5",
+            "#646156",
+            "#43342b",
+            "#c3a57d"
+          ],
+          "id": "sobre-deathloop-963b4086",
+          "thumb": "sobres/deathloop/963b4086-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/963b4086.webp",
+              "w": 1920,
+              "h": 802
+            }
+          ]
+        },
+        {
+          "title": "Sala de control",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/5W8ZlW",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#000000",
+            "#deeae9",
+            "#7d8a8b",
+            "#322c25",
+            "#4d5854",
+            "#8ccab7",
+            "#54a5b3",
+            "#aaacad"
+          ],
+          "id": "sobre-deathloop-f13811c3",
+          "thumb": "sobres/deathloop/f13811c3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/f13811c3.webp",
+              "w": 1920,
+              "h": 802
+            }
+          ]
+        },
+        {
+          "title": "Restos en la montaña",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/a0R13q",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#8a7fa8",
+            "#000000",
+            "#b34d30",
+            "#c59146",
+            "#434254",
+            "#744226",
+            "#bab4a6",
+            "#a16d33"
+          ],
+          "id": "sobre-deathloop-7fd8456b",
+          "thumb": "sobres/deathloop/7fd8456b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/7fd8456b.webp",
+              "w": 1920,
+              "h": 802
+            }
+          ]
+        },
+        {
+          "title": "Hangares junto al agua",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/4N8bBY",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#000000",
+            "#b5e8fe",
+            "#5d798a",
+            "#2d4046",
+            "#86b9ce",
+            "#71564d",
+            "#d3d3c6",
+            "#151f29"
+          ],
+          "id": "sobre-deathloop-bc9032f2",
+          "thumb": "sobres/deathloop/bc9032f2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/bc9032f2.webp",
+              "w": 1920,
+              "h": 802
+            }
+          ]
+        },
+        {
+          "title": "Apartamento de Frank",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/zxAWeQ",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#312624",
+            "#959285",
+            "#5b5c4c",
+            "#000000",
+            "#dcc989",
+            "#a3643c",
+            "#5c848c",
+            "#d1d2c5"
+          ],
+          "id": "sobre-deathloop-f0b63efc",
+          "thumb": "sobres/deathloop/f0b63efc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/f0b63efc.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Escalera del apartamento de Frank",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/zxAWeQ",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#825632",
+            "#000000",
+            "#f9e9af",
+            "#6798a7",
+            "#432312",
+            "#aca37c",
+            "#3d5a5c",
+            "#de711f"
+          ],
+          "id": "sobre-deathloop-4fc0c410",
+          "thumb": "sobres/deathloop/4fc0c410-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/4fc0c410.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Cables en el interior",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/L42xy0",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#230e09",
+            "#55798d",
+            "#a39574",
+            "#3b464a",
+            "#67abd0",
+            "#82371c",
+            "#6c6c5b",
+            "#d2d3c6"
+          ],
+          "id": "sobre-deathloop-e6966f94",
+          "thumb": "sobres/deathloop/e6966f94-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/e6966f94.webp",
+              "w": 1920,
+              "h": 979
+            }
+          ]
+        },
+        {
+          "title": "Retrato de Aleksis",
+          "author": "Adrien Usa-Lucas",
+          "source": "https://www.artstation.com/artwork/kNzGzl",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#050403",
+            "#942d24",
+            "#322b1d",
+            "#d2d1bd",
+            "#641007",
+            "#7d5b42",
+            "#514c43",
+            "#8d8d83"
+          ],
+          "id": "sobre-deathloop-8c648a55",
+          "thumb": "sobres/deathloop/8c648a55-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/8c648a55.webp",
+              "w": 1354,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Pinturas de máscaras",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/BkqkPl",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#262c32",
+            "#ac632b",
+            "#6693dd",
+            "#e1bb66",
+            "#000000",
+            "#843e2a",
+            "#e03f15",
+            "#c49b8c"
+          ],
+          "id": "sobre-deathloop-1dc07804",
+          "thumb": "sobres/deathloop/1dc07804-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/1dc07804.webp",
+              "w": 1920,
+              "h": 1426
+            }
+          ]
+        },
+        {
+          "title": "Efectos de los poderes",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/lGPGve",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#3e3f41",
+            "#d0573c",
+            "#000000",
+            "#832721",
+            "#6b4633",
+            "#e47f34",
+            "#9c6435",
+            "#706e6d"
+          ],
+          "id": "sobre-deathloop-817b6606",
+          "thumb": "sobres/deathloop/817b6606-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/817b6606.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Polaroids de los Visionarios",
+          "author": "Basile Moulin",
+          "source": "https://www.artstation.com/artwork/bgqgqa",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#2c2a1d",
+            "#ad4429",
+            "#ada38c",
+            "#000000",
+            "#612816",
+            "#136164",
+            "#be8343",
+            "#dad3bd"
+          ],
+          "id": "sobre-deathloop-f0a5ef7c",
+          "thumb": "sobres/deathloop/f0a5ef7c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/f0a5ef7c.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Colt, modelo",
+          "author": "Mateo Ray",
+          "source": "https://www.artstation.com/artwork/3qGWGg",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#9b3c22",
+            "#e2dbc5",
+            "#f3641d",
+            "#3b0d06",
+            "#632206",
+            "#f8ac35",
+            "#bc7563",
+            "#fbfb9b"
+          ],
+          "id": "sobre-deathloop-509bce4c",
+          "thumb": "sobres/deathloop/509bce4c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/509bce4c.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Colt y Julianna, modelos",
+          "author": "Mateo Ray",
+          "source": "https://www.artstation.com/artwork/3qGWGg",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#eaa206",
+            "#a13605",
+            "#dad9c6",
+            "#f0cd29",
+            "#2b0c06",
+            "#d07704",
+            "#7a5544",
+            "#a39b8c"
+          ],
+          "grande": true,
+          "id": "sobre-deathloop-44b39814",
+          "thumb": "sobres/deathloop/44b39814-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/44b39814.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Fia y Egor, modelos",
+          "author": "Mateo Ray",
+          "source": "https://www.artstation.com/artwork/3qGWGg",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#d53917",
+            "#2b1903",
+            "#dbd4c4",
+            "#8b1b07",
+            "#53435c",
+            "#999bb6",
+            "#fa843a",
+            "#5c2409"
+          ],
+          "id": "sobre-deathloop-54e5c550",
+          "thumb": "sobres/deathloop/54e5c550-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/54e5c550.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Eternalistas, modelos",
+          "author": "Cristian-Marius Buliarca",
+          "source": "https://www.artstation.com/artwork/RnqoZr",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#daa336",
+            "#dad5c3",
+            "#5c4b1b",
+            "#a37c2b",
+            "#dd93d2",
+            "#e94c22",
+            "#7396a3",
+            "#354144"
+          ],
+          "id": "sobre-deathloop-5819bfb9",
+          "thumb": "sobres/deathloop/5819bfb9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/5819bfb9.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Raketoplan, modelo",
+          "author": "Matthias Develtere",
+          "source": "https://www.artstation.com/artwork/9mG0ly",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#a34017",
+            "#dbdcce",
+            "#5a1603",
+            "#010000",
+            "#737275",
+            "#614d43",
+            "#b6ac9e",
+            "#7c290e"
+          ],
+          "id": "sobre-deathloop-3002b41a",
+          "thumb": "sobres/deathloop/3002b41a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/3002b41a.webp",
+              "w": 1920,
+              "h": 1198
+            }
+          ]
+        },
+        {
+          "title": "Coche de Blackreef, modelo",
+          "author": "Andrii 'Zelfit' Mykhailov",
+          "source": "https://www.artstation.com/artwork/nEY6DX",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#333b44",
+            "#e6e2cd",
+            "#e9491d",
+            "#c3a444",
+            "#4e5c69",
+            "#a4b2c5",
+            "#7c651b",
+            "#d36363"
+          ],
+          "id": "sobre-deathloop-d55b5c0b",
+          "thumb": "sobres/deathloop/d55b5c0b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/d55b5c0b.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Quitanieves, modelo",
+          "author": "Andrii 'Zelfit' Mykhailov y Matthias Develtere",
+          "source": "https://www.artstation.com/artwork/G8Xr6a",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#354253",
+            "#dbd3c4",
+            "#83622d",
+            "#e9491d",
+            "#2a1f1d",
+            "#6b7682",
+            "#ad8a5c",
+            "#564836"
+          ],
+          "id": "sobre-deathloop-050a16ba",
+          "thumb": "sobres/deathloop/050a16ba-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/050a16ba.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Camioneta Aeon, modelo",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/v2leXv",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#8bb4d5",
+            "#000000",
+            "#4a5463",
+            "#c5eafe",
+            "#be582f",
+            "#a38682",
+            "#e2c4c4",
+            "#5a93b4"
+          ],
+          "id": "sobre-deathloop-f6039385",
+          "thumb": "sobres/deathloop/f6039385-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/f6039385.webp",
+              "w": 1920,
+              "h": 1194
+            }
+          ]
+        },
+        {
+          "title": "La casa del acantilado, entorno 3D",
+          "author": "Vytautas Katarzis",
+          "source": "https://www.artstation.com/artwork/B3XZQ4",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#dbd4c4",
+            "#162232",
+            "#ab5b4c",
+            "#5c3a3d",
+            "#e84c21",
+            "#ba9ea9",
+            "#726b6d",
+            "#e19c82"
+          ],
+          "grande": true,
+          "id": "sobre-deathloop-c8718d8f",
+          "thumb": "sobres/deathloop/c8718d8f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/c8718d8f.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Salón de la mansión Berezin, entorno 3D",
+          "author": "Jeremy Cerisy",
+          "source": "https://www.artstation.com/artwork/QrOYJB",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#180f1b",
+            "#945c3a",
+            "#d4b97c",
+            "#5a301f",
+            "#de4016",
+            "#c57b4b",
+            "#64622a",
+            "#faf6f2"
+          ],
+          "id": "sobre-deathloop-502586ea",
+          "thumb": "sobres/deathloop/502586ea-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/502586ea.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "Heritage Gun, modelo",
+          "author": "Robert Deleanu",
+          "source": "https://www.artstation.com/artwork/xJ8weR",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#37383c",
+            "#dad8c1",
+            "#ea4216",
+            "#7d7165",
+            "#120703",
+            "#a5a2a4",
+            "#624b3e",
+            "#e4876a"
+          ],
+          "id": "sobre-deathloop-41199d96",
+          "thumb": "sobres/deathloop/41199d96-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/41199d96.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        },
+        {
+          "title": "LIMP-10, modelo",
+          "author": "Robert Deleanu",
+          "source": "https://www.artstation.com/artwork/Oo8JBb",
+          "notes": "Trabajo para Deathloop (2021), de Arkane Lyon.",
+          "colors": [
+            "#3d434c",
+            "#dbd4c4",
+            "#e94c21",
+            "#7b7976",
+            "#201207",
+            "#aaa6a3",
+            "#f4f8fb",
+            "#5a5d60"
+          ],
+          "id": "sobre-deathloop-513bf530",
+          "thumb": "sobres/deathloop/513bf530-mini.webp",
+          "images": [
+            {
+              "src": "sobres/deathloop/513bf530.webp",
+              "w": 1920,
+              "h": 1149
+            }
+          ]
+        }
+      ]
     }
   ]
 }
