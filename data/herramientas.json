@@ -905,6 +905,41 @@
         "unity",
         "unreal"
       ]
+    },
+    {
+      "id": "3d-coat",
+      "nombre": "3D Coat",
+      "sigla": "3DC",
+      "icono": "3d-coat-87c5a817.png",
+      "color": "#11bbc2",
+      "pago": [
+        "unico",
+        "suscripcion"
+      ],
+      "precio": "",
+      "nivel": 2,
+      "sistemas": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "web": "https://3dcoat.com/es/",
+      "aprende": "https://3dcoat.com/documentation/",
+      "usos": {
+        "escultura": "Voxels o subdivisiones",
+        "modelado": "Cuenta con herramientas para un modelado 3d completo",
+        "reto": "Grandes herramientas de retopología",
+        "texturas": "Handpainted y creación de materiales procedurales"
+      },
+      "bien": [],
+      "mal": [],
+      "alternativas": [
+        "blender",
+        "zbrush",
+        "maya",
+        "max",
+        "painter"
+      ]
     }
   ]
 }
