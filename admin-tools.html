@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editor de T00Ls · WebReferences</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="top">
+  <span class="brand"><img src="icono.svg" alt="" width="30" height="30">Editor</span>
+  <nav class="tabs" aria-label="Editor"><a href="admin.html">Referencias</a><a href="admin-sobres.html">C0LLECTIONs</a><a href="admin-tools.html" aria-current="page">T00Ls</a></nav>
+  <div class="space" id="space" hidden><span></span><meter min="0" max="1000" high="500"></meter></div>
+  <a href="./?ver=tools" target="_blank">Ver la web</a>
+  <button class="btn" id="publish" type="button" disabled>Publicar</button>
+</header>
+<main>
+  <div class="bar"><p id="status" role="status"></p>
+    <button class="btn main" id="new" type="button">Nuevo programa</button>
+    <button class="btn" id="close" type="button" hidden>Cerrar</button>
+    <button class="btn main" id="save" type="button" hidden>Guardar programa</button>
+  </div>
+  <section id="shelf"><div class="progs" id="progs"></div></section>
+  <section id="edit" hidden>
+    <div class="pack">
+      <div class="look">
+        <div class="tl-card" id="preview"></div>
+        <div class="drop">
+          <p>Icono: arrastra una imagen o pégala con Ctrl+V. Sin icono salen las siglas.</p>
+          <div class="row"><button class="btn" id="pick" type="button">Elegir icono</button><button class="btn del" id="no-icon" type="button">Quitar icono</button></div>
+          <input type="file" id="files" accept="image/*" hidden>
+        </div>
+        <button class="btn del" id="remove" type="button">Eliminar este programa</button>
+      </div>
+      <div class="f">
+        <label>Nombre<input id="nombre" placeholder="Krita"></label>
+        <div class="f">
+          <label>Siglas<input id="sigla" maxlength="3" placeholder="Kr"></label>
+          <label>Color de las siglas<input id="color" type="color"></label>
+        </div>
+        <label>Web oficial<input id="web" type="url" placeholder="https://"></label>
+        <label>Dónde aprender (opcional)<input id="aprende" type="url" placeholder="https://"></label>
+        <fieldset class="wide"><legend>Cómo se paga</legend><div class="opts" id="pago"></div></fieldset>
+        <label class="wide">Detalle del precio (opcional)<input id="precio" placeholder="Pago único, con prueba de 30 días."></label>
+        <fieldset class="wide"><legend>Nivel</legend><div class="opts" id="nivel"></div></fieldset>
+        <fieldset class="wide"><legend>Sistemas</legend><div class="opts" id="sistemas"></div></fieldset>
+        <fieldset class="wide"><legend>Para qué se usa en cada fase. Deja en blanco las que no toque. En la principal sale de los primeros.</legend><div class="uses" id="usos"></div></fieldset>
+        <label>Destaca en (un punto por línea)<textarea id="bien" rows="4"></textarea></label>
+        <label>Ten en cuenta (un punto por línea)<textarea id="mal" rows="4"></textarea></label>
+        <fieldset class="wide"><legend>Alternativas. Salen en el orden en que las marques.</legend><div class="opts" id="alternativas"></div></fieldset>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="editor.js"></script>
+<script src="admin-tools.js"></script>
+</body>
+</html>

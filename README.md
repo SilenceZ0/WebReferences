@@ -20,6 +20,12 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 
 Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden dentro de su categoría y el desplegable lo pasa a otra.
 
+## Editar T00Ls
+
+1. En el editor, entra en **T00Ls**. Los programas salen por su fase principal.
+2. **Nuevo programa** añade uno; **Editar** cambia sus datos, su icono o lo elimina. Las flechas cambian el orden dentro de la fase.
+3. **Guardar programa** lo guarda en tu PC. **Publicar** sube todo lo pendiente.
+
 ## Archivos
 
 | Archivo | Qué hace |
@@ -35,5 +41,6 @@ Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden dentro d
 | `colores.js` | Extracción de paletas, común a la web y al editor |
 | `admin.html`, `admin.js` | Editor de referencias (solo guarda en local, con `serve.py`) |
 | `admin-sobres.html`, `admin-sobres.js`, `envoltorio.js` | Editor de sobres y dibujo del envoltorio |
-| `editor.js`, `editor.css` | Lo común a los dos editores |
+| `admin-tools.html`, `admin-tools.js` | Editor de los programas de T00Ls |
+| `editor.js`, `editor.css` | Lo común a los editores |
 | `serve.py`, `editor.bat` | Servidor local y lanzador |

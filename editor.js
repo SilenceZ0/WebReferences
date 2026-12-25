@@ -1,4 +1,4 @@
-/* Lo que comparten las dos páginas del editor: imágenes, servidor local y botón Publicar. */
+/* Lo que comparten las páginas del editor: imágenes, servidor local y botón Publicar. */
 window.Editor = (() => {
   const $ = (id) => document.getElementById(id);
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };

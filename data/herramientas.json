@@ -46,7 +46,8 @@
     {
       "id": "pureref",
       "nombre": "PureRef",
-      "sigla": "PR", "icono": "pureref.png",
+      "sigla": "PR",
+      "icono": "pureref.png",
       "color": "#5b6f8f",
       "pago": [
         "condiciones"
@@ -76,7 +77,8 @@
     {
       "id": "photoshop",
       "nombre": "Photoshop",
-      "sigla": "Ph", "icono": "photoshop.svg",
+      "sigla": "Ph",
+      "icono": "photoshop.svg",
       "color": "#2f6fb5",
       "pago": [
         "suscripcion"
@@ -111,7 +113,8 @@
     {
       "id": "krita",
       "nombre": "Krita",
-      "sigla": "Kr", "icono": "krita.png",
+      "sigla": "Kr",
+      "icono": "krita.png",
       "color": "#b0498f",
       "pago": [
         "gratis"
@@ -146,7 +149,8 @@
     {
       "id": "procreate",
       "nombre": "Procreate",
-      "sigla": "Pc", "icono": "procreate.png",
+      "sigla": "Pc",
+      "icono": "procreate.png",
       "color": "#7a4fc0",
       "pago": [
         "unico"
@@ -177,7 +181,8 @@
     {
       "id": "clip",
       "nombre": "Clip Studio Paint",
-      "sigla": "CS", "icono": "clip.png",
+      "sigla": "CS",
+      "icono": "clip.png",
       "color": "#4a8d8a",
       "pago": [
         "unico",
@@ -212,7 +217,8 @@
     {
       "id": "blender",
       "nombre": "Blender",
-      "sigla": "Bl", "icono": "blender.svg",
+      "sigla": "Bl",
+      "icono": "blender.svg",
       "color": "#d9772b",
       "pago": [
         "gratis"
@@ -250,7 +256,8 @@
     {
       "id": "maya",
       "nombre": "Maya",
-      "sigla": "Ma", "icono": "maya.png",
+      "sigla": "Ma",
+      "icono": "maya.png",
       "color": "#2f8f86",
       "pago": [
         "suscripcion"
@@ -284,7 +291,8 @@
     {
       "id": "max",
       "nombre": "3ds Max",
-      "sigla": "3M", "icono": "max.png",
+      "sigla": "3M",
+      "icono": "max.png",
       "color": "#3f7fa8",
       "pago": [
         "suscripcion"
@@ -315,7 +323,8 @@
     {
       "id": "plasticity",
       "nombre": "Plasticity",
-      "sigla": "Pl", "icono": "plasticity.png",
+      "sigla": "Pl",
+      "icono": "plasticity.png",
       "color": "#8a6bd1",
       "pago": [
         "unico"
@@ -349,7 +358,8 @@
     {
       "id": "houdini",
       "nombre": "Houdini",
-      "sigla": "Ho", "icono": "houdini.png",
+      "sigla": "Ho",
+      "icono": "houdini.png",
       "color": "#d4553a",
       "pago": [
         "suscripcion",
@@ -383,7 +393,8 @@
     {
       "id": "zbrush",
       "nombre": "ZBrush",
-      "sigla": "ZB", "icono": "zbrush.png",
+      "sigla": "ZB",
+      "icono": "zbrush.png",
       "color": "#b5483f",
       "pago": [
         "suscripcion"
@@ -417,7 +428,8 @@
     {
       "id": "nomad",
       "nombre": "Nomad Sculpt",
-      "sigla": "No", "icono": "nomad.png",
+      "sigla": "No",
+      "icono": "nomad.png",
       "color": "#4f8a55",
       "pago": [
         "unico"
@@ -452,7 +464,8 @@
     {
       "id": "rizom",
       "nombre": "RizomUV",
-      "sigla": "RU", "icono": "rizom.png",
+      "sigla": "RU",
+      "icono": "rizom.png",
       "color": "#3d78c2",
       "pago": [
         "unico",
@@ -485,7 +498,8 @@
     {
       "id": "topogun",
       "nombre": "TopoGun",
-      "sigla": "TG", "icono": "topogun.png",
+      "sigla": "TG",
+      "icono": "topogun.png",
       "color": "#8c7a3a",
       "pago": [
         "unico"
@@ -517,7 +531,8 @@
     {
       "id": "instant",
       "nombre": "Instant Meshes",
-      "sigla": "IM", "icono": "instant.png",
+      "sigla": "IM",
+      "icono": "instant.png",
       "color": "#6a7f3c",
       "pago": [
         "gratis"
@@ -550,7 +565,8 @@
     {
       "id": "painter",
       "nombre": "Substance 3D Painter",
-      "sigla": "SP", "icono": "painter.png",
+      "sigla": "SP",
+      "icono": "painter.png",
       "color": "#4d9a4f",
       "pago": [
         "suscripcion"
@@ -583,7 +599,8 @@
     {
       "id": "designer",
       "nombre": "Substance 3D Designer",
-      "sigla": "SD", "icono": "designer.png",
+      "sigla": "SD",
+      "icono": "designer.png",
       "color": "#3f8a6b",
       "pago": [
         "suscripcion"
@@ -616,7 +633,8 @@
     {
       "id": "armor",
       "nombre": "ArmorPaint",
-      "sigla": "AP", "icono": "armor.png",
+      "sigla": "AP",
+      "icono": "armor.png",
       "color": "#8f5a3c",
       "pago": [
         "unico"
@@ -651,7 +669,8 @@
     {
       "id": "matmaker",
       "nombre": "Material Maker",
-      "sigla": "MM", "icono": "matmaker.png",
+      "sigla": "MM",
+      "icono": "matmaker.png",
       "color": "#a3543e",
       "pago": [
         "gratis"
@@ -684,7 +703,8 @@
     {
       "id": "marmoset",
       "nombre": "Marmoset Toolbag",
-      "sigla": "MT", "icono": "marmoset.png",
+      "sigla": "MT",
+      "icono": "marmoset.png",
       "color": "#a8434f",
       "pago": [
         "unico",
@@ -718,7 +738,8 @@
     {
       "id": "keyshot",
       "nombre": "KeyShot",
-      "sigla": "KS", "icono": "keyshot.svg",
+      "sigla": "KS",
+      "icono": "keyshot.svg",
       "color": "#c2912f",
       "pago": [
         "suscripcion"
@@ -750,7 +771,8 @@
     {
       "id": "vray",
       "nombre": "V-Ray",
-      "sigla": "VR", "icono": "vray.svg",
+      "sigla": "VR",
+      "icono": "vray.svg",
       "color": "#4b6fa5",
       "pago": [
         "suscripcion"
@@ -783,7 +805,8 @@
     {
       "id": "unreal",
       "nombre": "Unreal Engine",
-      "sigla": "UE", "icono": "unreal.svg",
+      "sigla": "UE",
+      "icono": "unreal.svg",
       "color": "#5a6472",
       "pago": [
         "condiciones"
@@ -817,7 +840,8 @@
     {
       "id": "unity",
       "nombre": "Unity",
-      "sigla": "Un", "icono": "unity.png",
+      "sigla": "Un",
+      "icono": "unity.png",
       "color": "#6d6d78",
       "pago": [
         "condiciones"
@@ -850,7 +874,8 @@
     {
       "id": "godot",
       "nombre": "Godot",
-      "sigla": "Go", "icono": "godot.svg",
+      "sigla": "Go",
+      "icono": "godot.svg",
       "color": "#3f7fb5",
       "pago": [
         "gratis"

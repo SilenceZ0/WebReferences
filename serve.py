@@ -5,7 +5,8 @@ Uso:  python serve.py   (o doble clic en editor.bat)
   POST /__delete   -> elimina una ficha y su carpeta
   GET  /__publish  -> cambios pendientes de subir
   POST /__sobre-save, /__sobre-delete, /__sobre-order, /__sobre-category -> lo mismo para C0LLECTIONs, en sobres/
-  POST /__publish  -> git commit + push de data/, imagenes/ y sobres/
+  POST /__tool-save, /__tool-delete, /__tool-order -> programas de T00Ls, en data/herramientas.json e iconos/
+  POST /__publish  -> git commit + push de data/, imagenes/, iconos/ y sobres/
 Solo escucha en 127.0.0.1: no es accesible desde otros equipos.
 """
 import base64
@@ -24,11 +25,17 @@ DATA = os.path.join(ROOT, "data", "referencias.json")
 IMAGES = os.path.join(ROOT, "imagenes")
 SOBRES = os.path.join(ROOT, "sobres")
 SOBRES_DATA = os.path.join(SOBRES, "sobres.json")
-PATHS = ["data", "imagenes", "sobres"]           # lo único que publica el botón
+ICONS = os.path.join(ROOT, "iconos")
+TOOLS_DATA = os.path.join(ROOT, "data", "herramientas.json")
+PATHS = ["data", "imagenes", "iconos", "sobres"]  # lo único que publica el botón
 ORIGINS = {f"http://localhost:{PORT}", f"http://127.0.0.1:{PORT}"}
 ID = re.compile(r"[a-z0-9][a-z0-9-]{0,79}")
 FILE = re.compile(r"[a-z0-9][a-z0-9-]{0,79}\.(webp|jpg|png|gif)")
 SOBRE_FILE = re.compile(r"[a-z0-9][a-z0-9-]{0,79}\.(webp|jpg|png|gif|svg)")
+ICON_FILE = re.compile(r"[a-z0-9][a-z0-9-]{0,79}\.(webp|png|svg)")
+COLOR = re.compile(r"#[0-9a-f]{6}")
+PAYS = {"gratis", "condiciones", "unico", "suscripcion"}
+SYSTEMS = {"windows", "mac", "linux", "ipad", "android", "web"}
 MAX_BODY = 200 * 1024 * 1024
 LOCK = threading.Lock()
 
@@ -168,19 +175,102 @@ def order_sobres(ids):
     store(data, SOBRES_DATA)
 
 
-def pending_sobres():
-    code, old = git("show", "HEAD:sobres/sobres.json")
+def check_tool(tool, data):
+    """Devuelve el programa con sus campos en orden, o explica qué le falta."""
+    phases, ids = {p["id"] for p in data["fases"]}, {t["id"] for t in data["herramientas"]}
+    texts = lambda v: isinstance(v, list) and all(isinstance(x, str) and x.strip() for x in v)
+    link = lambda u: isinstance(u, str) and re.match(r"https?://", u)
+    for ok, error in [
+        (ID.fullmatch(tool.get("id", "")), "Identificador no válido."),
+        (tool.get("nombre") and tool.get("sigla"), "Falta el nombre o las siglas."),
+        (COLOR.fullmatch(tool.get("color", "")), "Color no válido."),
+        (tool.get("pago") and set(tool["pago"]) <= PAYS, "Elige una forma de pago."),
+        (tool.get("nivel") in (1, 2, 3), "Elige un nivel."),
+        (tool.get("sistemas") and set(tool["sistemas"]) <= SYSTEMS, "Elige al menos un sistema."),
+        (link(tool.get("web")) and (not tool.get("aprende") or link(tool["aprende"])), "Los enlaces deben empezar por https://"),
+        (tool.get("usos") and set(tool["usos"]) <= phases and texts(list(tool["usos"].values())), "Explica para qué se usa en al menos una fase."),
+        (texts(tool.get("bien", [])) and texts(tool.get("mal", [])), "Hay un punto vacío."),
+        (set(tool.get("alternativas", [])) <= ids - {tool.get("id")}, "Una de las alternativas ya no existe."),
+        (not tool.get("icono") or ICON_FILE.fullmatch(tool["icono"]), "Icono no válido."),
+    ]:
+        if not ok:
+            raise ValueError(error)
+    empty = {"bien": [], "mal": [], "alternativas": [], "precio": "", "aprende": ""}
+    keys = ["id", "nombre", "sigla", "icono", "color", "pago", "precio", "nivel", "sistemas", "web", "aprende", "usos", "bien", "mal", "alternativas"]
+    return {k: tool.get(k, empty.get(k)) for k in keys if k != "icono" or tool.get("icono")}
+
+
+def drop_icon(name, data):
+    if name and ICON_FILE.fullmatch(name) and not any(t.get("icono") == name for t in data["herramientas"]):
+        path = os.path.join(ICONS, name)
+        if os.path.isfile(path):
+            os.remove(path)
+
+
+def save_tool(body):
+    data = load(TOOLS_DATA)
+    tool, tools = check_tool(body["programa"], data), data["herramientas"]
+    i = next((i for i, t in enumerate(tools) if t["id"] == tool["id"]), None)
+    if body.get("nuevo") and i is not None:
+        raise ValueError("Ya existe un programa con ese identificador.")
+    if not body.get("nuevo") and i is None:
+        raise ValueError("Ese programa ya no existe. Recarga la página.")
+    if tool.get("icono"):
+        path = os.path.join(ICONS, tool["icono"])
+        if body.get("imagen"):
+            if os.path.exists(path):
+                raise ValueError("Ya existe un icono con ese nombre.")
+            blob = base64.b64decode(body["imagen"], validate=True)
+            os.makedirs(ICONS, exist_ok=True)
+            with open(path, "wb") as f:
+                f.write(blob)
+        elif not os.path.isfile(path):
+            raise ValueError("Falta la imagen del icono.")
+    before = tools[i].get("icono") if i is not None else None
+    if i is None:
+        tools.append(tool)
+    else:
+        tools[i] = tool
+    store(data, TOOLS_DATA)
+    drop_icon(before, data)
+
+
+def delete_tool(tid):
+    data = load(TOOLS_DATA)
+    tool = next((t for t in data["herramientas"] if t["id"] == tid), None)
+    if not tool:
+        raise ValueError("Ese programa ya no existe.")
+    data["herramientas"].remove(tool)
+    for t in data["herramientas"]:     # nadie puede seguir recomendándolo
+        t["alternativas"] = [a for a in t["alternativas"] if a != tid]
+    store(data, TOOLS_DATA)
+    drop_icon(tool.get("icono"), data)
+
+
+def order_tools(ids):
+    data = load(TOOLS_DATA)
+    tools = {t["id"]: t for t in data["herramientas"]}
+    if len(ids) != len(tools) or set(ids) != set(tools):
+        raise ValueError("La lista de programas ha cambiado. Recarga la página.")
+    data["herramientas"] = [tools[i] for i in ids]
+    store(data, TOOLS_DATA)
+
+
+def pending_list(path, key, label, order):
+    """Cambios sin subir de una lista con id y nombre."""
+    code, old = git("show", "HEAD:" + path)
     try:
-        old = json.loads(old)["sobres"] if code == 0 else []
+        old = json.loads(old)[key] if code == 0 else []
     except ValueError:
         old = []
-    new = load_sobres()["sobres"]
+    file = os.path.join(ROOT, *path.split("/"))
+    new = load(file)[key] if os.path.isfile(file) else []
     a, b = {p["id"]: p for p in old}, {p["id"]: p for p in new}
-    out = [f"Sobre nuevo: {p['nombre']}" for i, p in b.items() if i not in a]
-    out += [f"Sobre editado: {p['nombre']}" for i, p in b.items() if i in a and a[i] != p]
-    out += [f"Sobre eliminado: {p['nombre']}" for i, p in a.items() if i not in b]
+    out = [f"{label} nuevo: {p['nombre']}" for i, p in b.items() if i not in a]
+    out += [f"{label} editado: {p['nombre']}" for i, p in b.items() if i in a and a[i] != p]
+    out += [f"{label} eliminado: {p['nombre']}" for i, p in a.items() if i not in b]
     if [i for i in a if i in b] != [i for i in b if i in a]:
-        out.append("Orden de los sobres")
+        out.append(order)
     return out
 
 
@@ -196,7 +286,8 @@ def pending():
     out = [f"Nueva: {name(r)}" for i, r in new.items() if i not in old]
     out += [f"Editada: {name(r)}" for i, r in new.items() if i in old and old[i] != r]
     out += [f"Eliminada: {name(r)}" for i, r in old.items() if i not in new]
-    return out + pending_sobres()
+    return (out + pending_list("sobres/sobres.json", "sobres", "Sobre", "Orden de los sobres")
+            + pending_list("data/herramientas.json", "herramientas", "Programa", "Orden de los programas"))
 
 
 def size(*skip, top=ROOT):
@@ -282,6 +373,12 @@ class Handler(SimpleHTTPRequestHandler):
                     order_sobres(body["ids"])
                 elif self.path == "/__sobre-category":
                     categorize_sobre(body["id"], body["categoria"])
+                elif self.path == "/__tool-save":
+                    save_tool(body)
+                elif self.path == "/__tool-delete":
+                    delete_tool(body["id"])
+                elif self.path == "/__tool-order":
+                    order_tools(body["ids"])
                 elif self.path == "/__publish":
                     publish()
                 else:

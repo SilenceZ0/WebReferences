@@ -4,7 +4,7 @@ window.Tools = (() => {
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
   const PAY = { gratis: 'Gratis', condiciones: 'Gratis con condiciones', unico: 'Pago único', suscripcion: 'Suscripción' };
   const LEVEL = ['', 'Fácil para empezar', 'Nivel medio', 'Exigente'];
-  const OS = { windows: 'Windows', mac: 'Mac', linux: 'Linux', ipad: 'iPad', android: 'Android' };
+  const OS = { windows: 'Windows', mac: 'Mac', linux: 'Linux', ipad: 'iPad', android: 'Android', web: 'Navegador' };
   const FILTERS = { gratis: 'Gratis', facil: 'Fácil para empezar', ...OS };
   const dialog = $('tool');
   let app = null, data = null, loading = null, lastKey = null, current = null;
@@ -52,7 +52,7 @@ window.Tools = (() => {
     lastKey = key;
     const had = $('tools-page').contains(document.activeElement) && document.activeElement.dataset.k;
     $('tl-phases').replaceChildren(...data.fases.map((p, i) => { const b = toggle('', phase === p.id, { fase: phase === p.id ? '' : p.id }, 'fase-' + p.id); b.append(el('small', { textContent: i + 1 }), p.nombre); return b; }));
-    $('tl-filters').replaceChildren(...Object.entries(FILTERS).map(([f, label]) => toggle(label, fs.includes(f), { f: (fs.includes(f) ? fs.filter((x) => x !== f) : [...fs, f]).join(',') }, f)));
+    $('tl-filters').replaceChildren(...Object.entries(FILTERS).filter(([f]) => fs.includes(f) || data.herramientas.some((t) => passes(t, f))).map(([f, label]) => toggle(label, fs.includes(f), { f: (fs.includes(f) ? fs.filter((x) => x !== f) : [...fs, f]).join(',') }, f)));
     const some = data.herramientas.filter((t) => fits(t, fs)), seen = some.filter((t) => !phase || phase in t.usos);
     $('tl-list').replaceChildren(...data.fases.filter((p) => !phase || p.id === phase).map((p) => {
       // Primero las que son sobre todo de esta fase; después, las que también sirven
@@ -78,9 +78,9 @@ window.Tools = (() => {
       const mine = app.refs.filter((r) => r._tags.has(app.norm(t.nombre))).slice(0, 6);
       const body = [
         el('p', { className: 'tl-links' }, link('Web oficial', t.web, true), ...(t.aprende && t.aprende !== t.web ? [link('Aprender a usarlo', t.aprende)] : [])),
-        el('div', { className: 'tl-two' }, points('Destaca en', t.bien, 'good'), points('Ten en cuenta', t.mal, 'bad')),
+        el('div', { className: 'tl-two' }, ...t.bien.length ? [points('Destaca en', t.bien, 'good')] : [], ...t.mal.length ? [points('Ten en cuenta', t.mal, 'bad')] : []),
         el('section', {}, el('h3', { textContent: 'Para qué se usa' }), uses),
-        el('section', { className: 'tl-facts' }, el('h3', { textContent: 'Precio, nivel y sistemas' }), el('p', { textContent: t.precio }), el('p', { textContent: `${LEVEL[t.nivel]} · ${t.sistemas.map((s) => OS[s]).join(', ')}` })),
+        el('section', { className: 'tl-facts' }, el('h3', { textContent: 'Precio, nivel y sistemas' }), el('p', { textContent: t.precio || pay(t) }), el('p', { textContent: `${LEVEL[t.nivel]} · ${t.sistemas.map((s) => OS[s]).join(', ')}` })),
       ];
       if (t.alternativas.length) body.push(el('section', {}, el('h3', { textContent: 'Alternativas' }), alts));
       if (mine.length) body.push(el('section', {}, el('h3', { textContent: 'En la biblioteca' }), el('div', { className: 'mini' }, ...mine.map((r) => app.tile(r)))));
