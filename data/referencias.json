@@ -6389,6 +6389,108 @@
           "h": 568
         }
       ]
+    },
+    {
+      "id": "4db1613d",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Concept art",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-25T22:05:08.186Z",
+      "colors": [
+        "#3d4949",
+        "#b6c2bc",
+        "#737d7a",
+        "#090b06",
+        "#253131",
+        "#59635e",
+        "#97a2a1",
+        "#162122"
+      ],
+      "thumb": "imagenes/4db1613d/mini-c7356f0d.webp",
+      "images": [
+        {
+          "src": "imagenes/4db1613d/bc2fd85b.webp",
+          "w": 735,
+          "h": 411
+        }
+      ]
+    },
+    {
+      "id": "90eb7939",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Concept art",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-25T22:05:08.203Z",
+      "colors": [
+        "#ffffff",
+        "#8b8b8b",
+        "#3c3c3c",
+        "#cccccc",
+        "#646464",
+        "#242424",
+        "#acacac",
+        "#e3e3e3"
+      ],
+      "thumb": "imagenes/90eb7939/mini-294ea13d.webp",
+      "images": [
+        {
+          "src": "imagenes/90eb7939/8663ccdf.webp",
+          "w": 675,
+          "h": 720
+        }
+      ]
+    },
+    {
+      "id": "294cff9f",
+      "title": "",
+      "author": "Pinterest",
+      "source": "",
+      "channel": "Concept art",
+      "tags": [
+        "scifi",
+        "designs",
+        "hardsurface",
+        "future",
+        "concept art"
+      ],
+      "notes": "",
+      "date": "2026-12-25T22:05:08.230Z",
+      "colors": [
+        "#ffffff",
+        "#010101",
+        "#b1b1b1",
+        "#545454",
+        "#2b2b2b",
+        "#838383",
+        "#6b6b6b",
+        "#9b9b9b"
+      ],
+      "thumb": "imagenes/294cff9f/mini-f7b796e4.webp",
+      "images": [
+        {
+          "src": "imagenes/294cff9f/8c47bcf7.webp",
+          "w": 736,
+          "h": 785
+        }
+      ]
     }
   ]
 }
