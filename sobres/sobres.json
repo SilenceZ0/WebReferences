@@ -24,7 +24,7 @@
       "categoria": "cine",
       "detalle": "Película, 2021",
       "texto": "Arena, hormigón y silencio. Escala enorme, figuras diminutas y una luz que lo decide todo.",
-      "sobre": "sobres/dune/sobre.svg",
+      "sobre": "sobres/dune/sobre-80fe64ff.svg",
       "colors": [
         "#e4a35c",
         "#f3e3b5",
@@ -35,6 +35,12 @@
         "#356275",
         "#10201f"
       ],
+      "portada": {
+        "src": "sobres/dune/08.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
       "referencias": [
         {
           "id": "sobre-dune-13",
@@ -538,13 +544,7 @@
             }
           ]
         }
-      ],
-      "portada": {
-        "src": "sobres/dune/09.webp",
-        "x": 0.365,
-        "y": 0.5,
-        "zoom": 1
-      }
+      ]
     },
     {
       "id": "blade-runner-2049",
@@ -552,7 +552,7 @@
       "categoria": "cine",
       "detalle": "Película, 2017",
       "texto": "Neón entre la niebla, bruma naranja y soledad a gran escala. Cada lugar tiene su propio color.",
-      "sobre": "sobres/blade-runner-2049/sobre.svg",
+      "sobre": "sobres/blade-runner-2049/sobre-6bcc6e9c.svg",
       "colors": [
         "#d94fb0",
         "#6b2a8c",
@@ -563,6 +563,12 @@
         "#c24a08",
         "#5a3a0c"
       ],
+      "portada": {
+        "src": "sobres/blade-runner-2049/08.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
       "referencias": [
         {
           "id": "sobre-br2049-02",
@@ -1068,13 +1074,7 @@
           ],
           "grande": true
         }
-      ],
-      "portada": {
-        "src": "sobres/blade-runner-2049/12.webp",
-        "x": 0.39,
-        "y": 0.5,
-        "zoom": 1
-      }
+      ]
     },
     {
       "id": "tsutomu-nihei",
@@ -1082,7 +1082,7 @@
       "categoria": "artistas",
       "detalle": "Artista, 1971",
       "texto": "Megaestructuras sin fin, pasarelas al vacío y figuras diminutas. Arquitectura convertida en personaje, a golpe de tinta negra.",
-      "sobre": "sobres/tsutomu-nihei/sobre-3c8b9ac1.svg",
+      "sobre": "sobres/tsutomu-nihei/sobre-c6a5fbdf.svg",
       "colors": [
         "#cb8444",
         "#ffffff",
@@ -1094,7 +1094,7 @@
         "#998e89"
       ],
       "portada": {
-        "src": "sobres/tsutomu-nihei/30c2b44e.webp",
+        "src": "sobres/tsutomu-nihei/6167f91a.webp",
         "x": 0.5,
         "y": 0.5,
         "zoom": 1
