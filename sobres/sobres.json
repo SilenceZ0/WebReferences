@@ -8055,6 +8055,535 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hellsing",
+      "nombre": "Hellsing",
+      "categoria": "comic",
+      "detalle": "Anime, 2001-2012",
+      "texto": "Rojo sangre sobre negro absoluto. Sombreros de ala ancha, guantes blancos, cruces y sonrisas con demasiados dientes en una Inglaterra donde el mejor cazador de vampiros es otro vampiro.",
+      "sobre": "sobres/hellsing/sobre-46868927.svg",
+      "colors": [
+        "#de2d30",
+        "#020313",
+        "#cad64b",
+        "#7b2b22",
+        "#2b5473",
+        "#908937",
+        "#aa5b27",
+        "#35bbe5"
+      ],
+      "portada": {
+        "src": "sobres/hellsing/69651919.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Alucard, cartel de la serie",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/shows/25/hellsing",
+          "notes": "Cartel de la serie Hellsing (2001), de Gonzo.",
+          "colors": [
+            "#e12626",
+            "#1a0f0b",
+            "#eddb4b",
+            "#742b23",
+            "#dd6b63",
+            "#f3f9fa",
+            "#a42b2b",
+            "#e5ab44"
+          ],
+          "id": "sobre-hellsing-69651919",
+          "thumb": "sobres/hellsing/69651919-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/69651919.webp",
+              "w": 1366,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Alucard en la oscuridad",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398480/hellsing-1x02-club-m",
+          "notes": "Fotograma de Hellsing (2001). Episodio 2, «Club M».",
+          "colors": [
+            "#a30c2a",
+            "#000000",
+            "#34428a",
+            "#795741",
+            "#fbeca3",
+            "#040a68",
+            "#da8b86",
+            "#630113"
+          ],
+          "id": "sobre-hellsing-92670643",
+          "thumb": "sobres/hellsing/92670643-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/92670643.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "Bayonetas en cruz",
+          "author": "Satelight",
+          "source": "https://www.tvmaze.com/episodes/1428/hellsing-ultimate-1x01-hellsing-i",
+          "notes": "Fotograma de Hellsing Ultimate, episodio I (2006).",
+          "colors": [
+            "#030710",
+            "#1e81c5",
+            "#2bd2f5",
+            "#f2eef9",
+            "#1a4662",
+            "#205d99",
+            "#212e35",
+            "#6b6b6d"
+          ],
+          "grande": true,
+          "id": "sobre-hellsing-baa360a3",
+          "thumb": "sobres/hellsing/baa360a3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/baa360a3.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Alucard e Integra",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398485/hellsing-1x07-duel",
+          "notes": "Fotograma de Hellsing (2001). Episodio 7, «Duel».",
+          "colors": [
+            "#831d33",
+            "#220c0f",
+            "#b8b19f",
+            "#6a666a",
+            "#403d26",
+            "#a08683",
+            "#b2343b",
+            "#292e5c"
+          ],
+          "id": "sobre-hellsing-57d367da",
+          "thumb": "sobres/hellsing/57d367da-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/57d367da.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "Integra enciende un puro",
+          "author": "Satelight",
+          "source": "https://www.tvmaze.com/episodes/1430/hellsing-ultimate-1x03-hellsing-iii",
+          "notes": "Fotograma de Hellsing Ultimate, episodio III (2007).",
+          "colors": [
+            "#2e5d82",
+            "#adddf1",
+            "#0b162a",
+            "#153c5b",
+            "#83aacd",
+            "#c9a596",
+            "#768993",
+            "#f3ecdb"
+          ],
+          "id": "sobre-hellsing-a24e04d5",
+          "thumb": "sobres/hellsing/a24e04d5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/a24e04d5.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El ojo en la mano de Zorin",
+          "author": "Madhouse",
+          "source": "https://www.tvmaze.com/episodes/1433/hellsing-ultimate-1x06-hellsing-vi",
+          "notes": "Fotograma de Hellsing Ultimate, episodio VI (2009).",
+          "colors": [
+            "#0c051b",
+            "#ad44e4",
+            "#3c346a",
+            "#e6d4f9",
+            "#6a2b93",
+            "#758ba3",
+            "#1d303e",
+            "#c29ce5"
+          ],
+          "grande": true,
+          "id": "sobre-hellsing-5fe41922",
+          "thumb": "sobres/hellsing/5fe41922-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/5fe41922.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Alucard tras el guante, cartel",
+          "author": "Hellsing Ultimate",
+          "source": "https://www.tvmaze.com/shows/26/hellsing-ultimate",
+          "notes": "Cartel de Hellsing Ultimate (2006-2012).",
+          "colors": [
+            "#020102",
+            "#a2311e",
+            "#5b2a24",
+            "#faf4ec",
+            "#cc854c",
+            "#7c7374",
+            "#b3645a",
+            "#e76c50"
+          ],
+          "id": "sobre-hellsing-2053e64f",
+          "thumb": "sobres/hellsing/2053e64f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/2053e64f.webp",
+              "w": 976,
+              "h": 1342
+            }
+          ]
+        },
+        {
+          "title": "Seras Victoria, policía",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398479/hellsing-1x01-the-undead",
+          "notes": "Fotograma de Hellsing (2001). Episodio 1, «The Undead».",
+          "colors": [
+            "#000000",
+            "#364890",
+            "#ebba6d",
+            "#8c4b1b",
+            "#2a1f4b",
+            "#c2742b",
+            "#f8e2cd",
+            "#9c725e"
+          ],
+          "id": "sobre-hellsing-e65be7b0",
+          "thumb": "sobres/hellsing/e65be7b0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/e65be7b0.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "Walter y sus hilos",
+          "author": "Graphinica",
+          "source": "https://www.tvmaze.com/episodes/1436/hellsing-ultimate-1x09-hellsing-ix",
+          "notes": "Fotograma de Hellsing Ultimate, episodio IX (2012).",
+          "colors": [
+            "#030303",
+            "#c0beaf",
+            "#5265a3",
+            "#44483f",
+            "#7e8892",
+            "#252932",
+            "#a4bce9",
+            "#414d6b"
+          ],
+          "id": "sobre-hellsing-a3f51446",
+          "thumb": "sobres/hellsing/a3f51446-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/a3f51446.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Alucard, risa entre sangre",
+          "author": "Graphinica",
+          "source": "https://www.tvmaze.com/episodes/1437/hellsing-ultimate-1x10-hellsing-x",
+          "notes": "Fotograma de Hellsing Ultimate, episodio X (2012).",
+          "colors": [
+            "#030202",
+            "#cbbec9",
+            "#4f4d58",
+            "#42020a",
+            "#938b95",
+            "#66111c",
+            "#332d32",
+            "#736c74"
+          ],
+          "id": "sobre-hellsing-25af8d8d",
+          "thumb": "sobres/hellsing/25af8d8d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/25af8d8d.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Alucard, guante ensangrentado",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398491/hellsing-1x13-hellfire",
+          "notes": "Fotograma de Hellsing (2001). Episodio 13, «Hellfire».",
+          "colors": [
+            "#1a0306",
+            "#84172d",
+            "#d0af9c",
+            "#f8f7f9",
+            "#355539",
+            "#591117",
+            "#4b3e4d",
+            "#1a3017"
+          ],
+          "id": "sobre-hellsing-e27952a2",
+          "thumb": "sobres/hellsing/e27952a2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/e27952a2.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "El Capitán y el Doctor",
+          "author": "Madhouse",
+          "source": "https://www.tvmaze.com/episodes/1432/hellsing-ultimate-1x05-hellsing-v",
+          "notes": "Fotograma de Hellsing Ultimate, episodio V (2008).",
+          "colors": [
+            "#ceda53",
+            "#747b14",
+            "#21230e",
+            "#9eaa3b",
+            "#525534",
+            "#e7ebc8",
+            "#918d89",
+            "#b3bbb8"
+          ],
+          "id": "sobre-hellsing-7f7251bd",
+          "thumb": "sobres/hellsing/7f7251bd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/7f7251bd.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Walter al teléfono",
+          "author": "Satelight",
+          "source": "https://www.tvmaze.com/episodes/1429/hellsing-ultimate-1x02-hellsing-ii",
+          "notes": "Fotograma de Hellsing Ultimate, episodio II (2006).",
+          "colors": [
+            "#0b0608",
+            "#d5d4c2",
+            "#84273b",
+            "#625c4c",
+            "#33332d",
+            "#62161e",
+            "#9c9b93",
+            "#867942"
+          ],
+          "id": "sobre-hellsing-27f2dae7",
+          "thumb": "sobres/hellsing/27f2dae7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/27f2dae7.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Integra en su despacho",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398484/hellsing-1x06-dead-zone",
+          "notes": "Fotograma de Hellsing (2001). Episodio 6, «Dead Zone».",
+          "colors": [
+            "#1a1b63",
+            "#e0dabf",
+            "#020200",
+            "#282907",
+            "#838276",
+            "#a9b7d0",
+            "#54544b",
+            "#313b6e"
+          ],
+          "id": "sobre-hellsing-d5ccd67c",
+          "thumb": "sobres/hellsing/d5ccd67c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/d5ccd67c.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "Alucard ante el campo de empalados",
+          "author": "Graphinica",
+          "source": "https://www.tvmaze.com/episodes/1435/hellsing-ultimate-1x08-hellsing-viii",
+          "notes": "Fotograma de Hellsing Ultimate, episodio VIII (2011).",
+          "colors": [
+            "#060504",
+            "#908f9d",
+            "#2c2c3a",
+            "#5c5e69",
+            "#23131b",
+            "#757681",
+            "#3d434a",
+            "#401f35"
+          ],
+          "grande": true,
+          "id": "sobre-hellsing-414ed9ec",
+          "thumb": "sobres/hellsing/414ed9ec-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/414ed9ec.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Alucard, cartel del episodio X",
+          "author": "Hellsing Ultimate",
+          "source": "https://www.tvmaze.com/shows/26/hellsing-ultimate",
+          "notes": "Cartel de Hellsing Ultimate (2006-2012).",
+          "colors": [
+            "#bb2324",
+            "#1b0a05",
+            "#e5a43b",
+            "#6b1b14",
+            "#eb444c",
+            "#bb6c2c",
+            "#94441b",
+            "#bdb19e"
+          ],
+          "id": "sobre-hellsing-5adeea35",
+          "thumb": "sobres/hellsing/5adeea35-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/5adeea35.webp",
+              "w": 781,
+              "h": 1000
+            }
+          ]
+        },
+        {
+          "title": "Schrödinger",
+          "author": "Satelight",
+          "source": "https://www.tvmaze.com/episodes/1431/hellsing-ultimate-1x04-hellsing-iv",
+          "notes": "Fotograma de Hellsing Ultimate, episodio IV (2008).",
+          "colors": [
+            "#918a37",
+            "#250c14",
+            "#e0c4be",
+            "#494416",
+            "#966b64",
+            "#e0e7bd",
+            "#5c0214",
+            "#6b652a"
+          ],
+          "id": "sobre-hellsing-387402be",
+          "thumb": "sobres/hellsing/387402be-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/387402be.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Seras entre la multitud",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398490/hellsing-1x12-total-destruction",
+          "notes": "Fotograma de Hellsing (2001). Episodio 12, «Total Destruction».",
+          "colors": [
+            "#703b0f",
+            "#1b0002",
+            "#c8a267",
+            "#500007",
+            "#d4c2ae",
+            "#454449",
+            "#727176",
+            "#9b7c4b"
+          ],
+          "id": "sobre-hellsing-2309b83c",
+          "thumb": "sobres/hellsing/2309b83c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/2309b83c.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        },
+        {
+          "title": "Niño aterrado",
+          "author": "Madhouse",
+          "source": "https://www.tvmaze.com/episodes/1434/hellsing-ultimate-1x07-hellsing-vii",
+          "notes": "Fotograma de Hellsing Ultimate, episodio VII (2009).",
+          "colors": [
+            "#c5921c",
+            "#7c330b",
+            "#340609",
+            "#ab651a",
+            "#d8b76a",
+            "#533322",
+            "#d8ae14",
+            "#7d5332"
+          ],
+          "id": "sobre-hellsing-2d9d486d",
+          "thumb": "sobres/hellsing/2d9d486d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/2d9d486d.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Mirada de ojos dorados",
+          "author": "Gonzo",
+          "source": "https://www.tvmaze.com/episodes/398486/hellsing-1x08-kill-house",
+          "notes": "Fotograma de Hellsing (2001). Episodio 8, «Kill House».",
+          "colors": [
+            "#000000",
+            "#5c6e79",
+            "#cdd1c4",
+            "#32443e",
+            "#95a195",
+            "#11231f",
+            "#9d8a45",
+            "#64531a"
+          ],
+          "id": "sobre-hellsing-68202b14",
+          "thumb": "sobres/hellsing/68202b14-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hellsing/68202b14.webp",
+              "w": 1915,
+              "h": 1440
+            }
+          ]
+        }
+      ]
     }
   ]
 }
