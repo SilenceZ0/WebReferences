@@ -7526,6 +7526,535 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ergo-proxy",
+      "nombre": "Ergo Proxy",
+      "categoria": "comic",
+      "detalle": "Anime, 2006",
+      "texto": "Una ciudad bajo la cúpula y un mundo muerto fuera. Sombras densas, color casi apagado y unos ojos azules que lo atraviesan todo.",
+      "sobre": "sobres/ergo-proxy/sobre-e9b99139.svg",
+      "colors": [
+        "#e48c15",
+        "#1d0e21",
+        "#f4ca34",
+        "#7d6d5a",
+        "#b3cdd4",
+        "#4b3b33",
+        "#ac9a8d",
+        "#6d9262"
+      ],
+      "portada": {
+        "src": "sobres/ergo-proxy/da012b58.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Re-l apunta",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456189/ergo-proxy-1x01-awakening",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 1, «Awakening».",
+          "colors": [
+            "#141007",
+            "#9a8977",
+            "#635444",
+            "#d2d1c7",
+            "#412e21",
+            "#b2ab9d",
+            "#716e6b",
+            "#4a4945"
+          ],
+          "grande": true,
+          "id": "sobre-ergo-proxy-9bfa29a5",
+          "thumb": "sobres/ergo-proxy/9bfa29a5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/9bfa29a5.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Re-l Mayer, cartel",
+          "author": "Manglobe",
+          "source": "https://www.tvmaze.com/shows/8256/ergo-proxy",
+          "notes": "Cartel de la serie Ergo Proxy (2006), de Manglobe.",
+          "colors": [
+            "#1d0716",
+            "#fcdcbc",
+            "#933b9d",
+            "#0c5491",
+            "#f49b4e",
+            "#4b2b5a",
+            "#ab643c",
+            "#7b3c23"
+          ],
+          "id": "sobre-ergo-proxy-da012b58",
+          "thumb": "sobres/ergo-proxy/da012b58-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/da012b58.webp",
+              "w": 680,
+              "h": 1000
+            }
+          ]
+        },
+        {
+          "title": "Sala de las estatuas",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456195/ergo-proxy-1x07-re-l124c41",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 7, «RE-L124C41+».",
+          "colors": [
+            "#d7f5f8",
+            "#454b52",
+            "#93a9a7",
+            "#0f1620",
+            "#557266",
+            "#cbccd2",
+            "#7b7f88",
+            "#393336"
+          ],
+          "id": "sobre-ergo-proxy-8d78f7e5",
+          "thumb": "sobres/ergo-proxy/8d78f7e5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/8d78f7e5.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Re-l con abrigo de piel, arma en mano",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456200/ergo-proxy-1x12-hideout",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 12, «Hideout».",
+          "colors": [
+            "#020303",
+            "#78746f",
+            "#3d3e41",
+            "#545a63",
+            "#1a231d",
+            "#8d8f8a",
+            "#36513c",
+            "#0f1311"
+          ],
+          "id": "sobre-ergo-proxy-efe67049",
+          "thumb": "sobres/ergo-proxy/efe67049-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/efe67049.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Globos en la ciudad bóveda",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456190/ergo-proxy-1x02-confession",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 2, «Confession».",
+          "colors": [
+            "#16211b",
+            "#6b737c",
+            "#3c484b",
+            "#c0c2bf",
+            "#949b9c",
+            "#885364",
+            "#877951",
+            "#6a503f"
+          ],
+          "id": "sobre-ergo-proxy-01a644ad",
+          "thumb": "sobres/ergo-proxy/01a644ad-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/01a644ad.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Re-l a la deriva",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456202/ergo-proxy-1x14-ophelia",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 14, «Ophelia».",
+          "colors": [
+            "#a7cdd8",
+            "#374548",
+            "#6f8d98",
+            "#1e221d",
+            "#636768",
+            "#dee9ea",
+            "#91aeba",
+            "#bcdbe2"
+          ],
+          "id": "sobre-ergo-proxy-7dbeaa96",
+          "thumb": "sobres/ergo-proxy/7dbeaa96-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/7dbeaa96.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Re-l en el jardín",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456198/ergo-proxy-1x10-cytotropism",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 10, «Cytotropism».",
+          "colors": [
+            "#597646",
+            "#0e1909",
+            "#c8d8d7",
+            "#7ea070",
+            "#31431f",
+            "#95835c",
+            "#5c7c7b",
+            "#a2b19d"
+          ],
+          "id": "sobre-ergo-proxy-6636509c",
+          "thumb": "sobres/ergo-proxy/6636509c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/6636509c.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Silueta ante las pantallas",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456205/ergo-proxy-1x17-terra-incognita",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 17, «Terra Incognita».",
+          "colors": [
+            "#030302",
+            "#586778",
+            "#bbb9b6",
+            "#273241",
+            "#8b95a2",
+            "#4a4d53",
+            "#7a7b7d",
+            "#856276"
+          ],
+          "id": "sobre-ergo-proxy-95605f10",
+          "thumb": "sobres/ergo-proxy/95605f10-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/95605f10.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Vincent y Pino entre los restos",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456192/ergo-proxy-1x04-futu-risk",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 4, «Futu-risk».",
+          "colors": [
+            "#0d121a",
+            "#767d81",
+            "#393936",
+            "#bfc3c8",
+            "#565963",
+            "#969da1",
+            "#242324",
+            "#020202"
+          ],
+          "id": "sobre-ergo-proxy-c83fc207",
+          "thumb": "sobres/ergo-proxy/c83fc207-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/c83fc207.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Proxy alado entre llamas",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456196/ergo-proxy-1x08-shining-sign",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 8, «Shining Sign».",
+          "colors": [
+            "#f6d425",
+            "#0a0503",
+            "#de800f",
+            "#edab1e",
+            "#753d19",
+            "#faf49b",
+            "#8b7b34",
+            "#b35c1a"
+          ],
+          "grande": true,
+          "id": "sobre-ergo-proxy-25792c68",
+          "thumb": "sobres/ergo-proxy/25792c68-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/25792c68.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Cena a la luz de las velas",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456197/ergo-proxy-1x09-angels-share",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 9, «Angel's Share».",
+          "colors": [
+            "#44241c",
+            "#7c6a4e",
+            "#55482f",
+            "#100706",
+            "#c0bdbc",
+            "#959492",
+            "#ecd463",
+            "#032b22"
+          ],
+          "id": "sobre-ergo-proxy-7dabd2be",
+          "thumb": "sobres/ergo-proxy/7dabd2be-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/7dabd2be.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Pino dibuja al sol",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456210/ergo-proxy-1x22-bilbul",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 22, «Bilbul».",
+          "colors": [
+            "#4a331a",
+            "#b9a496",
+            "#7d6857",
+            "#220401",
+            "#e2dbd5",
+            "#0d4963",
+            "#54525d",
+            "#998476"
+          ],
+          "id": "sobre-ergo-proxy-bb41ebff",
+          "thumb": "sobres/ergo-proxy/bb41ebff-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/bb41ebff.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Vincent junto a la ventana",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456208/ergo-proxy-1x20-goodbye-vincent",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 20, «Goodbye Vincent».",
+          "colors": [
+            "#22180f",
+            "#e8e6e7",
+            "#7f7c81",
+            "#4d4c4a",
+            "#b6b2b9",
+            "#382f33",
+            "#a19695",
+            "#724652"
+          ],
+          "id": "sobre-ergo-proxy-ec002a63",
+          "thumb": "sobres/ergo-proxy/ec002a63-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/ec002a63.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Vincent entre libros",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456199/ergo-proxy-1x11-anamnesis",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 11, «Anamnesis».",
+          "colors": [
+            "#020202",
+            "#868066",
+            "#493f40",
+            "#d6d8cb",
+            "#795956",
+            "#aaaeb2",
+            "#2c1f20",
+            "#a6a080"
+          ],
+          "id": "sobre-ergo-proxy-94feddca",
+          "thumb": "sobres/ergo-proxy/94feddca-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/94feddca.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Concurso de televisión",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456203/ergo-proxy-1x15-who-wants-to-be-in-jeopardy",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 15, «Who Wants to Be in Jeopardy?».",
+          "colors": [
+            "#16233c",
+            "#b5a976",
+            "#5d7bb3",
+            "#5a5d4d",
+            "#e5d4ea",
+            "#2e496c",
+            "#b74b1a",
+            "#93817d"
+          ],
+          "id": "sobre-ergo-proxy-413ef721",
+          "thumb": "sobres/ergo-proxy/413ef721-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/413ef721.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Desfile del parque de atracciones",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456207/ergo-proxy-1x19-eternal-smile",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 19, «Eternal Smile».",
+          "colors": [
+            "#73343c",
+            "#d4dde3",
+            "#c56965",
+            "#3a4a85",
+            "#598167",
+            "#291e23",
+            "#d3b689",
+            "#b08755"
+          ],
+          "id": "sobre-ergo-proxy-539afb92",
+          "thumb": "sobres/ergo-proxy/539afb92-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/539afb92.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Cráter",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456206/ergo-proxy-1x18-life-after-god",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 18, «Life After God».",
+          "colors": [
+            "#141412",
+            "#656c73",
+            "#3b3c3b",
+            "#858a8b",
+            "#272a30",
+            "#535454",
+            "#414750",
+            "#a9adae"
+          ],
+          "id": "sobre-ergo-proxy-23f40c22",
+          "thumb": "sobres/ergo-proxy/23f40c22-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/23f40c22.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Vincent y Pino en cubierta",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456204/ergo-proxy-1x16-busy-doing-nothing",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 16, «Busy Doing Nothing».",
+          "colors": [
+            "#18120f",
+            "#6b6b64",
+            "#444542",
+            "#87897e",
+            "#2a2b25",
+            "#585752",
+            "#040403",
+            "#37363b"
+          ],
+          "id": "sobre-ergo-proxy-e8ef8aa7",
+          "thumb": "sobres/ergo-proxy/e8ef8aa7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/e8ef8aa7.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Túnel en fuga",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456209/ergo-proxy-1x21-shampoo-planet",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 21, «Shampoo Planet».",
+          "colors": [
+            "#030303",
+            "#3e4549",
+            "#ebebeb",
+            "#7e807e",
+            "#222324",
+            "#575d61",
+            "#a3a4a4",
+            "#bbbcbc"
+          ],
+          "id": "sobre-ergo-proxy-93951df3",
+          "thumb": "sobres/ergo-proxy/93951df3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/93951df3.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Figura contra el cielo",
+          "author": "Shukō Murase (dirección)",
+          "source": "https://www.tvmaze.com/episodes/456211/ergo-proxy-1x23-deus-ex-machina",
+          "notes": "Fotograma de Ergo Proxy (2006), de Manglobe. Episodio 23, «Deus Ex Machina».",
+          "colors": [
+            "#333a3d",
+            "#9798a2",
+            "#676570",
+            "#040605",
+            "#c2bec0",
+            "#201f24",
+            "#4b4d52",
+            "#7c7d81"
+          ],
+          "grande": true,
+          "id": "sobre-ergo-proxy-60880df4",
+          "thumb": "sobres/ergo-proxy/60880df4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/ergo-proxy/60880df4.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        }
+      ]
     }
   ]
 }
