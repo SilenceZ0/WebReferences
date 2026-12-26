@@ -8584,6 +8584,1035 @@
           ]
         }
       ]
+    },
+    {
+      "id": "phantom-blade-zero",
+      "nombre": "Phantom Blade Zero",
+      "categoria": "videojuegos",
+      "detalle": "S-GAME, 2026",
+      "texto": "Sesenta y seis días de vida y un sombrero de paja contra la lluvia. Wuxia oscuro de niebla verde, farolillos rojos y acero, donde cada máscara esconde un duelo.",
+      "sobre": "sobres/phantom-blade-zero/sobre-2dcf2fb2.svg",
+      "colors": [
+        "#945a35",
+        "#1b0c1a",
+        "#3a748c",
+        "#f1c494",
+        "#5b2d24",
+        "#93acac",
+        "#2d413e",
+        "#b48562"
+      ],
+      "portada": {
+        "src": "sobres/phantom-blade-zero/0897670c.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Espadachín bajo el sombrero de paja",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/6vwy16",
+          "notes": "Phantom Blade Zero (2026). Iluminación. Pangzhen.",
+          "colors": [
+            "#08132b",
+            "#667e80",
+            "#34454a",
+            "#dde8e7",
+            "#a3b4b3",
+            "#829996",
+            "#5a5c54",
+            "#ad9d79"
+          ],
+          "id": "sobre-phantom-blade-zero-0897670c",
+          "thumb": "sobres/phantom-blade-zero/0897670c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/0897670c.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "León de fuego",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#834c2c",
+            "#eee892",
+            "#172123",
+            "#d38c4b",
+            "#532b16",
+            "#5b666b",
+            "#3b4443",
+            "#7b8b8c"
+          ],
+          "grande": true,
+          "id": "sobre-phantom-blade-zero-c44da778",
+          "thumb": "sobres/phantom-blade-zero/c44da778-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/c44da778.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Farolillos bajo la luna",
+          "author": "ANJOYSSS",
+          "source": "https://www.artstation.com/artwork/vzEY3Y",
+          "notes": "Phantom Blade Zero (2026). Entorno. Mirage Estate. Diseño de Michael Chang.",
+          "colors": [
+            "#342e62",
+            "#7c93d4",
+            "#1a0306",
+            "#53569b",
+            "#842a42",
+            "#b3c5eb",
+            "#4c1b34",
+            "#733d73"
+          ],
+          "id": "sobre-phantom-blade-zero-0043bda5",
+          "thumb": "sobres/phantom-blade-zero/0043bda5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/0043bda5.webp",
+              "w": 1920,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "title": "Meng Hua",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/2LkDKB",
+          "notes": "Phantom Blade Zero (2026). Personaje: materiales y modelo de la cabeza. Diseño de Michael Chang.",
+          "colors": [
+            "#000000",
+            "#7c3434",
+            "#400f18",
+            "#848383",
+            "#545453",
+            "#5c3334",
+            "#230706",
+            "#e3e4e4"
+          ],
+          "id": "sobre-phantom-blade-zero-7677cbfe",
+          "thumb": "sobres/phantom-blade-zero/7677cbfe-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/7677cbfe.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Sombrero contra el sol",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/1LwPyX",
+          "notes": "Phantom Blade Zero (2026). Iluminación. El desierto.",
+          "colors": [
+            "#cc7b3c",
+            "#5b170d",
+            "#fefdec",
+            "#fdc462",
+            "#942b13",
+            "#a15e38",
+            "#150c0b",
+            "#744426"
+          ],
+          "id": "sobre-phantom-blade-zero-9f12e8e3",
+          "thumb": "sobres/phantom-blade-zero/9f12e8e3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/9f12e8e3.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Duelo en el puente",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#d4d8cf",
+            "#47696a",
+            "#19150f",
+            "#86a9a9",
+            "#3a3c2c",
+            "#7d8176",
+            "#acc1bd",
+            "#555945"
+          ],
+          "id": "sobre-phantom-blade-zero-977345df",
+          "thumb": "sobres/phantom-blade-zero/977345df-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/977345df.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Fortaleza sobre el lago",
+          "author": "MlopStephen",
+          "source": "https://www.artstation.com/artwork/aygOGq",
+          "notes": "Phantom Blade Zero (2026). Entorno. Lago Meigu, torre Shachi. Diseño de Michael Chang.",
+          "colors": [
+            "#162b32",
+            "#e7f0f3",
+            "#768a91",
+            "#adc3ca",
+            "#495759",
+            "#8ca7b1",
+            "#050e19",
+            "#716d6e"
+          ],
+          "id": "sobre-phantom-blade-zero-c82c1633",
+          "thumb": "sobres/phantom-blade-zero/c82c1633-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/c82c1633.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Soul, el protagonista",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/3EgA1g",
+          "notes": "Phantom Blade Zero (2026). Personaje: modelo de la cabeza.",
+          "colors": [
+            "#141414",
+            "#3b3b3b",
+            "#8b8b8b",
+            "#636363",
+            "#bababa",
+            "#a3a3a3",
+            "#d2d2d2",
+            "#2c2c2c"
+          ],
+          "id": "sobre-phantom-blade-zero-ad49eeaf",
+          "thumb": "sobres/phantom-blade-zero/ad49eeaf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/ad49eeaf.webp",
+              "w": 1920,
+              "h": 1057
+            }
+          ]
+        },
+        {
+          "title": "La mansión carmesí",
+          "author": "ANJOYSSS",
+          "source": "https://www.artstation.com/artwork/1LwB0Z",
+          "notes": "Phantom Blade Zero (2026). Entorno. Crimson Manor. Diseño de Michael Chang.",
+          "colors": [
+            "#733a2d",
+            "#190705",
+            "#c4594c",
+            "#452117",
+            "#e6a28a",
+            "#9c2d2d",
+            "#9b5945",
+            "#bc7462"
+          ],
+          "grande": true,
+          "id": "sobre-phantom-blade-zero-ed584299",
+          "thumb": "sobres/phantom-blade-zero/ed584299-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/ed584299.webp",
+              "w": 1920,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "title": "Xu Kong",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/KR1vJ4",
+          "notes": "Phantom Blade Zero (2026). Personaje: cabeza, pelo y texturas. Diseño de Michael Chang.",
+          "colors": [
+            "#2d4c7a",
+            "#6b9cc4",
+            "#050d22",
+            "#d2bec1",
+            "#4572a4",
+            "#07265b",
+            "#94828b",
+            "#5b5453"
+          ],
+          "id": "sobre-phantom-blade-zero-d3b2a02c",
+          "thumb": "sobres/phantom-blade-zero/d3b2a02c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/d3b2a02c.webp",
+              "w": 1920,
+              "h": 2020
+            }
+          ]
+        },
+        {
+          "title": "Mirada bajo la lluvia",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/6vwyNn",
+          "notes": "Phantom Blade Zero (2026). Iluminación. Prólogo.",
+          "colors": [
+            "#2c3235",
+            "#7d8790",
+            "#555c62",
+            "#bdbcbb",
+            "#151719",
+            "#6a747b",
+            "#3f484a",
+            "#959fa8"
+          ],
+          "id": "sobre-phantom-blade-zero-c0ef22be",
+          "thumb": "sobres/phantom-blade-zero/c0ef22be-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/c0ef22be.webp",
+              "w": 1920,
+              "h": 820
+            }
+          ]
+        },
+        {
+          "title": "Ataúdes colgantes",
+          "author": "ANJOYSSS",
+          "source": "https://www.artstation.com/artwork/O3DxRJ",
+          "notes": "Phantom Blade Zero (2026). Entorno. Phantom Illusionist Ruins. Diseño de Michael Chang.",
+          "colors": [
+            "#0f1219",
+            "#f5f9fa",
+            "#73757a",
+            "#343a44",
+            "#b4b6b9",
+            "#74494d",
+            "#4b5463",
+            "#d5d7e2"
+          ],
+          "id": "sobre-phantom-blade-zero-4f42f799",
+          "thumb": "sobres/phantom-blade-zero/4f42f799-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/4f42f799.webp",
+              "w": 1920,
+              "h": 820
+            }
+          ]
+        },
+        {
+          "title": "Maza de calabaza",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#73331c",
+            "#0f1023",
+            "#d27e43",
+            "#501b0f",
+            "#767965",
+            "#9b5434",
+            "#eac65c",
+            "#5c5344"
+          ],
+          "id": "sobre-phantom-blade-zero-774fde10",
+          "thumb": "sobres/phantom-blade-zero/774fde10-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/774fde10.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Marioneta 99, la estatua",
+          "author": "Puchao Zhang",
+          "source": "https://www.artstation.com/artwork/o09vO4",
+          "notes": "Phantom Blade Zero (2026). Objeto. Diseño de Michael Chang.",
+          "colors": [
+            "#1a0f10",
+            "#7d6136",
+            "#581e18",
+            "#2c3c33",
+            "#64411d",
+            "#3b0b06",
+            "#45290e",
+            "#bbbbbb"
+          ],
+          "id": "sobre-phantom-blade-zero-8562607a",
+          "thumb": "sobres/phantom-blade-zero/8562607a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/8562607a.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Árbol rojo en la orilla",
+          "author": "MlopStephen",
+          "source": "https://www.artstation.com/artwork/9B35EO",
+          "notes": "Phantom Blade Zero (2026). Entorno. Lago Meigu. Diseño de Michael Chang.",
+          "colors": [
+            "#330e0c",
+            "#997066",
+            "#e1ccc7",
+            "#6c493e",
+            "#c29e96",
+            "#4b291c",
+            "#93443b",
+            "#140402"
+          ],
+          "id": "sobre-phantom-blade-zero-7bd96b10",
+          "thumb": "sobres/phantom-blade-zero/7bd96b10-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/7bd96b10.webp",
+              "w": 1920,
+              "h": 818
+            }
+          ]
+        },
+        {
+          "title": "El mapa en el desierto",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/1LwPyX",
+          "notes": "Phantom Blade Zero (2026). Iluminación. El desierto.",
+          "colors": [
+            "#9a6541",
+            "#0f041c",
+            "#54391d",
+            "#ba8d64",
+            "#794f26",
+            "#391606",
+            "#dbcdc3",
+            "#766143"
+          ],
+          "id": "sobre-phantom-blade-zero-74abbe77",
+          "thumb": "sobres/phantom-blade-zero/74abbe77-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/74abbe77.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Sentado ante el altar",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/1LwPP2",
+          "notes": "Phantom Blade Zero (2026). Iluminación. Mountain of Imprisonment.",
+          "colors": [
+            "#190709",
+            "#833336",
+            "#521b1e",
+            "#4b4b5a",
+            "#30241f",
+            "#908589",
+            "#7c5557",
+            "#653539"
+          ],
+          "id": "sobre-phantom-blade-zero-272f1ae0",
+          "thumb": "sobres/phantom-blade-zero/272f1ae0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/272f1ae0.webp",
+              "w": 1920,
+              "h": 821
+            }
+          ]
+        },
+        {
+          "title": "Bai Chi Lian",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/lErLZ5",
+          "notes": "Phantom Blade Zero (2026). Personaje: cabeza, cuerpo, materiales y pelo. Diseño de Michael Chang.",
+          "colors": [
+            "#182641",
+            "#b5acc9",
+            "#6d6472",
+            "#5d253b",
+            "#938b9c",
+            "#f4fbfc",
+            "#bee2fa",
+            "#1c0c0d"
+          ],
+          "id": "sobre-phantom-blade-zero-acde7243",
+          "thumb": "sobres/phantom-blade-zero/acde7243-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/acde7243.webp",
+              "w": 1920,
+              "h": 1211
+            }
+          ]
+        },
+        {
+          "title": "Cintas blancas en el árbol",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#fee7d1",
+            "#1c3641",
+            "#7f9094",
+            "#5a5d63",
+            "#dcbda5",
+            "#01161b",
+            "#a6a8a6",
+            "#7a7474"
+          ],
+          "id": "sobre-phantom-blade-zero-066b2124",
+          "thumb": "sobres/phantom-blade-zero/066b2124-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/066b2124.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Bosque carmesí",
+          "author": "MlopStephen",
+          "source": "https://www.artstation.com/artwork/G1mEQQ",
+          "notes": "Phantom Blade Zero (2026). Entorno. Crimson Forest. Diseño de Michael Chang.",
+          "colors": [
+            "#230c07",
+            "#bb848d",
+            "#dee2e8",
+            "#4c4946",
+            "#b2afb9",
+            "#838591",
+            "#3b2b24",
+            "#d9a5aa"
+          ],
+          "id": "sobre-phantom-blade-zero-87522f0d",
+          "thumb": "sobres/phantom-blade-zero/87522f0d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/87522f0d.webp",
+              "w": 1920,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "title": "El carruaje de Zuo Shang",
+          "author": "Puchao Zhang",
+          "source": "https://www.artstation.com/artwork/31wnGA",
+          "notes": "Phantom Blade Zero (2026). Objeto. Concepto: artstation.com/jiangcaoniaodao.",
+          "colors": [
+            "#0b0e19",
+            "#735c42",
+            "#423c3c",
+            "#a28d74",
+            "#695e65",
+            "#ababab",
+            "#321e19",
+            "#4e4b59"
+          ],
+          "id": "sobre-phantom-blade-zero-4ba7d9db",
+          "thumb": "sobres/phantom-blade-zero/4ba7d9db-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/4ba7d9db.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Aurora sobre la nieve",
+          "author": "Anton K.",
+          "source": "https://www.artstation.com/artwork/Bav216",
+          "notes": "Phantom Blade Zero (2026). Entorno. Phantom Illusionist Ruins.",
+          "colors": [
+            "#2f718b",
+            "#add2e3",
+            "#162e42",
+            "#749aad",
+            "#3e9084",
+            "#35515d",
+            "#6cb5a0",
+            "#5485a1"
+          ],
+          "id": "sobre-phantom-blade-zero-56dbd966",
+          "thumb": "sobres/phantom-blade-zero/56dbd966-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/56dbd966.webp",
+              "w": 1920,
+              "h": 818
+            }
+          ]
+        },
+        {
+          "title": "Rostro azul en la penumbra",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/1LwPP2",
+          "notes": "Phantom Blade Zero (2026). Iluminación. Mountain of Imprisonment.",
+          "colors": [
+            "#030e31",
+            "#4778b0",
+            "#1e3d6b",
+            "#b4cce2",
+            "#7b9abe",
+            "#f3f5f9",
+            "#0b2553",
+            "#445573"
+          ],
+          "id": "sobre-phantom-blade-zero-f6d15b20",
+          "thumb": "sobres/phantom-blade-zero/f6d15b20-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/f6d15b20.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Destello del parry",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#43565a",
+            "#afc8b5",
+            "#110c07",
+            "#46311d",
+            "#7d928c",
+            "#935b45",
+            "#e2f5d6",
+            "#647373"
+          ],
+          "id": "sobre-phantom-blade-zero-fc835e63",
+          "thumb": "sobres/phantom-blade-zero/fc835e63-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/fc835e63.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Campo en llamas",
+          "author": "MlopStephen",
+          "source": "https://www.artstation.com/artwork/gw9G6Z",
+          "notes": "Phantom Blade Zero (2026). Entorno. Village of Lu. Diseño de Michael Chang.",
+          "colors": [
+            "#a36326",
+            "#430c02",
+            "#6c3a15",
+            "#f4742b",
+            "#aa3e21",
+            "#cc9b7c",
+            "#cd4c16",
+            "#fa9332"
+          ],
+          "grande": true,
+          "id": "sobre-phantom-blade-zero-57aa0882",
+          "thumb": "sobres/phantom-blade-zero/57aa0882-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/57aa0882.webp",
+              "w": 1920,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "title": "Mu Xiao Kui",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/RqLdJX",
+          "notes": "Phantom Blade Zero (2026). Personaje. Diseño de Michael Chang.",
+          "colors": [
+            "#040303",
+            "#293439",
+            "#6b535d",
+            "#ad8c77",
+            "#4c4945",
+            "#7b7d81",
+            "#aaabac",
+            "#221b16"
+          ],
+          "id": "sobre-phantom-blade-zero-da6eb134",
+          "thumb": "sobres/phantom-blade-zero/da6eb134-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/da6eb134.webp",
+              "w": 1729,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Bosque de bambú",
+          "author": "Anton K.",
+          "source": "https://www.artstation.com/artwork/5eKYzE",
+          "notes": "Phantom Blade Zero (2026). Entorno. Prólogo.",
+          "colors": [
+            "#0a1206",
+            "#657a5b",
+            "#344124",
+            "#e2e6db",
+            "#aea994",
+            "#535b4c",
+            "#1f240e",
+            "#7e917c"
+          ],
+          "id": "sobre-phantom-blade-zero-f2889642",
+          "thumb": "sobres/phantom-blade-zero/f2889642-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/f2889642.webp",
+              "w": 1920,
+              "h": 818
+            }
+          ]
+        },
+        {
+          "title": "Mo Yuan",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/Xadany",
+          "notes": "Phantom Blade Zero (2026). Personaje: cabeza, cuerpo, materiales y pelo. Diseño de Michael Chang.",
+          "colors": [
+            "#120c06",
+            "#8c725d",
+            "#630907",
+            "#bda492",
+            "#5b4433",
+            "#3c230c",
+            "#6f614c",
+            "#ac8a75"
+          ],
+          "id": "sobre-phantom-blade-zero-66baa0ed",
+          "thumb": "sobres/phantom-blade-zero/66baa0ed-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/66baa0ed.webp",
+              "w": 1920,
+              "h": 1305
+            }
+          ]
+        },
+        {
+          "title": "Escenario de la batalla final",
+          "author": "Rey Zhong",
+          "source": "https://www.artstation.com/artwork/rzOJ2L",
+          "notes": "Phantom Blade Zero (2026). Entorno. Combate contra Zuo Shang. Diseño de Michael Chang.",
+          "colors": [
+            "#252423",
+            "#9b8364",
+            "#f5f4f3",
+            "#4c4945",
+            "#d4c2a2",
+            "#78777d",
+            "#a8a7ab",
+            "#74593c"
+          ],
+          "id": "sobre-phantom-blade-zero-f2cce05a",
+          "thumb": "sobres/phantom-blade-zero/f2cce05a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/f2cce05a.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Farolillos de la danza del león",
+          "author": "ANJOYSSS",
+          "source": "https://www.artstation.com/artwork/wOENPV",
+          "notes": "Phantom Blade Zero (2026). Entorno. Lion Dance, Pangzhen. Diseño de Michael Chang.",
+          "colors": [
+            "#364351",
+            "#9c4b3c",
+            "#200708",
+            "#63352b",
+            "#8695a9",
+            "#9b7473",
+            "#e2755e",
+            "#636274"
+          ],
+          "id": "sobre-phantom-blade-zero-8a60cb0d",
+          "thumb": "sobres/phantom-blade-zero/8a60cb0d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/8a60cb0d.webp",
+              "w": 1920,
+              "h": 820
+            }
+          ]
+        },
+        {
+          "title": "Xian Zhe",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/41aW32",
+          "notes": "Phantom Blade Zero (2026). Personaje: cabeza, materiales y pelo. Diseño de Michael Chang.",
+          "colors": [
+            "#251f40",
+            "#9599ab",
+            "#545c42",
+            "#63739c",
+            "#444b64",
+            "#e4e4ea",
+            "#113e04",
+            "#bbbed1"
+          ],
+          "id": "sobre-phantom-blade-zero-0cd4cbbd",
+          "thumb": "sobres/phantom-blade-zero/0cd4cbbd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/0cd4cbbd.webp",
+              "w": 1920,
+              "h": 1302
+            }
+          ]
+        },
+        {
+          "title": "Lotos al atardecer",
+          "author": "ANJOYSSS",
+          "source": "https://www.artstation.com/artwork/KRz2R9",
+          "notes": "Phantom Blade Zero (2026). Entorno. Orilla del lago, Village of Lu. Diseño de Michael Chang.",
+          "colors": [
+            "#d59a6e",
+            "#6a3728",
+            "#a3633e",
+            "#fef1cd",
+            "#240f10",
+            "#fad38c",
+            "#4d2c21",
+            "#ecbb8c"
+          ],
+          "id": "sobre-phantom-blade-zero-ed84721a",
+          "thumb": "sobres/phantom-blade-zero/ed84721a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/ed84721a.webp",
+              "w": 1920,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "title": "Estocada en la tormenta",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#0a2628",
+            "#7ea1a2",
+            "#456362",
+            "#d8dace",
+            "#3b4235",
+            "#a4b9af",
+            "#6b827d",
+            "#153e40"
+          ],
+          "id": "sobre-phantom-blade-zero-d0bafa84",
+          "thumb": "sobres/phantom-blade-zero/d0bafa84-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/d0bafa84.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Zhen Yao",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/DY9WPG",
+          "notes": "Phantom Blade Zero (2026). Personaje: cabeza, materiales y pelo. Diseño de Michael Chang.",
+          "colors": [
+            "#030302",
+            "#bb7e5b",
+            "#64432b",
+            "#dbac9c",
+            "#8c633b",
+            "#7399b2",
+            "#235265",
+            "#42220e"
+          ],
+          "id": "sobre-phantom-blade-zero-db34d5bc",
+          "thumb": "sobres/phantom-blade-zero/db34d5bc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/db34d5bc.webp",
+              "w": 1920,
+              "h": 1739
+            }
+          ]
+        },
+        {
+          "title": "Solo en la bruma",
+          "author": "管弦乐 (guanxianyue)",
+          "source": "https://www.artstation.com/artwork/xdBvl1",
+          "notes": "Phantom Blade Zero (2026). Entorno. Ambush Forest. Diseño de Michael Chang.",
+          "colors": [
+            "#76939b",
+            "#263335",
+            "#cfd9da",
+            "#466671",
+            "#110906",
+            "#a4b7c0",
+            "#434c4b",
+            "#5f8089"
+          ],
+          "id": "sobre-phantom-blade-zero-5646e172",
+          "thumb": "sobres/phantom-blade-zero/5646e172-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/5646e172.webp",
+              "w": 1920,
+              "h": 512
+            }
+          ]
+        },
+        {
+          "title": "Baniano con rostro humano",
+          "author": "GengYX_Day",
+          "source": "https://www.artstation.com/artwork/kwGPOx",
+          "notes": "Phantom Blade Zero (2026). Objeto: modelo y materiales.",
+          "colors": [
+            "#000000",
+            "#836b4d",
+            "#41362b",
+            "#b19e82",
+            "#211c16",
+            "#5c513d",
+            "#94846b",
+            "#bcbcbc"
+          ],
+          "id": "sobre-phantom-blade-zero-e6ad6899",
+          "thumb": "sobres/phantom-blade-zero/e6ad6899-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/e6ad6899.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Anciano a la luz de una vela",
+          "author": "Yingjie Zhong",
+          "source": "https://www.artstation.com/artwork/6vwy16",
+          "notes": "Phantom Blade Zero (2026). Iluminación. Pangzhen.",
+          "colors": [
+            "#0e0707",
+            "#ca854d",
+            "#74331b",
+            "#4f686c",
+            "#43210f",
+            "#a5522d",
+            "#fbf6f1",
+            "#eaac6b"
+          ],
+          "id": "sobre-phantom-blade-zero-673e2525",
+          "thumb": "sobres/phantom-blade-zero/673e2525-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/673e2525.webp",
+              "w": 1920,
+              "h": 820
+            }
+          ]
+        },
+        {
+          "title": "Campamento entre montañas",
+          "author": "MlopStephen",
+          "source": "https://www.artstation.com/artwork/egQD2G",
+          "notes": "Phantom Blade Zero (2026). Entorno. Mandate Encampment. Diseño de Michael Chang.",
+          "colors": [
+            "#34220c",
+            "#efe0bf",
+            "#9a794e",
+            "#5a4226",
+            "#c5a16c",
+            "#ddc294",
+            "#795c36",
+            "#453422"
+          ],
+          "id": "sobre-phantom-blade-zero-a9b4c214",
+          "thumb": "sobres/phantom-blade-zero/a9b4c214-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/a9b4c214.webp",
+              "w": 1920,
+              "h": 818
+            }
+          ]
+        },
+        {
+          "title": "Salto sobre los tejados",
+          "author": "S-GAME",
+          "source": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+          "notes": "Captura oficial de Phantom Blade Zero (2026).",
+          "colors": [
+            "#e1e3ce",
+            "#26323a",
+            "#6d8077",
+            "#4c5246",
+            "#0b0e18",
+            "#9daa9c",
+            "#854531",
+            "#bdc9b4"
+          ],
+          "id": "sobre-phantom-blade-zero-83f5f887",
+          "thumb": "sobres/phantom-blade-zero/83f5f887-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/83f5f887.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Huan Gui",
+          "author": "王琛 (Wang Chen)",
+          "source": "https://www.artstation.com/artwork/JwEQXn",
+          "notes": "Phantom Blade Zero (2026). Personaje: cabeza, cuerpo, materiales y pelo. Diseño de Michael Chang.",
+          "colors": [
+            "#080708",
+            "#b29da3",
+            "#4b5a6d",
+            "#273440",
+            "#dae6f1",
+            "#857681",
+            "#66343e",
+            "#98546c"
+          ],
+          "id": "sobre-phantom-blade-zero-e2918920",
+          "thumb": "sobres/phantom-blade-zero/e2918920-mini.webp",
+          "images": [
+            {
+              "src": "sobres/phantom-blade-zero/e2918920.webp",
+              "w": 1782,
+              "h": 2048
+            }
+          ]
+        }
+      ]
     }
   ]
 }
