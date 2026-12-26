@@ -5469,6 +5469,1035 @@
           ]
         }
       ]
+    },
+    {
+      "id": "denis-melnychenko",
+      "nombre": "Denis Melnychenko",
+      "categoria": "artistas",
+      "detalle": "Artista, Metal Eden",
+      "texto": "Vehículos imposibles que parecen usados a diario: pistas al sol, colores planos y siempre alguien reparándolos.",
+      "sobre": "sobres/denis-melnychenko/sobre-d08d61de.svg",
+      "colors": [
+        "#b3653b",
+        "#eca48d",
+        "#3d78a4",
+        "#231d1c",
+        "#fbf3e4",
+        "#62a268",
+        "#92beea",
+        "#635c63"
+      ],
+      "portada": {
+        "src": "sobres/denis-melnychenko/ed591a5a.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Correo marciano en pista",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/r9XdGm",
+          "notes": "Martian Post Service.",
+          "colors": [
+            "#fb845b",
+            "#4c5264",
+            "#a6b1bc",
+            "#b35343",
+            "#828692",
+            "#312e3d",
+            "#73654b",
+            "#f3f5f4"
+          ],
+          "grande": true,
+          "id": "sobre-denis-melnychenko-9e8c00bd",
+          "thumb": "sobres/denis-melnychenko/9e8c00bd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/9e8c00bd.webp",
+              "w": 1920,
+              "h": 944
+            }
+          ]
+        },
+        {
+          "title": "Robot constructor",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/vD0Rza",
+          "notes": "Builder RQS 1756.",
+          "colors": [
+            "#7ca9c6",
+            "#74413e",
+            "#f8eee4",
+            "#ec8a7d",
+            "#927c63",
+            "#cdbb9c",
+            "#bbcbd5",
+            "#7a7c8c"
+          ],
+          "id": "sobre-denis-melnychenko-ed591a5a",
+          "thumb": "sobres/denis-melnychenko/ed591a5a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/ed591a5a.webp",
+              "w": 1463,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Correo marciano, póster",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/r9XdGm",
+          "notes": "Martian Post Service.",
+          "colors": [
+            "#4e99cb",
+            "#09293d",
+            "#f3884f",
+            "#fcf0dd",
+            "#81bbd7",
+            "#7e381c",
+            "#7c858b",
+            "#cd6a5d"
+          ],
+          "id": "sobre-denis-melnychenko-de56c313",
+          "thumb": "sobres/denis-melnychenko/de56c313-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/de56c313.webp",
+              "w": 1375,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Hidroavión en la cala",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/8b0gBQ",
+          "notes": "Daffy Airlines.",
+          "colors": [
+            "#e5c9ad",
+            "#4a6b56",
+            "#76b5d8",
+            "#b4896d",
+            "#869195",
+            "#1a1614",
+            "#32443d",
+            "#fcf3d6"
+          ],
+          "id": "sobre-denis-melnychenko-6198ebd8",
+          "thumb": "sobres/denis-melnychenko/6198ebd8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/6198ebd8.webp",
+              "w": 1920,
+              "h": 1011
+            }
+          ]
+        },
+        {
+          "title": "Avión de morro afilado en el hangar",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/zP2W4d",
+          "notes": "QX 1692 Pheidippides.",
+          "colors": [
+            "#666778",
+            "#c9b6a3",
+            "#594446",
+            "#aed8d6",
+            "#21171a",
+            "#ebcb7c",
+            "#f7938f",
+            "#244452"
+          ],
+          "id": "sobre-denis-melnychenko-88892081",
+          "thumb": "sobres/denis-melnychenko/88892081-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/88892081.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Avión de morro afilado, diseño",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/zP2W4d",
+          "notes": "QX 1692 Pheidippides.",
+          "colors": [
+            "#eba397",
+            "#8fc2c8",
+            "#fbfdfd",
+            "#44656b",
+            "#c4baae",
+            "#6d97a8",
+            "#9c6c64",
+            "#593d22"
+          ],
+          "id": "sobre-denis-melnychenko-1067a7c8",
+          "thumb": "sobres/denis-melnychenko/1067a7c8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/1067a7c8.webp",
+              "w": 1920,
+              "h": 1011
+            }
+          ]
+        },
+        {
+          "title": "Hidroavión rojo en el puerto",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/KeYdv4",
+          "notes": "RT 2876 Fenix.",
+          "colors": [
+            "#6d6678",
+            "#cbd5e4",
+            "#c46a6d",
+            "#a5a1ac",
+            "#312e42",
+            "#e6aba9",
+            "#6b464a",
+            "#474861"
+          ],
+          "id": "sobre-denis-melnychenko-fbeec75b",
+          "thumb": "sobres/denis-melnychenko/fbeec75b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/fbeec75b.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Hidroavión rojo, diseño",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/KeYdv4",
+          "notes": "RT 2876 Fenix.",
+          "colors": [
+            "#d1cfd1",
+            "#b25d63",
+            "#2b1722",
+            "#cd9896",
+            "#7d2424",
+            "#534b4c",
+            "#7c7c7b",
+            "#bdafb0"
+          ],
+          "id": "sobre-denis-melnychenko-3330218f",
+          "thumb": "sobres/denis-melnychenko/3330218f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/3330218f.webp",
+              "w": 1920,
+              "h": 1011
+            }
+          ]
+        },
+        {
+          "title": "Blindado verde en reparación",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/3EVx8A",
+          "notes": "AKT 1838 «Blaireau».",
+          "colors": [
+            "#afd8e8",
+            "#3d4b73",
+            "#848dab",
+            "#f2dbcf",
+            "#646b84",
+            "#c4b3b4",
+            "#e3eff8",
+            "#2e4452"
+          ],
+          "id": "sobre-denis-melnychenko-ba25f2dc",
+          "thumb": "sobres/denis-melnychenko/ba25f2dc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/ba25f2dc.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Tanque repostando junto a la muralla",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/0lqEDG",
+          "notes": "AKT 1167 «Mangouste».",
+          "colors": [
+            "#eadac3",
+            "#313d6a",
+            "#9a7c7c",
+            "#b5aab4",
+            "#854751",
+            "#5c5164",
+            "#d4bba5",
+            "#7c646b"
+          ],
+          "id": "sobre-denis-melnychenko-0eb8be02",
+          "thumb": "sobres/denis-melnychenko/0eb8be02-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/0eb8be02.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Blindado de ocho ruedas entre palmeras",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/8bAvP6",
+          "notes": "KO 1655 Dingo.",
+          "colors": [
+            "#575588",
+            "#e1b7bc",
+            "#ccdfe8",
+            "#5b3644",
+            "#9c7a8b",
+            "#f37a8d",
+            "#fbf1e4",
+            "#f6d0ae"
+          ],
+          "id": "sobre-denis-melnychenko-951e85c8",
+          "thumb": "sobres/denis-melnychenko/951e85c8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/951e85c8.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Tanque en la base",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/YB1JLq",
+          "notes": "Einherjar.",
+          "colors": [
+            "#97b0d4",
+            "#545562",
+            "#b2a18d",
+            "#e7e8ec",
+            "#82869a",
+            "#29161c",
+            "#343649",
+            "#84746c"
+          ],
+          "id": "sobre-denis-melnychenko-b5167b17",
+          "thumb": "sobres/denis-melnychenko/b5167b17-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/b5167b17.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Robot en el arrozal",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/L4PAdr",
+          "notes": "Sowing the field.",
+          "colors": [
+            "#f8bf75",
+            "#336475",
+            "#6ba364",
+            "#a4e4f3",
+            "#e7a106",
+            "#4c7454",
+            "#b3842c",
+            "#243712"
+          ],
+          "grande": true,
+          "id": "sobre-denis-melnychenko-8bc655b6",
+          "thumb": "sobres/denis-melnychenko/8bc655b6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/8bc655b6.webp",
+              "w": 1920,
+              "h": 1081
+            }
+          ]
+        },
+        {
+          "title": "Avión violeta en la pista",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/w0Za0w",
+          "notes": "A 112 Cincinnatus.",
+          "colors": [
+            "#4f5e79",
+            "#a2bded",
+            "#b5a192",
+            "#fbfcfe",
+            "#8a8ed4",
+            "#768194",
+            "#ddb963",
+            "#34437b"
+          ],
+          "id": "sobre-denis-melnychenko-2d6a594f",
+          "thumb": "sobres/denis-melnychenko/2d6a594f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/2d6a594f.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Avión violeta, diseño",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/w0Za0w",
+          "notes": "A 112 Cincinnatus.",
+          "colors": [
+            "#fefcf0",
+            "#a6aae8",
+            "#56667a",
+            "#778ea8",
+            "#faed8b",
+            "#d5c9bd",
+            "#d5c672",
+            "#969276"
+          ],
+          "id": "sobre-denis-melnychenko-d2c1f601",
+          "thumb": "sobres/denis-melnychenko/d2c1f601-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/d2c1f601.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Carguero ante el hangar",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/8b1JAn",
+          "notes": "A 132 Albatross.",
+          "colors": [
+            "#dab18e",
+            "#655a5e",
+            "#f9f6f4",
+            "#837c84",
+            "#a7b8cb",
+            "#2b252a",
+            "#937a56",
+            "#a29d8d"
+          ],
+          "id": "sobre-denis-melnychenko-44a54896",
+          "thumb": "sobres/denis-melnychenko/44a54896-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/44a54896.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Carguero, póster satírico",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/8b1JAn",
+          "notes": "A 132 Albatross, de la aerolínea ficticia Blanco & Blanco.",
+          "colors": [
+            "#3cb2e3",
+            "#fdfdfd",
+            "#948a9a",
+            "#ccd5e8",
+            "#594f60",
+            "#87b9ea",
+            "#776e81",
+            "#9dd3ed"
+          ],
+          "id": "sobre-denis-melnychenko-f4032587",
+          "thumb": "sobres/denis-melnychenko/f4032587-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/f4032587.webp",
+              "w": 1367,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Helicópteros en mantenimiento",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/49b4JL",
+          "notes": "Helicopter H 741.",
+          "colors": [
+            "#9abde0",
+            "#f2d0b6",
+            "#85695e",
+            "#7d7f93",
+            "#180f0d",
+            "#ced8e2",
+            "#4c4244",
+            "#b49a8b"
+          ],
+          "id": "sobre-denis-melnychenko-5c5454fa",
+          "thumb": "sobres/denis-melnychenko/5c5454fa-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/5c5454fa.webp",
+              "w": 1920,
+              "h": 1011
+            }
+          ]
+        },
+        {
+          "title": "Helicóptero de rescate, diseño",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/49b4JL",
+          "notes": "Helicopter H 741.",
+          "colors": [
+            "#fefefe",
+            "#ac3d42",
+            "#3a5781",
+            "#030710",
+            "#d0cad2",
+            "#f45459",
+            "#8492ab",
+            "#522c32"
+          ],
+          "id": "sobre-denis-melnychenko-bf0ffc9c",
+          "thumb": "sobres/denis-melnychenko/bf0ffc9c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/bf0ffc9c.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Camión pesado y su cuadrilla",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/03yzQK",
+          "notes": "KO-1745 Chilly Willy.",
+          "colors": [
+            "#7c92b8",
+            "#3e4359",
+            "#faf1e6",
+            "#fa9414",
+            "#9c836b",
+            "#e1c7b8",
+            "#f0e695",
+            "#23242d"
+          ],
+          "id": "sobre-denis-melnychenko-20613626",
+          "thumb": "sobres/denis-melnychenko/20613626-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/20613626.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Camión pesado de noche",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/03yzQK",
+          "notes": "KO-1745 Chilly Willy.",
+          "colors": [
+            "#0a0603",
+            "#82736b",
+            "#f7f0e1",
+            "#4a382f",
+            "#9dacd2",
+            "#bc7768",
+            "#535668",
+            "#c4d3ed"
+          ],
+          "id": "sobre-denis-melnychenko-7816ca6a",
+          "thumb": "sobres/denis-melnychenko/7816ca6a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/7816ca6a.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Cosechadora entre palmeras",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/YBbJ0w",
+          "notes": "Harvester, del planeta Intago.",
+          "colors": [
+            "#f5d09f",
+            "#7b646c",
+            "#f58c8b",
+            "#a5c9dd",
+            "#9b96a1",
+            "#ba756c",
+            "#e6f0ef",
+            "#b2b49c"
+          ],
+          "id": "sobre-denis-melnychenko-67049912",
+          "thumb": "sobres/denis-melnychenko/67049912-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/67049912.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Remolcador desmontado",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/9mRLXL",
+          "notes": "Tug KO 1414, en el cosmopuerto de Intago.",
+          "colors": [
+            "#b89f98",
+            "#2c4263",
+            "#f6f1db",
+            "#16263a",
+            "#cca265",
+            "#5d6983",
+            "#4a4d44",
+            "#a17364"
+          ],
+          "id": "sobre-denis-melnychenko-407ee2eb",
+          "thumb": "sobres/denis-melnychenko/407ee2eb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/407ee2eb.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Máquina de obra en la calle",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/NxBKwz",
+          "notes": "Unit 10.",
+          "colors": [
+            "#3a2d1d",
+            "#f8f4ee",
+            "#959186",
+            "#9e62e6",
+            "#adbd42",
+            "#5c513e",
+            "#ee844a",
+            "#ccc5bb"
+          ],
+          "id": "sobre-denis-melnychenko-6f0a1170",
+          "thumb": "sobres/denis-melnychenko/6f0a1170-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/6f0a1170.webp",
+              "w": 1920,
+              "h": 1241
+            }
+          ]
+        },
+        {
+          "title": "Sumergible en el muelle",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/w0mBeZ",
+          "notes": "SQB 1419 «Palau».",
+          "colors": [
+            "#727a4e",
+            "#231c0c",
+            "#eedabf",
+            "#394326",
+            "#bb9d8a",
+            "#934b3d",
+            "#ab7a3b",
+            "#e39d62"
+          ],
+          "id": "sobre-denis-melnychenko-66423a72",
+          "thumb": "sobres/denis-melnychenko/66423a72-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/66423a72.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Interceptor en la pista",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/JvLdrz",
+          "notes": "QX 4511 Stratocutter, interceptor suborbital.",
+          "colors": [
+            "#dec9ae",
+            "#6a545e",
+            "#8a8698",
+            "#f0d372",
+            "#342d3a",
+            "#836543",
+            "#6d6d81",
+            "#bbaba5"
+          ],
+          "id": "sobre-denis-melnychenko-deafe445",
+          "thumb": "sobres/denis-melnychenko/deafe445-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/deafe445.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Lanzadera desde arriba",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/JrVP0a",
+          "notes": "TWS 1064 «Naglfar».",
+          "colors": [
+            "#acaaa5",
+            "#273140",
+            "#636c74",
+            "#cfd1d0",
+            "#1a5086",
+            "#855721",
+            "#9d8a6b",
+            "#7377a8"
+          ],
+          "id": "sobre-denis-melnychenko-80cf7382",
+          "thumb": "sobres/denis-melnychenko/80cf7382-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/80cf7382.webp",
+              "w": 1920,
+              "h": 1081
+            }
+          ]
+        },
+        {
+          "title": "Nave de pasajeros en la terminal",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/blOOKa",
+          "notes": "Starliner «Ventura».",
+          "colors": [
+            "#bbc2ca",
+            "#445b73",
+            "#f2f3f5",
+            "#020710",
+            "#ddc384",
+            "#879097",
+            "#1e3144",
+            "#30c0e4"
+          ],
+          "id": "sobre-denis-melnychenko-67dd12cf",
+          "thumb": "sobres/denis-melnychenko/67dd12cf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/67dd12cf.webp",
+              "w": 1920,
+              "h": 967
+            }
+          ]
+        },
+        {
+          "title": "Caza naranja y gris",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/GvG1x1",
+          "notes": "TWS 1703 Bucellarius.",
+          "colors": [
+            "#201d0e",
+            "#b85f30",
+            "#8b350c",
+            "#bd9c3d",
+            "#73706f",
+            "#b4aba4",
+            "#cb8e71",
+            "#5d342b"
+          ],
+          "id": "sobre-denis-melnychenko-d783ed3d",
+          "thumb": "sobres/denis-melnychenko/d783ed3d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/d783ed3d.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Carguero espacial en el dique",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/zPrZRd",
+          "notes": "LO 1067 Bananahead.",
+          "colors": [
+            "#403740",
+            "#ca9e52",
+            "#d0c7be",
+            "#736e73",
+            "#aba19e",
+            "#24161c",
+            "#7a5c36",
+            "#505769"
+          ],
+          "id": "sobre-denis-melnychenko-944d30f9",
+          "thumb": "sobres/denis-melnychenko/944d30f9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/944d30f9.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Crucero espacial verde",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/oAyBmO",
+          "notes": "Planet Deflorator.",
+          "colors": [
+            "#3f799b",
+            "#b7c8a4",
+            "#2c5955",
+            "#828489",
+            "#2e3832",
+            "#94a48c",
+            "#344b63",
+            "#ca93b3"
+          ],
+          "id": "sobre-denis-melnychenko-a809a1f1",
+          "thumb": "sobres/denis-melnychenko/a809a1f1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/a809a1f1.webp",
+              "w": 1920,
+              "h": 833
+            }
+          ]
+        },
+        {
+          "title": "Vuelo sobre el cañón",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/BXa2lz",
+          "notes": "As a bird. Hecho casi todo en 3D, con retoques en Photoshop.",
+          "colors": [
+            "#abb7d0",
+            "#273349",
+            "#826d5b",
+            "#f4b383",
+            "#f8f7f9",
+            "#bc8b6b",
+            "#838d9c",
+            "#e3cdc3"
+          ],
+          "grande": true,
+          "id": "sobre-denis-melnychenko-c0c05ae0",
+          "thumb": "sobres/denis-melnychenko/c0c05ae0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/c0c05ae0.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Tráfico de naves",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/nJG5nE",
+          "notes": "Trabajo para Metal Eden (2025), de Reikon Games.",
+          "colors": [
+            "#6f6d89",
+            "#ecd9ce",
+            "#1d2233",
+            "#baa4a4",
+            "#42445c",
+            "#e39790",
+            "#fbf9ed",
+            "#93838d"
+          ],
+          "id": "sobre-denis-melnychenko-b55c742f",
+          "thumb": "sobres/denis-melnychenko/b55c742f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/b55c742f.webp",
+              "w": 1920,
+              "h": 877
+            }
+          ]
+        },
+        {
+          "title": "Arena sobre las nubes, exterior",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/nJG5nE",
+          "notes": "Trabajo para Metal Eden (2025), de Reikon Games.",
+          "colors": [
+            "#f6f2e5",
+            "#000000",
+            "#595f68",
+            "#a5b5c9",
+            "#8a928d",
+            "#cecab4",
+            "#3a3333",
+            "#cddde8"
+          ],
+          "id": "sobre-denis-melnychenko-a3ece342",
+          "thumb": "sobres/denis-melnychenko/a3ece342-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/a3ece342.webp",
+              "w": 1920,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Interior en luz cálida",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/nJG5nE",
+          "notes": "Trabajo para Metal Eden (2025), de Reikon Games.",
+          "colors": [
+            "#936244",
+            "#d9cec4",
+            "#391f19",
+            "#b98457",
+            "#6a4434",
+            "#baa69a",
+            "#000000",
+            "#faf6e8"
+          ],
+          "id": "sobre-denis-melnychenko-63abd11c",
+          "thumb": "sobres/denis-melnychenko/63abd11c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/63abd11c.webp",
+              "w": 1920,
+              "h": 1040
+            }
+          ]
+        },
+        {
+          "title": "Nave carguera roja",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/nJG5nE",
+          "notes": "Trabajo para Metal Eden (2025), de Reikon Games.",
+          "colors": [
+            "#a4b6ea",
+            "#fefefe",
+            "#000000",
+            "#6a4d53",
+            "#e4a19d",
+            "#2f4768",
+            "#a16d6f",
+            "#d8d6dd"
+          ],
+          "id": "sobre-denis-melnychenko-11252c37",
+          "thumb": "sobres/denis-melnychenko/11252c37-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/11252c37.webp",
+              "w": 1920,
+              "h": 878
+            }
+          ]
+        },
+        {
+          "title": "Remolcador en el puerto",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/qJzP8e",
+          "notes": "Trabajo para Off The Grid, de Gunzilla Games. Dirección de arte: Kirill Udodov.",
+          "colors": [
+            "#0c232b",
+            "#8a836f",
+            "#ae0c31",
+            "#e58780",
+            "#d4cdc2",
+            "#550f11",
+            "#434c53",
+            "#6f5c17"
+          ],
+          "id": "sobre-denis-melnychenko-7c17b09e",
+          "thumb": "sobres/denis-melnychenko/7c17b09e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/7c17b09e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Carretilla elevadora pesada",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/rlmRkm",
+          "notes": "Trabajo para Off The Grid, de Gunzilla Games. Dirección de arte: Kirill Udodov.",
+          "colors": [
+            "#d8cfd1",
+            "#a07741",
+            "#1f3949",
+            "#c8a77b",
+            "#1b0704",
+            "#ab3c3d",
+            "#5a442a",
+            "#646b6a"
+          ],
+          "id": "sobre-denis-melnychenko-8654417c",
+          "thumb": "sobres/denis-melnychenko/8654417c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/8654417c.webp",
+              "w": 1920,
+              "h": 1081
+            }
+          ]
+        },
+        {
+          "title": "Camión de basura",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/vbWE6x",
+          "notes": "Trabajo para Off The Grid, de Gunzilla Games. Dirección de arte: Kirill Udodov.",
+          "colors": [
+            "#d5cfd0",
+            "#81a895",
+            "#2b3a34",
+            "#ac4442",
+            "#060d11",
+            "#636965",
+            "#7ebd72",
+            "#cbbc92"
+          ],
+          "id": "sobre-denis-melnychenko-6fa8f43b",
+          "thumb": "sobres/denis-melnychenko/6fa8f43b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/6fa8f43b.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Pasarelas y tuberías",
+          "author": "Denis Melnychenko",
+          "source": "https://www.artstation.com/artwork/lDwvAG",
+          "notes": "Trabajo para Guardianes de la Galaxia (2021), de Eidos-Montréal.",
+          "colors": [
+            "#52453b",
+            "#cb9c2e",
+            "#9d907e",
+            "#d0c6bc",
+            "#866824",
+            "#74695d",
+            "#944b2e",
+            "#1a0f0e"
+          ],
+          "id": "sobre-denis-melnychenko-a0aae289",
+          "thumb": "sobres/denis-melnychenko/a0aae289-mini.webp",
+          "images": [
+            {
+              "src": "sobres/denis-melnychenko/a0aae289.webp",
+              "w": 1920,
+              "h": 1008
+            }
+          ]
+        }
+      ]
     }
   ]
 }
