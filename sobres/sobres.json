@@ -6498,6 +6498,1034 @@
           ]
         }
       ]
+    },
+    {
+      "id": "dishonored",
+      "nombre": "Dishonored",
+      "categoria": "videojuegos",
+      "detalle": "Arkane Studios, 2012",
+      "texto": "Dunwall huele a aceite de ballena y a peste: caras duras talladas a pincel, máscaras y acero bajo un cielo enfermo.",
+      "sobre": "sobres/dishonored/sobre-b3c971b4.svg",
+      "colors": [
+        "#f52518",
+        "#23121a",
+        "#fdcc55",
+        "#224b9b",
+        "#8b643b",
+        "#8f281d",
+        "#fefef4",
+        "#ceb18d"
+      ],
+      "portada": {
+        "src": "sobres/dishonored/661f0eb6.webp",
+        "x": 0.5334,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Corvo con la máscara",
+          "author": "Frédéric St-Arnaud",
+          "source": "https://www.artstation.com/artwork/lbZJ",
+          "notes": "Arte promocional. Dishonored (2012), Arkane Studios. Montaje sobre renders de Meduzarts.",
+          "colors": [
+            "#211c06",
+            "#91948e",
+            "#ebeaf0",
+            "#55584f",
+            "#babbb5",
+            "#e3e3a3",
+            "#243b32",
+            "#75796c"
+          ],
+          "grande": true,
+          "id": "sobre-dishonored-661f0eb6",
+          "thumb": "sobres/dishonored/661f0eb6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/661f0eb6.webp",
+              "w": 1500,
+              "h": 938
+            }
+          ]
+        },
+        {
+          "title": "Corvo al acecho, póster",
+          "author": "Frédéric St-Arnaud",
+          "source": "https://www.artstation.com/artwork/lbZJ",
+          "notes": "Arte promocional. Dishonored (2012), Arkane Studios. Montaje sobre renders de Meduzarts.",
+          "colors": [
+            "#0e1618",
+            "#f6fbfa",
+            "#6f786f",
+            "#3e4946",
+            "#b2b5b4",
+            "#27302c",
+            "#635a4d",
+            "#512624"
+          ],
+          "id": "sobre-dishonored-a98a2ee7",
+          "thumb": "sobres/dishonored/a98a2ee7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/a98a2ee7.webp",
+              "w": 960,
+              "h": 1300
+            }
+          ]
+        },
+        {
+          "title": "Corvo en la cornisa, póster",
+          "author": "Frédéric St-Arnaud",
+          "source": "https://www.artstation.com/artwork/LVrA",
+          "notes": "Arte promocional. Dishonored (2012), Arkane Studios. Montaje sobre renders de Meduzarts.",
+          "colors": [
+            "#020205",
+            "#5f6866",
+            "#d7e0d8",
+            "#2e3a33",
+            "#96a19d",
+            "#937759",
+            "#fefefd",
+            "#604f41"
+          ],
+          "id": "sobre-dishonored-f0f9386e",
+          "thumb": "sobres/dishonored/f0f9386e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/f0f9386e.webp",
+              "w": 855,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "En barca hacia el Golden Cat",
+          "author": "Austin Germer",
+          "source": "https://www.artstation.com/artwork/nQJyxK",
+          "notes": "Entorno del juego; Austin Germer dirigió el equipo de entornos. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#fdfbcd",
+            "#4e5a6a",
+            "#140403",
+            "#a3b3b5",
+            "#3b3534",
+            "#8b8363",
+            "#d4d2bc",
+            "#75849b"
+          ],
+          "id": "sobre-dishonored-f7d64347",
+          "thumb": "sobres/dishonored/f7d64347-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/f7d64347.webp",
+              "w": 1280,
+              "h": 765
+            }
+          ]
+        },
+        {
+          "title": "Tallboys tras los infectados",
+          "author": "Austin Germer",
+          "source": "https://www.artstation.com/artwork/nQJyxK",
+          "notes": "Entorno del juego; Austin Germer dirigió el equipo de entornos. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#f5fdfd",
+            "#171c28",
+            "#93827d",
+            "#6c4a33",
+            "#c4c4c3",
+            "#4a2f31",
+            "#bbb664",
+            "#e9dddc"
+          ],
+          "id": "sobre-dishonored-3854d624",
+          "thumb": "sobres/dishonored/3854d624-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/3854d624.webp",
+              "w": 1280,
+              "h": 717
+            }
+          ]
+        },
+        {
+          "title": "Tallboy de patrulla",
+          "author": "Austin Germer",
+          "source": "https://www.artstation.com/artwork/nQJyxK",
+          "notes": "Entorno del juego; Austin Germer dirigió el equipo de entornos. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#92917e",
+            "#23150c",
+            "#625136",
+            "#716f60",
+            "#3d392c",
+            "#ba8c5a",
+            "#933726",
+            "#7b613e"
+          ],
+          "id": "sobre-dishonored-16634a63",
+          "thumb": "sobres/dishonored/16634a63-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/16634a63.webp",
+              "w": 1280,
+              "h": 819
+            }
+          ]
+        },
+        {
+          "title": "Tallboy, estudio de armadura",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/mzgnv",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#ffffff",
+            "#8c1e21",
+            "#020101",
+            "#43423e",
+            "#3d0c11",
+            "#8e8886",
+            "#bc4b3b",
+            "#661517"
+          ],
+          "id": "sobre-dishonored-48f7a4ab",
+          "thumb": "sobres/dishonored/48f7a4ab-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/48f7a4ab.webp",
+              "w": 1400,
+              "h": 912
+            }
+          ]
+        },
+        {
+          "title": "Tallboy, primeras ideas",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/yJByQ",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#2b2b2c",
+            "#ffffff",
+            "#000000",
+            "#848383",
+            "#535253",
+            "#bfbfc0",
+            "#dbdbdb",
+            "#a09fa0"
+          ],
+          "id": "sobre-dishonored-7bc8d9de",
+          "thumb": "sobres/dishonored/7bc8d9de-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/7bc8d9de.webp",
+              "w": 1500,
+              "h": 911
+            }
+          ]
+        },
+        {
+          "title": "Daud, retrato",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/g8BBQ",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#010101",
+            "#ab846d",
+            "#2d2c31",
+            "#734c3c",
+            "#ddc2ac",
+            "#6e736d",
+            "#a6a9ab",
+            "#8c6a55"
+          ],
+          "id": "sobre-dishonored-29b6df0b",
+          "thumb": "sobres/dishonored/29b6df0b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/29b6df0b.webp",
+              "w": 1509,
+              "h": 1555
+            }
+          ]
+        },
+        {
+          "title": "El lord regente",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/lRaaJ",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#1b1107",
+            "#8b220c",
+            "#c29552",
+            "#535b4d",
+            "#5a150c",
+            "#935b2c",
+            "#818d7e",
+            "#d7ca7b"
+          ],
+          "id": "sobre-dishonored-0abd149f",
+          "thumb": "sobres/dishonored/0abd149f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/0abd149f.webp",
+              "w": 1069,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "title": "Granny Rags de joven",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/xYwwE",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#1d1a07",
+            "#a38d62",
+            "#721701",
+            "#ede9d5",
+            "#444c43",
+            "#b2a4ac",
+            "#8c623d",
+            "#501608"
+          ],
+          "id": "sobre-dishonored-12f1c6c6",
+          "thumb": "sobres/dishonored/12f1c6c6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/12f1c6c6.webp",
+              "w": 1109,
+              "h": 1536
+            }
+          ]
+        },
+        {
+          "title": "Lady Boyle de espaldas",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/nEBBr",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#000000",
+            "#6b633d",
+            "#c4c18d",
+            "#a39355",
+            "#333c2c",
+            "#581f01",
+            "#456a7e",
+            "#f1efca"
+          ],
+          "id": "sobre-dishonored-a6afcb9f",
+          "thumb": "sobres/dishonored/a6afcb9f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/a6afcb9f.webp",
+              "w": 924,
+              "h": 1560
+            }
+          ]
+        },
+        {
+          "title": "Granny Rags, retrato",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/qQBBD",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#000000",
+            "#7c715e",
+            "#432516",
+            "#dbc4ab",
+            "#5b4c3c",
+            "#bb9b75",
+            "#83462c",
+            "#ababab"
+          ],
+          "id": "sobre-dishonored-fec759f0",
+          "thumb": "sobres/dishonored/fec759f0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/fec759f0.webp",
+              "w": 1920,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Samuel, retrato",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/wJB5O",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#010101",
+            "#93634c",
+            "#2b2925",
+            "#cbb59b",
+            "#6b4432",
+            "#9c9273",
+            "#596563",
+            "#dcdcdb"
+          ],
+          "id": "sobre-dishonored-bc356356",
+          "thumb": "sobres/dishonored/bc356356-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/bc356356.webp",
+              "w": 1500,
+              "h": 1435
+            }
+          ]
+        },
+        {
+          "title": "High Overseer Campbell, retrato",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/8wzzQ",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#020202",
+            "#9e816d",
+            "#433e3a",
+            "#c3c3c3",
+            "#745344",
+            "#2c1c16",
+            "#d3b29d",
+            "#74736c"
+          ],
+          "id": "sobre-dishonored-cf68f0b0",
+          "thumb": "sobres/dishonored/cf68f0b0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/cf68f0b0.webp",
+              "w": 1494,
+              "h": 1154
+            }
+          ]
+        },
+        {
+          "title": "Lord Pendleton, retrato",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/LeJJA",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#010101",
+            "#d4b59a",
+            "#46483e",
+            "#2a210f",
+            "#93745b",
+            "#f3f3f3",
+            "#8b9490",
+            "#b3957b"
+          ],
+          "id": "sobre-dishonored-6d798691",
+          "thumb": "sobres/dishonored/6d798691-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/6d798691.webp",
+              "w": 1461,
+              "h": 1181
+            }
+          ]
+        },
+        {
+          "title": "Los gemelos Pendleton, retrato",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/d0PRJ",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#010101",
+            "#444036",
+            "#bc9274",
+            "#ecdbc3",
+            "#84644c",
+            "#b8b7b4",
+            "#8b8584",
+            "#281f20"
+          ],
+          "id": "sobre-dishonored-54e1e791",
+          "thumb": "sobres/dishonored/54e1e791-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/54e1e791.webp",
+              "w": 1500,
+              "h": 1350
+            }
+          ]
+        },
+        {
+          "title": "Weepers, enfermos de la peste",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/QnJBL",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#1a1721",
+            "#5c584f",
+            "#d4ccc3",
+            "#42363a",
+            "#938d89",
+            "#b3aba3",
+            "#7b6d6b",
+            "#020101"
+          ],
+          "id": "sobre-dishonored-eebf1926",
+          "thumb": "sobres/dishonored/eebf1926-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/eebf1926.webp",
+              "w": 1900,
+              "h": 1066
+            }
+          ]
+        },
+        {
+          "title": "Delilah Copperspoon, diseño",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/Araae",
+          "notes": "DLC The Knife of Dunwall. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#fefefe",
+            "#000000",
+            "#928c84",
+            "#5a534c",
+            "#2b2315",
+            "#9c3b5d",
+            "#d3c4b5",
+            "#6b7353"
+          ],
+          "id": "sobre-dishonored-65c01456",
+          "thumb": "sobres/dishonored/65c01456-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/65c01456.webp",
+              "w": 1500,
+              "h": 1494
+            }
+          ]
+        },
+        {
+          "title": "Banda Dead Eels, diseño",
+          "author": "Cédric Peyravernay",
+          "source": "https://www.artstation.com/artwork/aG88q",
+          "notes": "Diseño para Dishonored, Arkane Studios.",
+          "colors": [
+            "#010101",
+            "#f3f3f3",
+            "#a3a3a3",
+            "#4b4b4b",
+            "#232323",
+            "#7b7b7b",
+            "#cbcbcb",
+            "#636363"
+          ],
+          "id": "sobre-dishonored-7dacff69",
+          "thumb": "sobres/dishonored/7dacff69-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/7dacff69.webp",
+              "w": 1157,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Refinería inundada",
+          "author": "Austin Germer",
+          "source": "https://www.artstation.com/artwork/nQJyxK",
+          "notes": "Entorno del juego; Austin Germer dirigió el equipo de entornos. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#5b4c1b",
+            "#fef8ae",
+            "#9ca06f",
+            "#1d2116",
+            "#737453",
+            "#d1cd8d",
+            "#333a26",
+            "#fefee3"
+          ],
+          "grande": true,
+          "id": "sobre-dishonored-79887685",
+          "thumb": "sobres/dishonored/79887685-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/79887685.webp",
+              "w": 1920,
+              "h": 1081
+            }
+          ]
+        },
+        {
+          "title": "Salón de la mansión Boyle",
+          "author": "Austin Germer",
+          "source": "https://www.artstation.com/artwork/nQJyxK",
+          "notes": "Entorno del juego; Austin Germer dirigió el equipo de entornos. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#521d0b",
+            "#b58146",
+            "#7a4d24",
+            "#fdfcc3",
+            "#240b04",
+            "#dbbc7c",
+            "#9a6535",
+            "#85392d"
+          ],
+          "id": "sobre-dishonored-74d2c28e",
+          "thumb": "sobres/dishonored/74d2c28e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/74d2c28e.webp",
+              "w": 1024,
+              "h": 592
+            }
+          ]
+        },
+        {
+          "title": "Dormitorio rojo",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/w9LPw",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#51171d",
+            "#cc636d",
+            "#09030f",
+            "#657b7c",
+            "#d9cdbb",
+            "#933c35",
+            "#634d3b",
+            "#9eaaa9"
+          ],
+          "id": "sobre-dishonored-892944e6",
+          "thumb": "sobres/dishonored/892944e6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/892944e6.webp",
+              "w": 1520,
+              "h": 856
+            }
+          ]
+        },
+        {
+          "title": "El puerto al atardecer",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/w9LPw",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#d9b486",
+            "#291410",
+            "#6d6146",
+            "#4b3a1c",
+            "#a29683",
+            "#827c74",
+            "#bcac93",
+            "#060201"
+          ],
+          "id": "sobre-dishonored-8dab97c6",
+          "thumb": "sobres/dishonored/8dab97c6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/8dab97c6.webp",
+              "w": 1255,
+              "h": 1673
+            }
+          ]
+        },
+        {
+          "title": "Ballena ante las fábricas",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/xvlOE",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#fed355",
+            "#4d3826",
+            "#ad895d",
+            "#e1a653",
+            "#fef85f",
+            "#23140e",
+            "#7c431c",
+            "#6c5b54"
+          ],
+          "id": "sobre-dishonored-ebf92408",
+          "thumb": "sobres/dishonored/ebf92408-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/ebf92408.webp",
+              "w": 1255,
+              "h": 1673
+            }
+          ]
+        },
+        {
+          "title": "Ballena en el matadero",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/xvlOE",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#22210f",
+            "#8b9375",
+            "#f4f3db",
+            "#52533c",
+            "#bcc5a5",
+            "#353a24",
+            "#060501",
+            "#6a745d"
+          ],
+          "id": "sobre-dishonored-4f2cd7f5",
+          "thumb": "sobres/dishonored/4f2cd7f5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/4f2cd7f5.webp",
+              "w": 1665,
+              "h": 906
+            }
+          ]
+        },
+        {
+          "title": "Ballena colgada",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/xvlOE",
+          "notes": "Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#1d0f08",
+            "#9ba26d",
+            "#4c5945",
+            "#3b321d",
+            "#dde4b3",
+            "#737a4d",
+            "#a2a89b",
+            "#b2bd8b"
+          ],
+          "id": "sobre-dishonored-575d504f",
+          "thumb": "sobres/dishonored/575d504f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/575d504f.webp",
+              "w": 1255,
+              "h": 1673
+            }
+          ]
+        },
+        {
+          "title": "Carruaje a motor",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/Wrwgy",
+          "notes": "Modelo 3D. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#2f3640",
+            "#8f97a0",
+            "#585f6a",
+            "#130505",
+            "#aeb3b9",
+            "#5a3638",
+            "#4b454b",
+            "#717781"
+          ],
+          "id": "sobre-dishonored-74004b4f",
+          "thumb": "sobres/dishonored/74004b4f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/74004b4f.webp",
+              "w": 1920,
+              "h": 635
+            }
+          ]
+        },
+        {
+          "title": "Alarma",
+          "author": "Yannick Gombart",
+          "source": "https://www.artstation.com/artwork/w9LPw",
+          "notes": "Modelo 3D. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#3e403e",
+            "#030303",
+            "#e2b383",
+            "#777876",
+            "#72563d",
+            "#acfcfc",
+            "#0e2224",
+            "#4a5668"
+          ],
+          "id": "sobre-dishonored-d9b086ea",
+          "thumb": "sobres/dishonored/d9b086ea-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/d9b086ea.webp",
+              "w": 1188,
+              "h": 917
+            }
+          ]
+        },
+        {
+          "title": "Overseer con máscara dorada",
+          "author": "Cristian-Marius Buliarca",
+          "source": "https://www.artstation.com/artwork/QVVll",
+          "notes": "Modelo 3D. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#4e5856",
+            "#010101",
+            "#322628",
+            "#ada17e",
+            "#f2df9a",
+            "#8b5554",
+            "#847c64",
+            "#671718"
+          ],
+          "id": "sobre-dishonored-737a892c",
+          "thumb": "sobres/dishonored/737a892c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/737a892c.webp",
+              "w": 1920,
+              "h": 739
+            }
+          ]
+        },
+        {
+          "title": "Máscara y sombrero de los Boyle",
+          "author": "Cristian-Marius Buliarca",
+          "source": "https://www.artstation.com/artwork/9LgWo",
+          "notes": "Modelo 3D. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#65696a",
+            "#010000",
+            "#d1c7be",
+            "#3b3836",
+            "#a08f85",
+            "#550f10",
+            "#8a5555",
+            "#241404"
+          ],
+          "id": "sobre-dishonored-452585a3",
+          "thumb": "sobres/dishonored/452585a3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/452585a3.webp",
+              "w": 1920,
+              "h": 735
+            }
+          ]
+        },
+        {
+          "title": "Máscara de Brisby",
+          "author": "Cristian-Marius Buliarca",
+          "source": "https://www.artstation.com/artwork/XV05D",
+          "notes": "Modelo 3D. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#5b4f50",
+            "#010000",
+            "#262b33",
+            "#dcd9ce",
+            "#560f10",
+            "#8b8b86",
+            "#8a5353",
+            "#5c6c84"
+          ],
+          "id": "sobre-dishonored-c690fa32",
+          "thumb": "sobres/dishonored/c690fa32-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/c690fa32.webp",
+              "w": 1920,
+              "h": 809
+            }
+          ]
+        },
+        {
+          "title": "Sabueso",
+          "author": "Florence Lapalu",
+          "source": "https://www.artstation.com/artwork/VPkqP",
+          "notes": "Modelo 3D. Dishonored (2012), Arkane Studios.",
+          "colors": [
+            "#857b7b",
+            "#291d16",
+            "#524c4a",
+            "#aa9d9e",
+            "#cacaca",
+            "#7c593f",
+            "#b28a6b",
+            "#6c625d"
+          ],
+          "id": "sobre-dishonored-2e00d7b9",
+          "thumb": "sobres/dishonored/2e00d7b9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/2e00d7b9.webp",
+              "w": 1614,
+              "h": 516
+            }
+          ]
+        },
+        {
+          "title": "Delilah",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/qkPN",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#3b3583",
+            "#060321",
+            "#7babf0",
+            "#83221d",
+            "#8b5ad3",
+            "#6d9366",
+            "#335dcb",
+            "#ddcca3"
+          ],
+          "id": "sobre-dishonored-c82e59c8",
+          "thumb": "sobres/dishonored/c82e59c8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/c82e59c8.webp",
+              "w": 857,
+              "h": 1296
+            }
+          ]
+        },
+        {
+          "title": "Daud",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/okdO",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#fa2916",
+            "#831a15",
+            "#eacc9a",
+            "#d48365",
+            "#bb4334",
+            "#b4fbdc",
+            "#35a48d",
+            "#826d74"
+          ],
+          "id": "sobre-dishonored-0dcb8d82",
+          "thumb": "sobres/dishonored/0dcb8d82-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/0dcb8d82.webp",
+              "w": 808,
+              "h": 1094
+            }
+          ]
+        },
+        {
+          "title": "Billie Lurk",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/okdO",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#3442a4",
+            "#e57b06",
+            "#6d2923",
+            "#f5330b",
+            "#1a0623",
+            "#429dba",
+            "#ab431c",
+            "#7c65a4"
+          ],
+          "id": "sobre-dishonored-6c244b52",
+          "thumb": "sobres/dishonored/6c244b52-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/6c244b52.webp",
+              "w": 893,
+              "h": 1276
+            }
+          ]
+        },
+        {
+          "title": "El Forastero",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/4GdW",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#02011b",
+            "#d44422",
+            "#63949c",
+            "#661506",
+            "#ab8514",
+            "#254233",
+            "#ec8c85",
+            "#8dcee1"
+          ],
+          "id": "sobre-dishonored-67f7a86e",
+          "thumb": "sobres/dishonored/67f7a86e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/67f7a86e.webp",
+              "w": 844,
+              "h": 1196
+            }
+          ]
+        },
+        {
+          "title": "Emily",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/O6Oe",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#ab221a",
+            "#120c3b",
+            "#9ca4db",
+            "#d5954c",
+            "#444492",
+            "#a56b6c",
+            "#5b4242",
+            "#db5223"
+          ],
+          "id": "sobre-dishonored-cb389833",
+          "thumb": "sobres/dishonored/cb389833-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/cb389833.webp",
+              "w": 1086,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "title": "Timsh",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/qkPN",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#84230a",
+            "#02061a",
+            "#84bbdb",
+            "#fd946b",
+            "#cc4638",
+            "#7b835a",
+            "#533542",
+            "#cdbc6c"
+          ],
+          "id": "sobre-dishonored-9dddde0d",
+          "thumb": "sobres/dishonored/9dddde0d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/9dddde0d.webp",
+              "w": 906,
+              "h": 1196
+            }
+          ]
+        },
+        {
+          "title": "El árbol del Vacío",
+          "author": "Véronique Meignaud",
+          "source": "https://www.artstation.com/artwork/328A",
+          "notes": "Ilustración para el último DLC de Dishonored, Arkane Studios.",
+          "colors": [
+            "#0f1318",
+            "#a5c7d8",
+            "#ddf2a3",
+            "#5d7274",
+            "#fafbf4",
+            "#a4b47d",
+            "#2e3a41",
+            "#7d9a9d"
+          ],
+          "id": "sobre-dishonored-1adfd460",
+          "thumb": "sobres/dishonored/1adfd460-mini.webp",
+          "images": [
+            {
+              "src": "sobres/dishonored/1adfd460.webp",
+              "w": 826,
+              "h": 1296
+            }
+          ]
+        }
+      ]
     }
   ]
 }
