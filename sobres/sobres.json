@@ -9613,6 +9613,1035 @@
           ]
         }
       ]
+    },
+    {
+      "id": "team-fortress-2",
+      "nombre": "Team Fortress 2",
+      "categoria": "videojuegos",
+      "detalle": "Valve, 2007",
+      "texto": "Nueve mercenarios y dos colores. Siluetas que se reconocen al instante, luz de ilustración clásica americana y mucha mala leche entre graneros, silos y dinamita.",
+      "sobre": "sobres/team-fortress-2/sobre-2a287a45.svg",
+      "colors": [
+        "#e94d12",
+        "#f4fafd",
+        "#a35d22",
+        "#131d28",
+        "#f5bb2a",
+        "#75b2de",
+        "#dec1a5",
+        "#633511"
+      ],
+      "portada": {
+        "src": "sobres/team-fortress-2/7b81a7c1.webp",
+        "x": 0.3833,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Pyro entre las llamas",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial.",
+          "colors": [
+            "#612d07",
+            "#f08e38",
+            "#fdf493",
+            "#a35d1e",
+            "#fac463",
+            "#300f06",
+            "#fefef2",
+            "#7f4817"
+          ],
+          "id": "sobre-team-fortress-2-7b81a7c1",
+          "thumb": "sobres/team-fortress-2/7b81a7c1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/7b81a7c1.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Doce contra doce",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial.",
+          "colors": [
+            "#8b5c43",
+            "#30170f",
+            "#d99c44",
+            "#5699cc",
+            "#3a4682",
+            "#cd6a36",
+            "#998e89",
+            "#533c34"
+          ],
+          "grande": true,
+          "id": "sobre-team-fortress-2-128107e9",
+          "thumb": "sobres/team-fortress-2/128107e9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/128107e9.webp",
+              "w": 2048,
+              "h": 1237
+            }
+          ]
+        },
+        {
+          "title": "Demoman con falda escocesa",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#e9e4d6",
+            "#0b0f1b",
+            "#4d7d99",
+            "#8a4a2e",
+            "#786f68",
+            "#3e403d",
+            "#d3ab95",
+            "#96a1a5"
+          ],
+          "id": "sobre-team-fortress-2-59bf264e",
+          "thumb": "sobres/team-fortress-2/59bf264e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/59bf264e.webp",
+              "w": 1200,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Atardecer en Pyroland",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial.",
+          "colors": [
+            "#5c6ba5",
+            "#f3cacd",
+            "#dc5d64",
+            "#230f28",
+            "#9ca4ca",
+            "#95446b",
+            "#3b4691",
+            "#726c3d"
+          ],
+          "id": "sobre-team-fortress-2-369d5d87",
+          "thumb": "sobres/team-fortress-2/369d5d87-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/369d5d87.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Pyro, diseño",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#ccbbac",
+            "#ffffff",
+            "#100706",
+            "#835d3b",
+            "#3c4651",
+            "#aa917e",
+            "#39251c",
+            "#5d6e78"
+          ],
+          "id": "sobre-team-fortress-2-e9dbbb18",
+          "thumb": "sobres/team-fortress-2/e9dbbb18-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/e9dbbb18.webp",
+              "w": 1200,
+              "h": 1467
+            }
+          ]
+        },
+        {
+          "title": "Mafiosos en blanco y negro",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial del Über Update (2011).",
+          "colors": [
+            "#292728",
+            "#ffffff",
+            "#8b8986",
+            "#5c5b5b",
+            "#bdbcba",
+            "#e1dfe0",
+            "#413f40",
+            "#070708"
+          ],
+          "id": "sobre-team-fortress-2-0d821c6b",
+          "thumb": "sobres/team-fortress-2/0d821c6b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/0d821c6b.webp",
+              "w": 2000,
+              "h": 1125
+            }
+          ]
+        },
+        {
+          "title": "Fuego contra las fauces",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Imagen del corto «Expiration Date» (2014).",
+          "colors": [
+            "#fee44c",
+            "#c46425",
+            "#482a05",
+            "#f4942c",
+            "#010000",
+            "#fdbc34",
+            "#eef2f9",
+            "#83441c"
+          ],
+          "id": "sobre-team-fortress-2-2cdbd68a",
+          "thumb": "sobres/team-fortress-2/2cdbd68a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/2cdbd68a.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Heavy, diseño",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#c0a186",
+            "#faf8f5",
+            "#623a27",
+            "#8e7055",
+            "#dacdc4",
+            "#34221e",
+            "#625554",
+            "#b17d5e"
+          ],
+          "id": "sobre-team-fortress-2-546049a3",
+          "thumb": "sobres/team-fortress-2/546049a3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/546049a3.webp",
+              "w": 1200,
+              "h": 1467
+            }
+          ]
+        },
+        {
+          "title": "El Medic y sus palomas",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial.",
+          "colors": [
+            "#2e3230",
+            "#aa927e",
+            "#5f6057",
+            "#d45a56",
+            "#f9f8ef",
+            "#7b3c3a",
+            "#cbcdbb",
+            "#120409"
+          ],
+          "id": "sobre-team-fortress-2-44711caf",
+          "thumb": "sobres/team-fortress-2/44711caf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/44711caf.webp",
+              "w": 2000,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "title": "Aserradero alpino",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de escenario.",
+          "colors": [
+            "#94665a",
+            "#230e12",
+            "#f5e9de",
+            "#d39d8a",
+            "#4c4c52",
+            "#859baa",
+            "#577480",
+            "#c4c6b9"
+          ],
+          "id": "sobre-team-fortress-2-fe660a80",
+          "thumb": "sobres/team-fortress-2/fe660a80-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/fe660a80.webp",
+              "w": 1200,
+              "h": 611
+            }
+          ]
+        },
+        {
+          "title": "Spy en la azotea",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial.",
+          "colors": [
+            "#b4bcc3",
+            "#feffff",
+            "#4b3632",
+            "#89796f",
+            "#211715",
+            "#73524d",
+            "#d4dfe8",
+            "#999b9e"
+          ],
+          "id": "sobre-team-fortress-2-7ec863c0",
+          "thumb": "sobres/team-fortress-2/7ec863c0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/7ec863c0.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Mercenarios en el desierto",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial del Über Update (2011).",
+          "colors": [
+            "#8b6d73",
+            "#2b060a",
+            "#dcad96",
+            "#a52933",
+            "#5c2d30",
+            "#f27453",
+            "#a49593",
+            "#fefdf3"
+          ],
+          "id": "sobre-team-fortress-2-2aec5d4c",
+          "thumb": "sobres/team-fortress-2/2aec5d4c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/2aec5d4c.webp",
+              "w": 2000,
+              "h": 1125
+            }
+          ]
+        },
+        {
+          "title": "Sniper, diseño",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#dbbda3",
+            "#3d291d",
+            "#fdfcfb",
+            "#726c5b",
+            "#b96e4f",
+            "#72452e",
+            "#120b06",
+            "#51453c"
+          ],
+          "id": "sobre-team-fortress-2-551810da",
+          "thumb": "sobres/team-fortress-2/551810da-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/551810da.webp",
+              "w": 1200,
+              "h": 1580
+            }
+          ]
+        },
+        {
+          "title": "Postal de Slurry Beach",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Postal de la actualización Tough Break (2015).",
+          "colors": [
+            "#f6c233",
+            "#f04e11",
+            "#6bcafd",
+            "#acd532",
+            "#6c4a09",
+            "#f7e9c7",
+            "#e58c1c",
+            "#bc4b2d"
+          ],
+          "id": "sobre-team-fortress-2-f9dcaa84",
+          "thumb": "sobres/team-fortress-2/f9dcaa84-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/f9dcaa84.webp",
+              "w": 2048,
+              "h": 1408
+            }
+          ]
+        },
+        {
+          "title": "Engineer en Cornwell",
+          "author": "Valve",
+          "source": "https://wiki.teamfortress.com/wiki/File:0000002574.1920x1080.jpg",
+          "notes": "Team Fortress 2 (2007). Captura oficial.",
+          "colors": [
+            "#6eb1e8",
+            "#935434",
+            "#f44639",
+            "#210701",
+            "#fd9635",
+            "#b17c54",
+            "#582f21",
+            "#9c2010"
+          ],
+          "id": "sobre-team-fortress-2-77ba30de",
+          "thumb": "sobres/team-fortress-2/77ba30de-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/77ba30de.webp",
+              "w": 1600,
+              "h": 897
+            }
+          ]
+        },
+        {
+          "title": "Engineer, diseño",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#cbb39b",
+            "#ffffff",
+            "#493f39",
+            "#9c6b2b",
+            "#d29e3a",
+            "#ca855b",
+            "#2a140d",
+            "#744323"
+          ],
+          "id": "sobre-team-fortress-2-42914ee5",
+          "thumb": "sobres/team-fortress-2/42914ee5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/42914ee5.webp",
+              "w": 1200,
+              "h": 1467
+            }
+          ]
+        },
+        {
+          "title": "Miss Pauling y su arsenal",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración de la actualización Gun Mettle (2015).",
+          "colors": [
+            "#19021d",
+            "#706e8a",
+            "#3d3e5a",
+            "#e5ca5f",
+            "#83320d",
+            "#92763e",
+            "#a49cb8",
+            "#6d4648"
+          ],
+          "grande": true,
+          "id": "sobre-team-fortress-2-ac86247f",
+          "thumb": "sobres/team-fortress-2/ac86247f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/ac86247f.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Duelo entre brasas",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial de «Meet the Pyro».",
+          "colors": [
+            "#4d290d",
+            "#cc844b",
+            "#f3bb7c",
+            "#992b15",
+            "#241306",
+            "#8c542a",
+            "#fc653a",
+            "#fdf3b3"
+          ],
+          "id": "sobre-team-fortress-2-91987f41",
+          "thumb": "sobres/team-fortress-2/91987f41-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/91987f41.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Soldier, diseño",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#d6c0a7",
+            "#ffffff",
+            "#2c1418",
+            "#9b4129",
+            "#5a463a",
+            "#9e8166",
+            "#b6a085",
+            "#e3a17e"
+          ],
+          "id": "sobre-team-fortress-2-35d253bc",
+          "thumb": "sobres/team-fortress-2/35d253bc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/35d253bc.webp",
+              "w": 1200,
+              "h": 1467
+            }
+          ]
+        },
+        {
+          "title": "Las tres fases de la torreta",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de armas.",
+          "colors": [
+            "#ffffff",
+            "#094583",
+            "#830606",
+            "#c4c8c7",
+            "#56605d",
+            "#242c33",
+            "#7c8284",
+            "#317ecb"
+          ],
+          "id": "sobre-team-fortress-2-7d062a25",
+          "thumb": "sobres/team-fortress-2/7d062a25-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/7d062a25.webp",
+              "w": 1200,
+              "h": 974
+            }
+          ]
+        },
+        {
+          "title": "Partida de cartas",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Imagen del corto «Expiration Date» (2014).",
+          "colors": [
+            "#6a7b3d",
+            "#240708",
+            "#fd6464",
+            "#822c25",
+            "#494653",
+            "#fdca86",
+            "#be815e",
+            "#5b1b15"
+          ],
+          "id": "sobre-team-fortress-2-9d5dd54f",
+          "thumb": "sobres/team-fortress-2/9d5dd54f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/9d5dd54f.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Demoman y Merasmus",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial de Halloween.",
+          "colors": [
+            "#352016",
+            "#9bccd3",
+            "#84726d",
+            "#f6e869",
+            "#db7c45",
+            "#5b4d4c",
+            "#98a5ac",
+            "#dcf7f8"
+          ],
+          "id": "sobre-team-fortress-2-84ecffaa",
+          "thumb": "sobres/team-fortress-2/84ecffaa-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/84ecffaa.webp",
+              "w": 1600,
+              "h": 1690
+            }
+          ]
+        },
+        {
+          "title": "Badlands, base azul",
+          "author": "Valve",
+          "source": "https://wiki.teamfortress.com/wiki/File:BLUbadlands.png",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de escenario.",
+          "colors": [
+            "#a07463",
+            "#010101",
+            "#c6dff9",
+            "#354961",
+            "#617da1",
+            "#43261e",
+            "#644e49",
+            "#b2bbc4"
+          ],
+          "id": "sobre-team-fortress-2-e781ff2d",
+          "thumb": "sobres/team-fortress-2/e781ff2d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/e781ff2d.webp",
+              "w": 1230,
+              "h": 580
+            }
+          ]
+        },
+        {
+          "title": "Postal del tobogán de Poopy Joe",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Postal de la actualización Tough Break (2015).",
+          "colors": [
+            "#ec0c0a",
+            "#fac944",
+            "#029dd9",
+            "#ec841b",
+            "#f9e6ba",
+            "#6ae2d8",
+            "#9c2d24",
+            "#2d392d"
+          ],
+          "id": "sobre-team-fortress-2-a5a8e3e5",
+          "thumb": "sobres/team-fortress-2/a5a8e3e5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/a5a8e3e5.webp",
+              "w": 2048,
+              "h": 1408
+            }
+          ]
+        },
+        {
+          "title": "Saludo ante las tropas",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial del Über Update (2011).",
+          "colors": [
+            "#1f2530",
+            "#cfa96d",
+            "#626f81",
+            "#9cb4c3",
+            "#3d4552",
+            "#7b4d35",
+            "#d0ceca",
+            "#110706"
+          ],
+          "id": "sobre-team-fortress-2-795507c5",
+          "thumb": "sobres/team-fortress-2/795507c5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/795507c5.webp",
+              "w": 2000,
+              "h": 1233
+            }
+          ]
+        },
+        {
+          "title": "Escopetas a color",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de armas.",
+          "colors": [
+            "#bcb5a7",
+            "#593e33",
+            "#5f6971",
+            "#1b0705",
+            "#858f99",
+            "#8d2424",
+            "#3a2216",
+            "#6c594f"
+          ],
+          "id": "sobre-team-fortress-2-0f5d74d5",
+          "thumb": "sobres/team-fortress-2/0f5d74d5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/0f5d74d5.webp",
+              "w": 1200,
+              "h": 943
+            }
+          ]
+        },
+        {
+          "title": "Azul contra rojo",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial del modo competitivo.",
+          "colors": [
+            "#321e18",
+            "#cc0c0a",
+            "#cea964",
+            "#8b3c36",
+            "#6b9cbd",
+            "#625532",
+            "#f0df3e",
+            "#365571"
+          ],
+          "id": "sobre-team-fortress-2-0e112503",
+          "thumb": "sobres/team-fortress-2/0e112503-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/0e112503.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Mercenarios monstruosos",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial de Halloween de 2015.",
+          "colors": [
+            "#d3f355",
+            "#933d23",
+            "#7cb9dd",
+            "#ec4b33",
+            "#2a0702",
+            "#8b8c52",
+            "#91c26e",
+            "#ee84bb"
+          ],
+          "id": "sobre-team-fortress-2-c0d14852",
+          "thumb": "sobres/team-fortress-2/c0d14852-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/c0d14852.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Medic, boceto a lápiz",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#ffffff",
+            "#68594f",
+            "#b3a49b",
+            "#8e7c71",
+            "#302723",
+            "#dcd6d2",
+            "#4b4037",
+            "#c9bfb8"
+          ],
+          "id": "sobre-team-fortress-2-66e2d80b",
+          "thumb": "sobres/team-fortress-2/66e2d80b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/66e2d80b.webp",
+              "w": 1191,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Demoman en el barranco",
+          "author": "Valve",
+          "source": "https://wiki.teamfortress.com/wiki/File:05_ravine_1.jpg",
+          "notes": "Team Fortress 2 (2007). Captura oficial.",
+          "colors": [
+            "#fc9867",
+            "#fdfcc5",
+            "#5a352d",
+            "#ac644b",
+            "#f30101",
+            "#911c1f",
+            "#b5b2ce",
+            "#1c0506"
+          ],
+          "id": "sobre-team-fortress-2-0c1462f6",
+          "thumb": "sobres/team-fortress-2/0c1462f6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/0c1462f6.webp",
+              "w": 1600,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Heavy a la guitarra",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración oficial.",
+          "colors": [
+            "#2e1318",
+            "#d9230f",
+            "#7c1719",
+            "#f49374",
+            "#945a3b",
+            "#5b150e",
+            "#d46947",
+            "#faf4dc"
+          ],
+          "id": "sobre-team-fortress-2-0a35d0ab",
+          "thumb": "sobres/team-fortress-2/0a35d0ab-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/0a35d0ab.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Ametralladora, versión antigua",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de armas.",
+          "colors": [
+            "#c4bfaf",
+            "#180707",
+            "#fefefe",
+            "#545f60",
+            "#948b6f",
+            "#27302f",
+            "#e0ded6",
+            "#778888"
+          ],
+          "id": "sobre-team-fortress-2-a2220050",
+          "thumb": "sobres/team-fortress-2/a2220050-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/a2220050.webp",
+              "w": 1200,
+              "h": 943
+            }
+          ]
+        },
+        {
+          "title": "Miss Pauling en moto",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Imagen del corto «Expiration Date» (2014).",
+          "colors": [
+            "#1c0f20",
+            "#fbfaf5",
+            "#612d2b",
+            "#3d3c4a",
+            "#8c8789",
+            "#605f65",
+            "#322733",
+            "#4b1e20"
+          ],
+          "id": "sobre-team-fortress-2-6b252a81",
+          "thumb": "sobres/team-fortress-2/6b252a81-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/6b252a81.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Badlands, base roja",
+          "author": "Valve",
+          "source": "https://wiki.teamfortress.com/wiki/File:REDbadlands.png",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de escenario.",
+          "colors": [
+            "#9b745e",
+            "#310a05",
+            "#c7e4fa",
+            "#613d36",
+            "#a93c35",
+            "#adb4c9",
+            "#010101",
+            "#4c1e1b"
+          ],
+          "id": "sobre-team-fortress-2-417f8695",
+          "thumb": "sobres/team-fortress-2/417f8695-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/417f8695.webp",
+              "w": 1229,
+              "h": 581
+            }
+          ]
+        },
+        {
+          "title": "Infierno en la jungla",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración de la actualización Jungle Inferno (2017).",
+          "colors": [
+            "#ac5e2a",
+            "#f9dc34",
+            "#1f1520",
+            "#f4830b",
+            "#634422",
+            "#faebd6",
+            "#6484d2",
+            "#ac9474"
+          ],
+          "grande": true,
+          "id": "sobre-team-fortress-2-ee3ae075",
+          "thumb": "sobres/team-fortress-2/ee3ae075-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/ee3ae075.webp",
+              "w": 1920,
+              "h": 1169
+            }
+          ]
+        },
+        {
+          "title": "La torreta en la pizarra",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de armas.",
+          "colors": [
+            "#17201b",
+            "#5d615d",
+            "#3c423e",
+            "#8a8d8b",
+            "#727672",
+            "#9fa3a0",
+            "#2c322e",
+            "#4c514d"
+          ],
+          "id": "sobre-team-fortress-2-cd8b1003",
+          "thumb": "sobres/team-fortress-2/cd8b1003-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/cd8b1003.webp",
+              "w": 1200,
+              "h": 900
+            }
+          ]
+        },
+        {
+          "title": "Miss Pauling de vacaciones",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Ilustración de la actualización Tough Break (2015).",
+          "colors": [
+            "#8a492f",
+            "#fbddc2",
+            "#564d61",
+            "#d38b5b",
+            "#4d291d",
+            "#a4847b",
+            "#f9cb4e",
+            "#210b06"
+          ],
+          "id": "sobre-team-fortress-2-091105c9",
+          "thumb": "sobres/team-fortress-2/091105c9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/091105c9.webp",
+              "w": 2048,
+              "h": 1280
+            }
+          ]
+        },
+        {
+          "title": "Interrogatorio en azul",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Imagen del corto «Expiration Date» (2014).",
+          "colors": [
+            "#051d22",
+            "#7cfefe",
+            "#368995",
+            "#24535c",
+            "#45734a",
+            "#332f40",
+            "#556363",
+            "#5adbed"
+          ],
+          "id": "sobre-team-fortress-2-3b3bb2a1",
+          "thumb": "sobres/team-fortress-2/3b3bb2a1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/3b3bb2a1.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Pueblo minero en la montaña",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de escenario.",
+          "colors": [
+            "#8eaad0",
+            "#343542",
+            "#bc9b83",
+            "#ced9e4",
+            "#836c5c",
+            "#757aa5",
+            "#5c5b73",
+            "#22100e"
+          ],
+          "id": "sobre-team-fortress-2-63378b01",
+          "thumb": "sobres/team-fortress-2/63378b01-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/63378b01.webp",
+              "w": 1200,
+              "h": 1031
+            }
+          ]
+        },
+        {
+          "title": "Estudio de siluetas",
+          "author": "Valve",
+          "source": "https://www.teamfortress.com/artwork.php",
+          "notes": "Team Fortress 2 (2007). Arte conceptual de personaje.",
+          "colors": [
+            "#ffffff",
+            "#706267",
+            "#3a2f33",
+            "#94898d",
+            "#544a4d",
+            "#a89fa2",
+            "#e2e2df",
+            "#221d1f"
+          ],
+          "id": "sobre-team-fortress-2-fcc75719",
+          "thumb": "sobres/team-fortress-2/fcc75719-mini.webp",
+          "images": [
+            {
+              "src": "sobres/team-fortress-2/fcc75719.webp",
+              "w": 1152,
+              "h": 864
+            }
+          ]
+        }
+      ]
     }
   ]
 }
