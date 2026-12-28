@@ -10642,6 +10642,1035 @@
           ]
         }
       ]
+    },
+    {
+      "id": "himesh-anand",
+      "nombre": "Himesh Anand",
+      "categoria": "artistas",
+      "detalle": "Artista, hard surface",
+      "texto": "Máquinas que no existen, pero se entienden de un vistazo: línea suelta, paneles, bisagras y un solo color que manda. La forma, por encima de la función.",
+      "sobre": "sobres/himesh-anand/sobre-70b65980.svg",
+      "colors": [
+        "#f23e30",
+        "#fefefe",
+        "#b3f36c",
+        "#444539",
+        "#5ea1f1",
+        "#e4aa53",
+        "#8c8679",
+        "#c4c4c4"
+      ],
+      "portada": {
+        "src": "sobres/himesh-anand/f9f0a385.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Robot naranja en el taller",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/EvGQKN",
+          "notes": "Modelo en Blender, 2024.",
+          "colors": [
+            "#ca8d34",
+            "#2b353a",
+            "#a05f2e",
+            "#eecb95",
+            "#644229",
+            "#ab9c9c",
+            "#75716d",
+            "#ca9c73"
+          ],
+          "id": "sobre-himesh-anand-f9f0a385",
+          "thumb": "sobres/himesh-anand/f9f0a385-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/f9f0a385.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Módulo verde con cables naranjas",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/b00Dxv",
+          "notes": "Boceto personal, 2026.",
+          "colors": [
+            "#faf6f1",
+            "#475847",
+            "#a43318",
+            "#2d140b",
+            "#8ba896",
+            "#6a816e",
+            "#eb5d2a",
+            "#66200e"
+          ],
+          "id": "sobre-himesh-anand-d52a4a27",
+          "thumb": "sobres/himesh-anand/d52a4a27-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/d52a4a27.webp",
+              "w": 1920,
+              "h": 1917
+            }
+          ]
+        },
+        {
+          "title": "Mech bípedo con lanzacohetes",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/319Y5B",
+          "notes": "Boceto personal, 2026.",
+          "colors": [
+            "#e0dfe0",
+            "#35311d",
+            "#778981",
+            "#df9844",
+            "#f1de82",
+            "#5b523c",
+            "#a47a36",
+            "#a1b6b3"
+          ],
+          "id": "sobre-himesh-anand-d98c81c0",
+          "thumb": "sobres/himesh-anand/d98c81c0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/d98c81c0.webp",
+              "w": 1900,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Subfusil rojo y su maletín",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/zxqkk4",
+          "notes": "GALAX, diseño de arma futurista. Modelo en Blender, 2025.",
+          "colors": [
+            "#c54236",
+            "#231311",
+            "#6c8986",
+            "#f8f0ee",
+            "#751612",
+            "#f47d70",
+            "#3c5552",
+            "#9aafad"
+          ],
+          "grande": true,
+          "id": "sobre-himesh-anand-2ba3ea19",
+          "thumb": "sobres/himesh-anand/2ba3ea19-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/2ba3ea19.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Radio portátil",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/zzAenm",
+          "notes": "Sci-Fi Radio Design. Photoshop y Blender, 2026.",
+          "colors": [
+            "#f6f8f7",
+            "#679077",
+            "#162014",
+            "#41583f",
+            "#8fc8b7",
+            "#a2a48d",
+            "#cfd3ca",
+            "#403927"
+          ],
+          "id": "sobre-himesh-anand-78fff1af",
+          "thumb": "sobres/himesh-anand/78fff1af-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/78fff1af.webp",
+              "w": 1920,
+              "h": 1994
+            }
+          ]
+        },
+        {
+          "title": "Carcasa verde, dos vistas",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/Xae4An",
+          "notes": "Boceto personal, 2026.",
+          "colors": [
+            "#f5f8f7",
+            "#524c3d",
+            "#75a394",
+            "#72705f",
+            "#0b1007",
+            "#9bcec8",
+            "#293325",
+            "#b1b2a6"
+          ],
+          "id": "sobre-himesh-anand-f6e8c801",
+          "thumb": "sobres/himesh-anand/f6e8c801-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/f6e8c801.webp",
+              "w": 1920,
+              "h": 1468
+            }
+          ]
+        },
+        {
+          "title": "Brazo robótico en blanco y rojo",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/dLKrO3",
+          "notes": "Boceto personal, 2026.",
+          "colors": [
+            "#ffffff",
+            "#e64d44",
+            "#94988f",
+            "#240605",
+            "#595246",
+            "#bec3c0",
+            "#393127",
+            "#9c3c33"
+          ],
+          "id": "sobre-himesh-anand-e0c6eefe",
+          "thumb": "sobres/himesh-anand/e0c6eefe-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/e0c6eefe.webp",
+              "w": 1831,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Pierna robótica en blanco y rojo",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/dLKrO3",
+          "notes": "Boceto personal, 2026.",
+          "colors": [
+            "#ffffff",
+            "#e44d34",
+            "#87887e",
+            "#210503",
+            "#7b3223",
+            "#d3d9d7",
+            "#e48571",
+            "#585146"
+          ],
+          "id": "sobre-himesh-anand-399a76a3",
+          "thumb": "sobres/himesh-anand/399a76a3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/399a76a3.webp",
+              "w": 1306,
+              "h": 1266
+            }
+          ]
+        },
+        {
+          "title": "Neo Tokyo, implante en la nuca",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/OGJg6y",
+          "notes": "Murder Mystery, proyecto para el reto Neo Tokyo de ArtStation, 2023.",
+          "colors": [
+            "#f42e22",
+            "#ffffff",
+            "#938679",
+            "#c2c1b6",
+            "#c43e32",
+            "#f8604f",
+            "#aaa396",
+            "#736659"
+          ],
+          "grande": true,
+          "id": "sobre-himesh-anand-7ed35d70",
+          "thumb": "sobres/himesh-anand/7ed35d70-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/7ed35d70.webp",
+              "w": 1920,
+              "h": 981
+            }
+          ]
+        },
+        {
+          "title": "Motosierra verde y roja",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/OGJg6y",
+          "notes": "Murder Mystery, proyecto para el reto Neo Tokyo de ArtStation, 2023.",
+          "colors": [
+            "#fbf6f4",
+            "#e64b3c",
+            "#59f89e",
+            "#998a7c",
+            "#a1fecd",
+            "#8b362a",
+            "#ec7a6c",
+            "#b9b5aa"
+          ],
+          "id": "sobre-himesh-anand-dad4c7f9",
+          "thumb": "sobres/himesh-anand/dad4c7f9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/dad4c7f9.webp",
+              "w": 1920,
+              "h": 1026
+            }
+          ]
+        },
+        {
+          "title": "Aparato verde Memo-Vis",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/OGJg6y",
+          "notes": "Murder Mystery, proyecto para el reto Neo Tokyo de ArtStation, 2023.",
+          "colors": [
+            "#76ed94",
+            "#f7fdf8",
+            "#ef6946",
+            "#706957",
+            "#bacca4",
+            "#ac432a",
+            "#42894a",
+            "#64bb73"
+          ],
+          "id": "sobre-himesh-anand-7ff0f965",
+          "thumb": "sobres/himesh-anand/7ff0f965-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/7ff0f965.webp",
+              "w": 1920,
+              "h": 1026
+            }
+          ]
+        },
+        {
+          "title": "Caza espacial desde arriba",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/XJyA83",
+          "notes": "Fighter. Sketches Collection, 2025.",
+          "colors": [
+            "#ffffff",
+            "#eb5f3c",
+            "#878076",
+            "#1e2119",
+            "#dacec8",
+            "#ed9175",
+            "#a7a99f",
+            "#bb6e58"
+          ],
+          "id": "sobre-himesh-anand-6c7894cc",
+          "thumb": "sobres/himesh-anand/6c7894cc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/6c7894cc.webp",
+              "w": 1920,
+              "h": 1468
+            }
+          ]
+        },
+        {
+          "title": "Pistola amarilla de cañón partido",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/XJyA83",
+          "notes": "Sketches Collection, 2025.",
+          "colors": [
+            "#ffffff",
+            "#d8932f",
+            "#817e75",
+            "#2c2213",
+            "#c3bfb7",
+            "#eebb6c",
+            "#9c6d29",
+            "#524d45"
+          ],
+          "id": "sobre-himesh-anand-170df515",
+          "thumb": "sobres/himesh-anand/170df515-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/170df515.webp",
+              "w": 1920,
+              "h": 1523
+            }
+          ]
+        },
+        {
+          "title": "Casco rojo y su línea",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/XJyA83",
+          "notes": "Sketches Collection, 2025.",
+          "colors": [
+            "#e0593e",
+            "#ffffff",
+            "#9ba08e",
+            "#290904",
+            "#822f21",
+            "#575846",
+            "#ccd1c5",
+            "#b3442c"
+          ],
+          "id": "sobre-himesh-anand-6b5dd768",
+          "thumb": "sobres/himesh-anand/6b5dd768-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/6b5dd768.webp",
+              "w": 1920,
+              "h": 1468
+            }
+          ]
+        },
+        {
+          "title": "Nave roja con forma de barco",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/XJyA83",
+          "notes": "Sketches Collection, 2025.",
+          "colors": [
+            "#e86346",
+            "#ffffff",
+            "#8b8d7c",
+            "#70271a",
+            "#a44934",
+            "#1c0403",
+            "#4c4837",
+            "#ccc4bd"
+          ],
+          "id": "sobre-himesh-anand-6e62f8b9",
+          "thumb": "sobres/himesh-anand/6e62f8b9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/6e62f8b9.webp",
+              "w": 1920,
+              "h": 1468
+            }
+          ]
+        },
+        {
+          "title": "Estación de carga eléctrica",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/JrP8xm",
+          "notes": "EV Charging System 02. Blender y Photoshop, 2025.",
+          "colors": [
+            "#ffffff",
+            "#e05047",
+            "#625c54",
+            "#020201",
+            "#e58a83",
+            "#918b83",
+            "#c0b9b6",
+            "#33342d"
+          ],
+          "grande": true,
+          "id": "sobre-himesh-anand-36caa50c",
+          "thumb": "sobres/himesh-anand/36caa50c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/36caa50c.webp",
+              "w": 1920,
+              "h": 964
+            }
+          ]
+        },
+        {
+          "title": "Cámara de preservación humana",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/B1b2Jl",
+          "notes": "De su curso de diseño hard surface en 2D, 2021.",
+          "colors": [
+            "#f6f6f7",
+            "#bb631f",
+            "#7aa88f",
+            "#483f36",
+            "#ecb445",
+            "#3d7a85",
+            "#95dbea",
+            "#d58a33"
+          ],
+          "id": "sobre-himesh-anand-78279f71",
+          "thumb": "sobres/himesh-anand/78279f71-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/78279f71.webp",
+              "w": 1920,
+              "h": 1052
+            }
+          ]
+        },
+        {
+          "title": "Naves azules",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/NqlNJb",
+          "notes": "Hecho en Procreate, 2026.",
+          "colors": [
+            "#63a5f8",
+            "#ffffff",
+            "#f5cc4a",
+            "#88877e",
+            "#7dc7fb",
+            "#3f72ae",
+            "#2b2622",
+            "#caced3"
+          ],
+          "id": "sobre-himesh-anand-7e39a496",
+          "thumb": "sobres/himesh-anand/7e39a496-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/7e39a496.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Aparato amarillo con tapa",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/w0WWwY",
+          "notes": "Boceto personal, 2024.",
+          "colors": [
+            "#ffffff",
+            "#fab91c",
+            "#7b715c",
+            "#3b2e1d",
+            "#cdc3b3",
+            "#c58915",
+            "#9a6712",
+            "#a09583"
+          ],
+          "id": "sobre-himesh-anand-7334e0dc",
+          "thumb": "sobres/himesh-anand/7334e0dc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/7334e0dc.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Caja con tapa verde",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/w0WWwY",
+          "notes": "Boceto personal, 2024.",
+          "colors": [
+            "#ffffff",
+            "#a2ee5c",
+            "#493f33",
+            "#94927e",
+            "#c3f4b3",
+            "#5b8333",
+            "#6e6956",
+            "#ccc9be"
+          ],
+          "id": "sobre-himesh-anand-4bf58941",
+          "thumb": "sobres/himesh-anand/4bf58941-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/4bf58941.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Mech a tinta",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/X14owL",
+          "notes": "De la serie Daily Sketches, 2022.",
+          "colors": [
+            "#f7f7f7",
+            "#060606",
+            "#949494",
+            "#bdbdbd",
+            "#646464",
+            "#2b2b2b",
+            "#434343",
+            "#dcdcdc"
+          ],
+          "id": "sobre-himesh-anand-b2cfc5b8",
+          "thumb": "sobres/himesh-anand/b2cfc5b8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/b2cfc5b8.webp",
+              "w": 1920,
+              "h": 1820
+            }
+          ]
+        },
+        {
+          "title": "Figura ante la torre en la niebla",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/X14owL",
+          "notes": "De la serie Daily Sketches, 2022.",
+          "colors": [
+            "#788967",
+            "#131b06",
+            "#e2eedd",
+            "#42502f",
+            "#a6b49a",
+            "#5d6c4b",
+            "#c5d3ba",
+            "#2d3817"
+          ],
+          "id": "sobre-himesh-anand-1c55a63f",
+          "thumb": "sobres/himesh-anand/1c55a63f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/1c55a63f.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Herramienta amarilla y sus piezas",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/nEO9rK",
+          "notes": "De la serie Daily Sketches, 2022.",
+          "colors": [
+            "#ffffff",
+            "#fcc334",
+            "#f55942",
+            "#736955",
+            "#b58c35",
+            "#180f06",
+            "#fce6aa",
+            "#aba18c"
+          ],
+          "id": "sobre-himesh-anand-56563fc7",
+          "thumb": "sobres/himesh-anand/56563fc7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/56563fc7.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Panel simétrico blanco y naranja",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/LeQPEk",
+          "notes": "De la serie Daily Sketches, 2022.",
+          "colors": [
+            "#f5f4f0",
+            "#fa7c3a",
+            "#928a7d",
+            "#523f31",
+            "#b45224",
+            "#d3c5b9",
+            "#f5a272",
+            "#251c13"
+          ],
+          "id": "sobre-himesh-anand-5082d3d3",
+          "thumb": "sobres/himesh-anand/5082d3d3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/5082d3d3.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Aparato blanco con empuñadura",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/PeKkLB",
+          "notes": "De la serie Daily Sketches, 2022.",
+          "colors": [
+            "#ffffff",
+            "#796d53",
+            "#fdd05d",
+            "#bab4a6",
+            "#3a2c1b",
+            "#9c927d",
+            "#ded9c7",
+            "#c5a04c"
+          ],
+          "id": "sobre-himesh-anand-c546745e",
+          "thumb": "sobres/himesh-anand/c546745e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/c546745e.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Pierna de mech",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/YKOk8Y",
+          "notes": "Hi-Mesh Industries: Mech Leg. Fusion 360 y Photoshop, 2022.",
+          "colors": [
+            "#fef8f7",
+            "#9ca4a4",
+            "#221e1f",
+            "#fb7f79",
+            "#566262",
+            "#c5d1d1",
+            "#fda39e",
+            "#37403f"
+          ],
+          "id": "sobre-himesh-anand-70ce3ffc",
+          "thumb": "sobres/himesh-anand/70ce3ffc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/70ce3ffc.webp",
+              "w": 1920,
+              "h": 817
+            }
+          ]
+        },
+        {
+          "title": "Mano cyberpunk, de la línea al color",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/eabPQX",
+          "notes": "Cyberpunk Hand Design, 2021.",
+          "colors": [
+            "#f7f7f6",
+            "#b4434b",
+            "#575a61",
+            "#753237",
+            "#b1a597",
+            "#3b353a",
+            "#7e808b",
+            "#d8cfd0"
+          ],
+          "id": "sobre-himesh-anand-56937ddc",
+          "thumb": "sobres/himesh-anand/56937ddc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/56937ddc.webp",
+              "w": 1920,
+              "h": 840
+            }
+          ]
+        },
+        {
+          "title": "Casco verde de perfil",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/0n1QyK",
+          "notes": "De su serie Scitober, 2021.",
+          "colors": [
+            "#f9f9f7",
+            "#3ee492",
+            "#4e5549",
+            "#2aac6c",
+            "#7bfadd",
+            "#949b93",
+            "#072614",
+            "#1b6c42"
+          ],
+          "id": "sobre-himesh-anand-42b31d9d",
+          "thumb": "sobres/himesh-anand/42b31d9d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/42b31d9d.webp",
+              "w": 1920,
+              "h": 1083
+            }
+          ]
+        },
+        {
+          "title": "Torso mecánico verde",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/0n1QyK",
+          "notes": "De su serie Scitober, 2021.",
+          "colors": [
+            "#f5eff0",
+            "#6c5b54",
+            "#5ceed2",
+            "#9d8e89",
+            "#1d1b14",
+            "#3c846b",
+            "#4a3730",
+            "#5cb59c"
+          ],
+          "id": "sobre-himesh-anand-1c3b8630",
+          "thumb": "sobres/himesh-anand/1c3b8630-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/1c3b8630.webp",
+              "w": 1685,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Máscara con filtro",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/J9mgbv",
+          "notes": "Knee-Cap Incubator. Boceto personal, 2021.",
+          "colors": [
+            "#f8f7f8",
+            "#7c553a",
+            "#a3a096",
+            "#4c6679",
+            "#30322f",
+            "#b48156",
+            "#dfb779",
+            "#c9c5cc"
+          ],
+          "id": "sobre-himesh-anand-1aeac8ec",
+          "thumb": "sobres/himesh-anand/1aeac8ec-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/1aeac8ec.webp",
+              "w": 1920,
+              "h": 1062
+            }
+          ]
+        },
+        {
+          "title": "Nave negra a ras de suelo",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/J9A4y0",
+          "notes": "De la serie Daily Sketches, 2021.",
+          "colors": [
+            "#365253",
+            "#b5fcf0",
+            "#63a99f",
+            "#3d7f78",
+            "#895e4e",
+            "#bcccc2",
+            "#0f1a1b",
+            "#81887e"
+          ],
+          "id": "sobre-himesh-anand-3b5dec2d",
+          "thumb": "sobres/himesh-anand/3b5dec2d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/3b5dec2d.webp",
+              "w": 1920,
+              "h": 1066
+            }
+          ]
+        },
+        {
+          "title": "Casco con visor rojo",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/J9A4y0",
+          "notes": "De la serie Daily Sketches, 2021.",
+          "colors": [
+            "#faf8f7",
+            "#fb826d",
+            "#696362",
+            "#faaea2",
+            "#979da0",
+            "#211714",
+            "#c4cacd",
+            "#423633"
+          ],
+          "id": "sobre-himesh-anand-e80c8388",
+          "thumb": "sobres/himesh-anand/e80c8388-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/e80c8388.webp",
+              "w": 1920,
+              "h": 1239
+            }
+          ]
+        },
+        {
+          "title": "Dispositivo H.A.M en rojo y naranja",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/18WkrL",
+          "notes": "Para el reto Grand Space Opera: Light Age de ArtStation, 2020.",
+          "colors": [
+            "#ca444b",
+            "#e1e1dd",
+            "#c48243",
+            "#852c32",
+            "#b5f383",
+            "#828690",
+            "#83562c",
+            "#baae7c"
+          ],
+          "id": "sobre-himesh-anand-7d82af19",
+          "thumb": "sobres/himesh-anand/7d82af19-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/7d82af19.webp",
+              "w": 1920,
+              "h": 1108
+            }
+          ]
+        },
+        {
+          "title": "Nave nodriza dorada",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/lxlqLe",
+          "notes": "Para el reto Grand Space Opera: Light Age de ArtStation, 2020.",
+          "colors": [
+            "#b1ac93",
+            "#181607",
+            "#8d7946",
+            "#f1d594",
+            "#f7f8f3",
+            "#594f35",
+            "#cb9dec",
+            "#d0d1bf"
+          ],
+          "id": "sobre-himesh-anand-6947ab2e",
+          "thumb": "sobres/himesh-anand/6947ab2e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/6947ab2e.webp",
+              "w": 1920,
+              "h": 1108
+            }
+          ]
+        },
+        {
+          "title": "Satélite explorador E.S.V",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/YezQVw",
+          "notes": "Para el reto Grand Space Opera: Light Age de ArtStation, 2020.",
+          "colors": [
+            "#fcd120",
+            "#a3a39d",
+            "#e8e8e6",
+            "#585755",
+            "#8b7211",
+            "#2e312b",
+            "#817f7a",
+            "#c3c1b6"
+          ],
+          "id": "sobre-himesh-anand-c78dab7e",
+          "thumb": "sobres/himesh-anand/c78dab7e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/c78dab7e.webp",
+              "w": 1920,
+              "h": 1087
+            }
+          ]
+        },
+        {
+          "title": "Misil G.A.M",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/nY8yyK",
+          "notes": "Para el reto Grand Space Opera: Light Age de ArtStation, 2020.",
+          "colors": [
+            "#b9c6c9",
+            "#d67a3d",
+            "#424c4c",
+            "#f4eee3",
+            "#7d9246",
+            "#ebbc8a",
+            "#bad570",
+            "#6f8184"
+          ],
+          "id": "sobre-himesh-anand-3f836889",
+          "thumb": "sobres/himesh-anand/3f836889-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/3f836889.webp",
+              "w": 1920,
+              "h": 1092
+            }
+          ]
+        },
+        {
+          "title": "Brazo mecánico esculpido",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/ao0mRX",
+          "notes": "Arm Design. ZBrush, 2023.",
+          "colors": [
+            "#2c3134",
+            "#a6a9a4",
+            "#676a64",
+            "#759c4b",
+            "#4d4f50",
+            "#8a8b86",
+            "#0d1719",
+            "#c4c4c4"
+          ],
+          "id": "sobre-himesh-anand-58b8def1",
+          "thumb": "sobres/himesh-anand/58b8def1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/58b8def1.webp",
+              "w": 1920,
+              "h": 1126
+            }
+          ]
+        },
+        {
+          "title": "Armadura roja esculpida",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/RyK6KD",
+          "notes": "Zbrush Sketches, 2023.",
+          "colors": [
+            "#332b2c",
+            "#bc4131",
+            "#73281f",
+            "#bcc3bc",
+            "#545a5a",
+            "#0b0202",
+            "#838986",
+            "#5a1e16"
+          ],
+          "id": "sobre-himesh-anand-6dff71a2",
+          "thumb": "sobres/himesh-anand/6dff71a2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/6dff71a2.webp",
+              "w": 1920,
+              "h": 1140
+            }
+          ]
+        },
+        {
+          "title": "Monoplaza azul",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/EvGQKN",
+          "notes": "Modelo en Blender, 2024.",
+          "colors": [
+            "#32251b",
+            "#52939e",
+            "#dbeef0",
+            "#54605d",
+            "#83bbc4",
+            "#cbc4c5",
+            "#ad5923",
+            "#244145"
+          ],
+          "id": "sobre-himesh-anand-fc0b84ad",
+          "thumb": "sobres/himesh-anand/fc0b84ad-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/fc0b84ad.webp",
+              "w": 1920,
+              "h": 1373
+            }
+          ]
+        },
+        {
+          "title": "Módulo amarillo de almacenaje",
+          "author": "Himesh Anand",
+          "source": "https://www.artstation.com/artwork/EvGQKN",
+          "notes": "Modelo en Blender, 2024.",
+          "colors": [
+            "#4a4539",
+            "#eab636",
+            "#ad4119",
+            "#b17d1e",
+            "#855b14",
+            "#eed2a3",
+            "#6d6956",
+            "#2a2307"
+          ],
+          "id": "sobre-himesh-anand-911ead65",
+          "thumb": "sobres/himesh-anand/911ead65-mini.webp",
+          "images": [
+            {
+              "src": "sobres/himesh-anand/911ead65.webp",
+              "w": 1920,
+              "h": 1608
+            }
+          ]
+        }
+      ]
     }
   ]
 }
