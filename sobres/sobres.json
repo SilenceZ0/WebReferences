@@ -11671,6 +11671,1035 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hell-is-us",
+      "nombre": "Hell is Us",
+      "categoria": "videojuegos",
+      "detalle": "Rogue Factor, 2025",
+      "texto": "Un país en guerra civil donde las emociones tienen cuerpo: criaturas blancas sin rostro, brumas de ira, pena, terror y éxtasis, y un hombre con poncho, espada y dron.",
+      "sobre": "sobres/hell-is-us/sobre-37c4ab30.svg",
+      "colors": [
+        "#e38a1a",
+        "#010101",
+        "#95281a",
+        "#49668c",
+        "#8dd2bd",
+        "#2c4027",
+        "#f9f7f6",
+        "#6b9cad"
+      ],
+      "portada": {
+        "src": "sobres/hell-is-us/77f36a13.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Rémi ante la bruma roja",
+          "author": "Frank Lorenzetti",
+          "source": "https://www.artstation.com/artwork/gReX8G",
+          "notes": "Concept art. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#97d8c4",
+            "#42523d",
+            "#000000",
+            "#6bac9b",
+            "#1e281d",
+            "#4f7864",
+            "#374b89",
+            "#64474a"
+          ],
+          "id": "sobre-hell-is-us-77f36a13",
+          "thumb": "sobres/hell-is-us/77f36a13-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/77f36a13.webp",
+              "w": 1920,
+              "h": 1375
+            }
+          ]
+        },
+        {
+          "title": "Combate en el pantano",
+          "author": "Wallace David",
+          "source": "https://www.artstation.com/artwork/G8JGKN",
+          "notes": "Imagen promocional de 2022. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#000001",
+            "#456383",
+            "#931a2e",
+            "#0f223a",
+            "#f15865",
+            "#ecf6f9",
+            "#5b1826",
+            "#a4536d"
+          ],
+          "grande": true,
+          "id": "sobre-hell-is-us-8ac2323e",
+          "thumb": "sobres/hell-is-us/8ac2323e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/8ac2323e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El gigante entre la niebla",
+          "author": "Wallace David",
+          "source": "https://www.artstation.com/artwork/G8JGKN",
+          "notes": "Imagen promocional de 2022. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#3e5e88",
+            "#000000",
+            "#7b99b6",
+            "#1f3758",
+            "#cbbdc2",
+            "#5679a3",
+            "#0d192c",
+            "#f4f4f4"
+          ],
+          "id": "sobre-hell-is-us-a2dfb24b",
+          "thumb": "sobres/hell-is-us/a2dfb24b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/a2dfb24b.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "La espada encendida",
+          "author": "Wallace David",
+          "source": "https://www.artstation.com/artwork/bgL8lo",
+          "notes": "Imagen promocional hecha en Unreal Engine. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#000000",
+            "#3c648b",
+            "#fdfdfd",
+            "#152a43",
+            "#76a9c7",
+            "#3c4c54",
+            "#cbc6cb",
+            "#211015"
+          ],
+          "id": "sobre-hell-is-us-239e6923",
+          "thumb": "sobres/hell-is-us/239e6923-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/239e6923.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Encuentro en el bosque",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/nJKyWe",
+          "notes": "Concept art de ambiente. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#070e21",
+            "#5c739c",
+            "#6ae3fa",
+            "#344343",
+            "#4c726c",
+            "#d3f6fc",
+            "#152c39",
+            "#5490b2"
+          ],
+          "id": "sobre-hell-is-us-b8b511f0",
+          "thumb": "sobres/hell-is-us/b8b511f0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/b8b511f0.webp",
+              "w": 1489,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Rémi con la alabarda y el dron",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/nJKyWe",
+          "notes": "Concept art de ambiente. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#5f98ac",
+            "#000000",
+            "#354b5c",
+            "#a7cad8",
+            "#2c3215",
+            "#4d737c",
+            "#161a06",
+            "#3b4b34"
+          ],
+          "id": "sobre-hell-is-us-bf2a7d76",
+          "thumb": "sobres/hell-is-us/bf2a7d76-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/bf2a7d76.webp",
+              "w": 1920,
+              "h": 1022
+            }
+          ]
+        },
+        {
+          "title": "El tanque en llamas y la criatura",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/nJKyWe",
+          "notes": "Concept art de ambiente. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#230b06",
+            "#ab330a",
+            "#898ea2",
+            "#f4a545",
+            "#634c44",
+            "#6a1b07",
+            "#a45b4c",
+            "#2d2f42"
+          ],
+          "id": "sobre-hell-is-us-12b7d6aa",
+          "thumb": "sobres/hell-is-us/12b7d6aa-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/12b7d6aa.webp",
+              "w": 1920,
+              "h": 1113
+            }
+          ]
+        },
+        {
+          "title": "Rémi con poncho, variantes",
+          "author": "Qian Ting Zhang",
+          "source": "https://www.artstation.com/artwork/K3KJ5G",
+          "notes": "Concept art de personaje. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#dfe1e1",
+            "#010101",
+            "#2a2a2c",
+            "#786e68",
+            "#bcb4ab",
+            "#5c4d3b",
+            "#8c5a46",
+            "#8c8c8b"
+          ],
+          "id": "sobre-hell-is-us-f3b5b296",
+          "thumb": "sobres/hell-is-us/f3b5b296-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/f3b5b296.webp",
+              "w": 1920,
+              "h": 1128
+            }
+          ]
+        },
+        {
+          "title": "Figura de capa roja y su espada",
+          "author": "Qian Ting Zhang",
+          "source": "https://www.artstation.com/artwork/K3KJ5G",
+          "notes": "Concept art de personaje. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#646963",
+            "#010101",
+            "#2c333b",
+            "#e5f1ed",
+            "#801a1e",
+            "#541315",
+            "#9b6a66",
+            "#a2a19f"
+          ],
+          "id": "sobre-hell-is-us-060f8491",
+          "thumb": "sobres/hell-is-us/060f8491-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/060f8491.webp",
+              "w": 1280,
+              "h": 1608
+            }
+          ]
+        },
+        {
+          "title": "Cuatro emociones, cuatro máscaras",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/zxZ1XD",
+          "notes": "Concept art de personaje, OMSIF. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#1d2007",
+            "#6c6a79",
+            "#000000",
+            "#d7d4e3",
+            "#3c423c",
+            "#cc9c30",
+            "#3a6dc6",
+            "#468941"
+          ],
+          "id": "sobre-hell-is-us-eea5d3b7",
+          "thumb": "sobres/hell-is-us/eea5d3b7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/eea5d3b7.webp",
+              "w": 1920,
+              "h": 741
+            }
+          ]
+        },
+        {
+          "title": "Rémi, el protagonista",
+          "author": "Sebastien Legrain",
+          "source": "https://www.artstation.com/artwork/QKvL58",
+          "notes": "Modelo 3D. Pelo de Manfred Fernandes y chaqueta de Alex Birkoff. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#293c4a",
+            "#c9ae8b",
+            "#000000",
+            "#7b634c",
+            "#576579",
+            "#9f886e",
+            "#2a1a0f",
+            "#bcc9d4"
+          ],
+          "id": "sobre-hell-is-us-6a7f910e",
+          "thumb": "sobres/hell-is-us/6a7f910e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/6a7f910e.webp",
+              "w": 1749,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Tania Alver",
+          "author": "Zeion-Jeremy Bernil",
+          "source": "https://www.artstation.com/artwork/y4OmOK",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#000000",
+            "#6c3b22",
+            "#c49b83",
+            "#392e23",
+            "#6b6343",
+            "#9b745c",
+            "#c9c7c2",
+            "#747d94"
+          ],
+          "id": "sobre-hell-is-us-9213d38e",
+          "thumb": "sobres/hell-is-us/9213d38e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/9213d38e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El interrogador",
+          "author": "Alex Birkoff",
+          "source": "https://www.artstation.com/artwork/P6wYXn",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#010203",
+            "#828eb1",
+            "#524d5a",
+            "#c4d5ed",
+            "#1f283d",
+            "#30549e",
+            "#7c747b",
+            "#a99e9c"
+          ],
+          "id": "sobre-hell-is-us-8cdb492e",
+          "thumb": "sobres/hell-is-us/8cdb492e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/8cdb492e.webp",
+              "w": 1280,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Militar de pelo gris, retrato",
+          "author": "Sebastien Legrain",
+          "source": "https://www.artstation.com/artwork/qJWEVe",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#0f2827",
+            "#bc927d",
+            "#010101",
+            "#6c4b3d",
+            "#64738b",
+            "#dcc4b3",
+            "#8d99ac",
+            "#333c4a"
+          ],
+          "id": "sobre-hell-is-us-ce8570c4",
+          "thumb": "sobres/hell-is-us/ce8570c4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/ce8570c4.webp",
+              "w": 1920,
+              "h": 2030
+            }
+          ]
+        },
+        {
+          "title": "Guardia de Phol",
+          "author": "Sebastien Legrain",
+          "source": "https://www.artstation.com/artwork/EzRDZ0",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#22252a",
+            "#937c6b",
+            "#4d5462",
+            "#d8c9b6",
+            "#725e54",
+            "#53433c",
+            "#afa08e",
+            "#727582"
+          ],
+          "id": "sobre-hell-is-us-efcf308f",
+          "thumb": "sobres/hell-is-us/efcf308f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/efcf308f.webp",
+              "w": 1604,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Hollow Walkers, tres tipos",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/NqWzoP",
+          "notes": "Concept art de criaturas: Protector, Negator y Controler. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#131214",
+            "#646b69",
+            "#e8e6e4",
+            "#413b3a",
+            "#9fa2a1",
+            "#c7c7c8",
+            "#878688",
+            "#562813"
+          ],
+          "id": "sobre-hell-is-us-3e683715",
+          "thumb": "sobres/hell-is-us/3e683715-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/3e683715.webp",
+              "w": 1920,
+              "h": 1178
+            }
+          ]
+        },
+        {
+          "title": "Hollow Walker Protector, variantes",
+          "author": "Qian Ting Zhang",
+          "source": "https://www.artstation.com/artwork/K3KJV9",
+          "notes": "Concept art de criaturas. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#010101",
+            "#565a5b",
+            "#fdfdfd",
+            "#322527",
+            "#ababab",
+            "#7c7c7c",
+            "#d3d3d3",
+            "#3d4244"
+          ],
+          "id": "sobre-hell-is-us-4808bdba",
+          "thumb": "sobres/hell-is-us/4808bdba-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/4808bdba.webp",
+              "w": 1920,
+              "h": 818
+            }
+          ]
+        },
+        {
+          "title": "Hollow Walker Protector, modelo",
+          "author": "Alex Birkoff",
+          "source": "https://www.artstation.com/artwork/a0l6X9",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#111721",
+            "#73757b",
+            "#cce1ee",
+            "#36424e",
+            "#a2a7b2",
+            "#000000",
+            "#7b8ca3",
+            "#262d39"
+          ],
+          "id": "sobre-hell-is-us-e6178270",
+          "thumb": "sobres/hell-is-us/e6178270-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/e6178270.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Bruma de la ira",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/0l0mew",
+          "notes": "Concept art de criaturas, Haze of Rage. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#0c0113",
+            "#8a1413",
+            "#531b22",
+            "#e2eced",
+            "#bd1d22",
+            "#835453",
+            "#23354c",
+            "#ca99db"
+          ],
+          "id": "sobre-hell-is-us-cfb8cf37",
+          "thumb": "sobres/hell-is-us/cfb8cf37-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/cfb8cf37.webp",
+              "w": 1920,
+              "h": 1175
+            }
+          ]
+        },
+        {
+          "title": "Bruma de la pena",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/YG3QOw",
+          "notes": "Concept art de criaturas, Haze of Grief. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#020202",
+            "#223d63",
+            "#6d84a4",
+            "#635a4d",
+            "#b4b4ab",
+            "#29251e",
+            "#8f9087",
+            "#455b74"
+          ],
+          "id": "sobre-hell-is-us-c86c1289",
+          "thumb": "sobres/hell-is-us/c86c1289-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/c86c1289.webp",
+              "w": 1920,
+              "h": 1494
+            }
+          ]
+        },
+        {
+          "title": "Bruma del terror",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/oJ5dlz",
+          "notes": "Concept art inicial, Haze of Terror. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#030403",
+            "#6a8a2b",
+            "#354b13",
+            "#84bb17",
+            "#232b06",
+            "#5c6b34",
+            "#4a545a",
+            "#364334"
+          ],
+          "id": "sobre-hell-is-us-03da0621",
+          "thumb": "sobres/hell-is-us/03da0621-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/03da0621.webp",
+              "w": 1920,
+              "h": 1318
+            }
+          ]
+        },
+        {
+          "title": "Bruma del éxtasis",
+          "author": "Frank Lorenzetti",
+          "source": "https://www.artstation.com/artwork/gReX8G",
+          "notes": "Concept art de criaturas, Haze of Ecstasy. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#060b09",
+            "#e4dd32",
+            "#7a751b",
+            "#b34111",
+            "#acaa2c",
+            "#6a3b2a",
+            "#ece9aa",
+            "#bd6f17"
+          ],
+          "id": "sobre-hell-is-us-d6ee0ca9",
+          "thumb": "sobres/hell-is-us/d6ee0ca9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/d6ee0ca9.webp",
+              "w": 1920,
+              "h": 861
+            }
+          ]
+        },
+        {
+          "title": "El caballero que llora",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/K3bB4G",
+          "notes": "Concept art de Vyssa Hills. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#202736",
+            "#745522",
+            "#57697a",
+            "#000000",
+            "#4c3a13",
+            "#3c4659",
+            "#7d8d98",
+            "#a37b5b"
+          ],
+          "grande": true,
+          "id": "sobre-hell-is-us-679449ca",
+          "thumb": "sobres/hell-is-us/679449ca-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/679449ca.webp",
+              "w": 1920,
+              "h": 1385
+            }
+          ]
+        },
+        {
+          "title": "La torre de Marastan",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/4NKq62",
+          "notes": "Concept art de Marastan. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#1c2a0d",
+            "#6b9374",
+            "#3a5136",
+            "#000000",
+            "#a5bea9",
+            "#477856",
+            "#95a18b",
+            "#323c23"
+          ],
+          "id": "sobre-hell-is-us-f4e16f58",
+          "thumb": "sobres/hell-is-us/f4e16f58-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/f4e16f58.webp",
+              "w": 1920,
+              "h": 1458
+            }
+          ]
+        },
+        {
+          "title": "Ruinas en la niebla",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/0lwrBV",
+          "notes": "Concept art de Plains of Mist. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#010100",
+            "#cbc9be",
+            "#64645c",
+            "#392f1a",
+            "#919554",
+            "#8b8b85",
+            "#b0ac9f",
+            "#4c4b3b"
+          ],
+          "id": "sobre-hell-is-us-882f439b",
+          "thumb": "sobres/hell-is-us/882f439b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/882f439b.webp",
+              "w": 1920,
+              "h": 1055
+            }
+          ]
+        },
+        {
+          "title": "Luz en el pozo de piedra",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/98q6lN",
+          "notes": "Concept art de escenario. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#000100",
+            "#34637c",
+            "#1c2c3c",
+            "#fffffc",
+            "#839bac",
+            "#cbc5bb",
+            "#274660",
+            "#53849a"
+          ],
+          "id": "sobre-hell-is-us-e4a46563",
+          "thumb": "sobres/hell-is-us/e4a46563-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/e4a46563.webp",
+              "w": 1600,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Bosque de hojas rojas",
+          "author": "Nicolas Francoeur",
+          "source": "https://www.artstation.com/artwork/98q6lN",
+          "notes": "Concept art de escenario. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#4d8bc8",
+            "#090f28",
+            "#275176",
+            "#16334a",
+            "#79add9",
+            "#3b6dab",
+            "#000000",
+            "#3b648b"
+          ],
+          "id": "sobre-hell-is-us-b70cb8bc",
+          "thumb": "sobres/hell-is-us/b70cb8bc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/b70cb8bc.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Sala inundada de la forja",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/XJQY1n",
+          "notes": "Concept art de Lymbic Forge. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#020202",
+            "#445354",
+            "#242b2c",
+            "#e9ebe5",
+            "#8c8d8c",
+            "#585629",
+            "#6b7474",
+            "#b4b9bb"
+          ],
+          "id": "sobre-hell-is-us-0343d562",
+          "thumb": "sobres/hell-is-us/0343d562-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/0343d562.webp",
+              "w": 1920,
+              "h": 1015
+            }
+          ]
+        },
+        {
+          "title": "La iglesia del pueblo",
+          "author": "Frank Lorenzetti",
+          "source": "https://www.artstation.com/artwork/XJr9n0",
+          "notes": "Concept art de escenario. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#010101",
+            "#577e88",
+            "#a2b9be",
+            "#2d4145",
+            "#656143",
+            "#998f69",
+            "#e3dbc9",
+            "#211b0f"
+          ],
+          "id": "sobre-hell-is-us-9360d893",
+          "thumb": "sobres/hell-is-us/9360d893-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/9360d893.webp",
+              "w": 1920,
+              "h": 977
+            }
+          ]
+        },
+        {
+          "title": "La forja del pueblo",
+          "author": "Guy England",
+          "source": "https://www.artstation.com/artwork/YG3QaV",
+          "notes": "Concept art de escenario. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#ade1e5",
+            "#18240e",
+            "#42838d",
+            "#79b1b6",
+            "#244c5a",
+            "#010101",
+            "#3c5b4c",
+            "#433d33"
+          ],
+          "id": "sobre-hell-is-us-31478805",
+          "thumb": "sobres/hell-is-us/31478805-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/31478805.webp",
+              "w": 1920,
+              "h": 1140
+            }
+          ]
+        },
+        {
+          "title": "Talju, ciudad en guerra",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/mAenEd",
+          "notes": "Concept art de Talju. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#dd7b14",
+            "#110e04",
+            "#ecb324",
+            "#8c440c",
+            "#4c320c",
+            "#a97919",
+            "#ba5e18",
+            "#6c4a1d"
+          ],
+          "grande": true,
+          "id": "sobre-hell-is-us-a681d926",
+          "thumb": "sobres/hell-is-us/a681d926-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/a681d926.webp",
+              "w": 1920,
+              "h": 835
+            }
+          ]
+        },
+        {
+          "title": "Accidente en el túnel",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/GvlJrQ",
+          "notes": "Concept art de Acasa Marshes. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#1b0302",
+            "#a42b0b",
+            "#642313",
+            "#f5ac24",
+            "#d55b23",
+            "#85490b",
+            "#ec8313",
+            "#8c8592"
+          ],
+          "id": "sobre-hell-is-us-52436cdf",
+          "thumb": "sobres/hell-is-us/52436cdf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/52436cdf.webp",
+              "w": 1920,
+              "h": 1093
+            }
+          ]
+        },
+        {
+          "title": "La biblioteca de Lethe",
+          "author": "Pierre-Alexis Bouquin",
+          "source": "https://www.artstation.com/artwork/L4PB4l",
+          "notes": "Concept art de Lethe Library. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#020201",
+            "#dec422",
+            "#794609",
+            "#ad830d",
+            "#432c06",
+            "#f8f477",
+            "#2a150b",
+            "#e4e4e4"
+          ],
+          "id": "sobre-hell-is-us-d205f6fe",
+          "thumb": "sobres/hell-is-us/d205f6fe-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/d205f6fe.webp",
+              "w": 1920,
+              "h": 864
+            }
+          ]
+        },
+        {
+          "title": "El árbol bajo el arco",
+          "author": "Antoine Brunelle",
+          "source": "https://www.artstation.com/artwork/WXW9rQ",
+          "notes": "Captura del juego, Talju. Trabajo de iluminación. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#180f05",
+            "#d4830a",
+            "#7c2b02",
+            "#fcdb37",
+            "#ab5c0d",
+            "#4a1f03",
+            "#f2af12",
+            "#d7c9b7"
+          ],
+          "id": "sobre-hell-is-us-5c4ddd90",
+          "thumb": "sobres/hell-is-us/5c4ddd90-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/5c4ddd90.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Casa en ruinas de noche",
+          "author": "Antoine Brunelle",
+          "source": "https://www.artstation.com/artwork/XJQ9bl",
+          "notes": "Captura del juego, Acasa Marshes. Trabajo de iluminación. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#1e324d",
+            "#355780",
+            "#0e1114",
+            "#8790a8",
+            "#5c5d4c",
+            "#3b3b34",
+            "#5b6c8c",
+            "#717e7d"
+          ],
+          "id": "sobre-hell-is-us-ca5ea1cf",
+          "thumb": "sobres/hell-is-us/ca5ea1cf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/ca5ea1cf.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Cinco espadas",
+          "author": "Guy England",
+          "source": "https://www.artstation.com/artwork/V2OQg4",
+          "notes": "Concept art de armas. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#11212e",
+            "#b7c4c8",
+            "#3c4349",
+            "#000000",
+            "#768481",
+            "#5a5b55",
+            "#97a1a2",
+            "#d8dee0"
+          ],
+          "id": "sobre-hell-is-us-6e1fa4f8",
+          "thumb": "sobres/hell-is-us/6e1fa4f8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/6e1fa4f8.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Cuatro espadas, modelo",
+          "author": "Sebastien Legrain",
+          "source": "https://www.artstation.com/artwork/GvwZDV",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#010101",
+            "#365c73",
+            "#f6f9f9",
+            "#1d2a33",
+            "#59492e",
+            "#326235",
+            "#a3a4a4",
+            "#c5d2d2"
+          ],
+          "id": "sobre-hell-is-us-18fd6f9f",
+          "thumb": "sobres/hell-is-us/18fd6f9f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/18fd6f9f.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "El blindado APC",
+          "author": "Philippe Poirier",
+          "source": "https://www.artstation.com/artwork/5WR8ZW",
+          "notes": "Modelo 3D del juego. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#010101",
+            "#625d55",
+            "#2c2a25",
+            "#a5a19a",
+            "#44402e",
+            "#817f7a",
+            "#c4cacc",
+            "#191613"
+          ],
+          "id": "sobre-hell-is-us-55161ecc",
+          "thumb": "sobres/hell-is-us/55161ecc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/55161ecc.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El dron, línea",
+          "author": "Frank Lorenzetti",
+          "source": "https://www.artstation.com/artwork/zxZoOD",
+          "notes": "Concept art. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#ffffff",
+            "#000000",
+            "#ababab",
+            "#d4d4d4",
+            "#838383",
+            "#6c6c6c",
+            "#bcbcbc",
+            "#ebebeb"
+          ],
+          "id": "sobre-hell-is-us-b1db1ce4",
+          "thumb": "sobres/hell-is-us/b1db1ce4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/b1db1ce4.webp",
+              "w": 1920,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Mural de la iglesia",
+          "author": "Qian Ting Zhang",
+          "source": "https://www.artstation.com/artwork/OvQJkk",
+          "notes": "Ilustración para la iglesia de Jeljin. Hell is Us (2025), Rogue Factor. Dirección creativa: Jonathan Jacques-Belletête.",
+          "colors": [
+            "#a21d11",
+            "#ebd9ad",
+            "#34447b",
+            "#000000",
+            "#5c0710",
+            "#ac7b54",
+            "#db3c2d",
+            "#2a2d3a"
+          ],
+          "id": "sobre-hell-is-us-5400fae8",
+          "thumb": "sobres/hell-is-us/5400fae8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/hell-is-us/5400fae8.webp",
+              "w": 1920,
+              "h": 1056
+            }
+          ]
+        }
+      ]
     }
   ]
 }
