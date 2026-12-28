@@ -6661,6 +6661,41 @@
           "h": 1460
         }
       ]
+    },
+    {
+      "id": "add-normal-edge-decal-b7423292",
+      "title": "Add normal Edge Decal",
+      "author": "Leonardo Lezo",
+      "source": "https://es.pinterest.com/pin/549017010821451908/",
+      "channel": "Guías",
+      "tags": [
+        "enviroment",
+        "tips",
+        "guide",
+        "normal decals",
+        "ue",
+        "blender"
+      ],
+      "notes": "How to add normal edge decal on your model",
+      "date": "2026-12-28T11:45:02.398Z",
+      "colors": [
+        "#625c54",
+        "#7b7af8",
+        "#b6c1c5",
+        "#252525",
+        "#4f7c49",
+        "#be706c",
+        "#838a8e",
+        "#513a1e"
+      ],
+      "thumb": "imagenes/add-normal-edge-decal-b7423292/mini-ef6f24e5.webp",
+      "images": [
+        {
+          "src": "imagenes/add-normal-edge-decal-b7423292/2aa69251.webp",
+          "w": 533,
+          "h": 2400
+        }
+      ]
     }
   ]
 }
