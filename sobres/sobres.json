@@ -12700,6 +12700,1036 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cyberpunk-2077",
+      "nombre": "Cyberpunk 2077",
+      "categoria": "videojuegos",
+      "detalle": "CD Projekt Red, 2020",
+      "texto": "Night City vende sueños en neón y cobra en carne: amarillo a gritos, cromo bajo la piel, megaedificios que tapan el cielo y bandas con su propio color.",
+      "sobre": "sobres/cyberpunk-2077/sobre-5196cef5.svg",
+      "colors": [
+        "#f3ec01",
+        "#1b140b",
+        "#d92501",
+        "#7e715e",
+        "#891bdb",
+        "#411292",
+        "#d0d5dc",
+        "#940d01"
+      ],
+      "portada": {
+        "src": "sobres/cyberpunk-2077/61820c5a.webp",
+        "x": 0.67,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "V, primer plano de la portada",
+          "author": "Artur Tarnowski",
+          "source": "https://www.artstation.com/artwork/PobJmZ",
+          "notes": "Arte promocional. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#f4ec01",
+            "#a37b5b",
+            "#2a1513",
+            "#2a5c94",
+            "#5bc4ed",
+            "#623e32",
+            "#a39a34",
+            "#bc523b"
+          ],
+          "grande": true,
+          "id": "sobre-cyberpunk-2077-c018edbc",
+          "thumb": "sobres/cyberpunk-2077/c018edbc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/c018edbc.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "V, hombre y mujer",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/nYLqQr",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#f3ec00",
+            "#1c0612",
+            "#9c7b5c",
+            "#56acdc",
+            "#5b3b2b",
+            "#d0c604",
+            "#d8bc93",
+            "#9c952c"
+          ],
+          "id": "sobre-cyberpunk-2077-61820c5a",
+          "thumb": "sobres/cyberpunk-2077/61820c5a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/61820c5a.webp",
+              "w": 1920,
+              "h": 1055
+            }
+          ]
+        },
+        {
+          "title": "V en el metro",
+          "author": "Artur Tarnowski",
+          "source": "https://www.artstation.com/artwork/VgkkE5",
+          "notes": "Arte promocional. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#230606",
+            "#e8a637",
+            "#726d5b",
+            "#b54b33",
+            "#9ab6b3",
+            "#4a3e33",
+            "#e8ef95",
+            "#a57a42"
+          ],
+          "id": "sobre-cyberpunk-2077-31d2facd",
+          "thumb": "sobres/cyberpunk-2077/31d2facd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/31d2facd.webp",
+              "w": 1920,
+              "h": 1358
+            }
+          ]
+        },
+        {
+          "title": "Japantown desde lo alto",
+          "author": "Sergey Glushakov",
+          "source": "https://www.artstation.com/artwork/18WWDX",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#0c1629",
+            "#9b444c",
+            "#3d8384",
+            "#ce58ce",
+            "#4c3c84",
+            "#2c4b54",
+            "#633c4b",
+            "#8c4293"
+          ],
+          "grande": true,
+          "id": "sobre-cyberpunk-2077-5bef6e51",
+          "thumb": "sobres/cyberpunk-2077/5bef6e51-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/5bef6e51.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Johnny Silverhand",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/GaVKWN",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#aa9e9c",
+            "#010010",
+            "#5b534d",
+            "#847c75",
+            "#e4c1ad",
+            "#282731",
+            "#f6e5db",
+            "#cf1119"
+          ],
+          "id": "sobre-cyberpunk-2077-020deaaf",
+          "thumb": "sobres/cyberpunk-2077/020deaaf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/020deaaf.webp",
+              "w": 1920,
+              "h": 1255
+            }
+          ]
+        },
+        {
+          "title": "Johnny Silverhand, tatuajes y brazo",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/GaVKWN",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#aaa19c",
+            "#010010",
+            "#6d5245",
+            "#747a83",
+            "#2b2e32",
+            "#dcdce2",
+            "#5e2024",
+            "#937463"
+          ],
+          "id": "sobre-cyberpunk-2077-a0f7beb3",
+          "thumb": "sobres/cyberpunk-2077/a0f7beb3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/a0f7beb3.webp",
+              "w": 1920,
+              "h": 1111
+            }
+          ]
+        },
+        {
+          "title": "Johnny Silverhand, variantes",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/GaVKWN",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#8c959b",
+            "#010010",
+            "#594f55",
+            "#40171c",
+            "#d3b3a3",
+            "#854540",
+            "#657073",
+            "#2c383d"
+          ],
+          "id": "sobre-cyberpunk-2077-a74213a8",
+          "thumb": "sobres/cyberpunk-2077/a74213a8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/a74213a8.webp",
+              "w": 1920,
+              "h": 739
+            }
+          ]
+        },
+        {
+          "title": "Evelyn Parker",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/3dx40B",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#6b7079",
+            "#180411",
+            "#3c3b34",
+            "#dabaa5",
+            "#ac8562",
+            "#9b4452",
+            "#a36c73",
+            "#a2aca5"
+          ],
+          "id": "sobre-cyberpunk-2077-6b9b54f3",
+          "thumb": "sobres/cyberpunk-2077/6b9b54f3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/6b9b54f3.webp",
+              "w": 1920,
+              "h": 1102
+            }
+          ]
+        },
+        {
+          "title": "Rogue joven, vestuario",
+          "author": "Marek Madej",
+          "source": "https://www.artstation.com/artwork/Ga3Jza",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#28190d",
+            "#e4e545",
+            "#b49285",
+            "#426c6d",
+            "#a28f05",
+            "#3d434a",
+            "#85645a",
+            "#c9bd2c"
+          ],
+          "id": "sobre-cyberpunk-2077-f446c548",
+          "thumb": "sobres/cyberpunk-2077/f446c548-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/f446c548.webp",
+              "w": 1920,
+              "h": 1001
+            }
+          ]
+        },
+        {
+          "title": "Rogue mayor",
+          "author": "Marek Madej",
+          "source": "https://www.artstation.com/artwork/Ga3Jza",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#2b140e",
+            "#a4a5a9",
+            "#545d62",
+            "#2e3c41",
+            "#93645c",
+            "#5b392d",
+            "#e6ddd9",
+            "#020111"
+          ],
+          "id": "sobre-cyberpunk-2077-eee7f1e9",
+          "thumb": "sobres/cyberpunk-2077/eee7f1e9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/eee7f1e9.webp",
+              "w": 1920,
+              "h": 1122
+            }
+          ]
+        },
+        {
+          "title": "Club de neón",
+          "author": "Alicja Uzarowska",
+          "source": "https://www.artstation.com/artwork/R3eJar",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#3c1ccc",
+            "#eb35e4",
+            "#0a0314",
+            "#8c1ada",
+            "#23048b",
+            "#2dadf8",
+            "#f6bcf2",
+            "#621389"
+          ],
+          "id": "sobre-cyberpunk-2077-9a80e442",
+          "thumb": "sobres/cyberpunk-2077/9a80e442-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/9a80e442.webp",
+              "w": 1920,
+              "h": 936
+            }
+          ]
+        },
+        {
+          "title": "Dollhouse",
+          "author": "Bogna Gawrońska",
+          "source": "https://www.artstation.com/artwork/lxlLDV",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#0e032a",
+            "#5b2c8b",
+            "#ba43c7",
+            "#532354",
+            "#8b266d",
+            "#896ead",
+            "#9549a5",
+            "#ea9acb"
+          ],
+          "id": "sobre-cyberpunk-2077-0485a9eb",
+          "thumb": "sobres/cyberpunk-2077/0485a9eb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/0485a9eb.webp",
+              "w": 1920,
+              "h": 949
+            }
+          ]
+        },
+        {
+          "title": "El Coyote Cojo",
+          "author": "Bogna Gawrońska",
+          "source": "https://www.artstation.com/artwork/lxlLDV",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#0b010a",
+            "#8b0c0b",
+            "#557a3b",
+            "#5b0406",
+            "#73c421",
+            "#3a4416",
+            "#bd5407",
+            "#733d19"
+          ],
+          "id": "sobre-cyberpunk-2077-b344c55c",
+          "thumb": "sobres/cyberpunk-2077/b344c55c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/b344c55c.webp",
+              "w": 1920,
+              "h": 899
+            }
+          ]
+        },
+        {
+          "title": "Puesto de los Tyger Claws",
+          "author": "Sergey Glushakov",
+          "source": "https://www.artstation.com/artwork/18WWDX",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#0e0f29",
+            "#bb3449",
+            "#641d2a",
+            "#ca9b9b",
+            "#33636b",
+            "#9c6562",
+            "#34333c",
+            "#549c9b"
+          ],
+          "id": "sobre-cyberpunk-2077-552abccd",
+          "thumb": "sobres/cyberpunk-2077/552abccd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/552abccd.webp",
+              "w": 1920,
+              "h": 1085
+            }
+          ]
+        },
+        {
+          "title": "Coyoacán",
+          "author": "Sergey Glushakov",
+          "source": "https://www.artstation.com/artwork/18WWDX",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#231720",
+            "#5b826d",
+            "#ea6c9c",
+            "#f9ede5",
+            "#744543",
+            "#9b7cc9",
+            "#e1cc2c",
+            "#ad8b7b"
+          ],
+          "id": "sobre-cyberpunk-2077-0df21f92",
+          "thumb": "sobres/cyberpunk-2077/0df21f92-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/0df21f92.webp",
+              "w": 1920,
+              "h": 952
+            }
+          ]
+        },
+        {
+          "title": "Emboscada en Watson",
+          "author": "Sergey Glushakov",
+          "source": "https://www.artstation.com/artwork/18WWDX",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#ee2c51",
+            "#1b3c4a",
+            "#832533",
+            "#f2f7f2",
+            "#538b8c",
+            "#01010d",
+            "#b4333d",
+            "#441721"
+          ],
+          "id": "sobre-cyberpunk-2077-b6d809a5",
+          "thumb": "sobres/cyberpunk-2077/b6d809a5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/b6d809a5.webp",
+              "w": 1920,
+              "h": 952
+            }
+          ]
+        },
+        {
+          "title": "Desfile Dashi, farolillos",
+          "author": "Ilya Ivanov",
+          "source": "https://www.artstation.com/artwork/WKz3kG",
+          "notes": "Escenario del juego. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#932504",
+            "#234e59",
+            "#f6eabe",
+            "#ba9663",
+            "#230e05",
+            "#d1431c",
+            "#5c939c",
+            "#581d08"
+          ],
+          "id": "sobre-cyberpunk-2077-99f3e33c",
+          "thumb": "sobres/cyberpunk-2077/99f3e33c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/99f3e33c.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "title": "Desfile Dashi, fuegos artificiales",
+          "author": "Ilya Ivanov",
+          "source": "https://www.artstation.com/artwork/WKz3kG",
+          "notes": "Escenario del juego. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#052d33",
+            "#5a86a3",
+            "#f3cc8d",
+            "#9b5449",
+            "#2c6274",
+            "#b3c5d4",
+            "#010010",
+            "#cd9a9b"
+          ],
+          "grande": true,
+          "id": "sobre-cyberpunk-2077-bbcd6d46",
+          "thumb": "sobres/cyberpunk-2077/bbcd6d46-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/bbcd6d46.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "title": "Charter Hill a vista de pájaro",
+          "author": "Marthe Jonkers",
+          "source": "https://www.artstation.com/artwork/aYB1e9",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#17292e",
+            "#74827c",
+            "#e6ead4",
+            "#b3b5a3",
+            "#4e6165",
+            "#42443d",
+            "#080703",
+            "#939584"
+          ],
+          "id": "sobre-cyberpunk-2077-0689bb6c",
+          "thumb": "sobres/cyberpunk-2077/0689bb6c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/0689bb6c.webp",
+              "w": 1920,
+              "h": 988
+            }
+          ]
+        },
+        {
+          "title": "Arroyo entre la niebla",
+          "author": "Ward Lindhout",
+          "source": "https://www.artstation.com/artwork/8wb0kG",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#220a0a",
+            "#83ac8d",
+            "#546244",
+            "#abe1be",
+            "#343926",
+            "#a18b4d",
+            "#6a8475",
+            "#7b744c"
+          ],
+          "id": "sobre-cyberpunk-2077-4e722d8e",
+          "thumb": "sobres/cyberpunk-2077/4e722d8e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/4e722d8e.webp",
+              "w": 1920,
+              "h": 794
+            }
+          ]
+        },
+        {
+          "title": "Campos petrolíferos",
+          "author": "Ward Lindhout",
+          "source": "https://www.artstation.com/artwork/8wb0kG",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#26383c",
+            "#190504",
+            "#43566a",
+            "#746c55",
+            "#534b44",
+            "#9c8b5c",
+            "#646c7a",
+            "#17232a"
+          ],
+          "id": "sobre-cyberpunk-2077-9999d10b",
+          "thumb": "sobres/cyberpunk-2077/9999d10b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/9999d10b.webp",
+              "w": 1920,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "Pacifica, paseo marítimo",
+          "author": "Marta Leydy",
+          "source": "https://www.artstation.com/artwork/R3eJze",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#4b747a",
+            "#2c1f24",
+            "#dee2c1",
+            "#a4927c",
+            "#010010",
+            "#444b43",
+            "#bcbaaa",
+            "#5d8540"
+          ],
+          "id": "sobre-cyberpunk-2077-c70917d6",
+          "thumb": "sobres/cyberpunk-2077/c70917d6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/c70917d6.webp",
+              "w": 1920,
+              "h": 849
+            }
+          ]
+        },
+        {
+          "title": "Pacifica, calle abandonada",
+          "author": "Marta Leydy",
+          "source": "https://www.artstation.com/artwork/R3eJze",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#130c23",
+            "#9ebad9",
+            "#6d5a44",
+            "#a38b6b",
+            "#39363a",
+            "#326b72",
+            "#772d1b",
+            "#9197a1"
+          ],
+          "id": "sobre-cyberpunk-2077-2b49aaeb",
+          "thumb": "sobres/cyberpunk-2077/2b49aaeb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/2b49aaeb.webp",
+              "w": 1920,
+              "h": 849
+            }
+          ]
+        },
+        {
+          "title": "Distrito industrial norte",
+          "author": "Marta Leydy",
+          "source": "https://www.artstation.com/artwork/w6qBYY",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#c28d3b",
+            "#42251a",
+            "#abbeb2",
+            "#6d694c",
+            "#010010",
+            "#a59b73",
+            "#718e8d",
+            "#cf0e16"
+          ],
+          "id": "sobre-cyberpunk-2077-7a901285",
+          "thumb": "sobres/cyberpunk-2077/7a901285-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/7a901285.webp",
+              "w": 1920,
+              "h": 823
+            }
+          ]
+        },
+        {
+          "title": "Megaedificio 11",
+          "author": "Krzysztof Olborski",
+          "source": "https://www.artstation.com/artwork/WmWPDQ",
+          "notes": "Escenario del juego. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#5e93b1",
+            "#ede9dd",
+            "#010010",
+            "#334552",
+            "#abbdc4",
+            "#2a6586",
+            "#747473",
+            "#9c998f"
+          ],
+          "id": "sobre-cyberpunk-2077-a91e1c3c",
+          "thumb": "sobres/cyberpunk-2077/a91e1c3c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/a91e1c3c.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Megaedificio 10 desde abajo",
+          "author": "Krzysztof Olborski",
+          "source": "https://www.artstation.com/artwork/WmWPDQ",
+          "notes": "Escenario del juego. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#14210d",
+            "#e2e7e6",
+            "#957255",
+            "#3ca2b6",
+            "#6c2c21",
+            "#3c4b52",
+            "#e6b892",
+            "#94ced2"
+          ],
+          "id": "sobre-cyberpunk-2077-0e373ece",
+          "thumb": "sobres/cyberpunk-2077/0e373ece-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/0e373ece.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Muelle de Arasaka",
+          "author": "Lukasz Sprada",
+          "source": "https://www.artstation.com/artwork/NxeGGd",
+          "notes": "Escenario del juego. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#f2dec2",
+            "#3a2b15",
+            "#cd5521",
+            "#93725b",
+            "#d3a57a",
+            "#0a0413",
+            "#634b34",
+            "#cdbba5"
+          ],
+          "id": "sobre-cyberpunk-2077-6e4cec59",
+          "thumb": "sobres/cyberpunk-2077/6e4cec59-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/6e4cec59.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Med-Tech sobre los suburbios",
+          "author": "James Daly III",
+          "source": "https://www.artstation.com/artwork/Xnzvw3",
+          "notes": "Concept art de preproducción (2013-2014). Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#454125",
+            "#b3b29d",
+            "#7a7454",
+            "#faf6e4",
+            "#9e4b4b",
+            "#190f03",
+            "#7d918e",
+            "#723c2c"
+          ],
+          "grande": true,
+          "id": "sobre-cyberpunk-2077-5f9260a5",
+          "thumb": "sobres/cyberpunk-2077/5f9260a5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/5f9260a5.webp",
+              "w": 1920,
+              "h": 1019
+            }
+          ]
+        },
+        {
+          "title": "Bienvenidos a Dogtown",
+          "author": "Marthe Jonkers",
+          "source": "https://www.artstation.com/artwork/g0dnJG",
+          "notes": "Concept art. Phantom Liberty (2023), expansión de Cyberpunk 2077, CD Projekt Red.",
+          "colors": [
+            "#ebddb2",
+            "#1e2531",
+            "#8a8266",
+            "#525245",
+            "#000000",
+            "#bcb18e",
+            "#3b3d42",
+            "#c4cd2b"
+          ],
+          "id": "sobre-cyberpunk-2077-b3e9f164",
+          "thumb": "sobres/cyberpunk-2077/b3e9f164-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/b3e9f164.webp",
+              "w": 1920,
+              "h": 899
+            }
+          ]
+        },
+        {
+          "title": "Vestíbulo del Black Sapphire",
+          "author": "Ward Lindhout",
+          "source": "https://www.artstation.com/artwork/04mzxy",
+          "notes": "Concept art. Phantom Liberty (2023), expansión de Cyberpunk 2077, CD Projekt Red.",
+          "colors": [
+            "#160608",
+            "#eae54b",
+            "#646243",
+            "#bd9b3c",
+            "#3c2a0d",
+            "#dec259",
+            "#9b926e",
+            "#dddab3"
+          ],
+          "id": "sobre-cyberpunk-2077-040d8312",
+          "thumb": "sobres/cyberpunk-2077/040d8312-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/040d8312.webp",
+              "w": 1920,
+              "h": 1005
+            }
+          ]
+        },
+        {
+          "title": "Cynosure, instalación interior",
+          "author": "Simon Besombes",
+          "source": "https://www.artstation.com/artwork/Za2Qqw",
+          "notes": "Escenario del juego. Phantom Liberty (2023), expansión de Cyberpunk 2077, CD Projekt Red.",
+          "colors": [
+            "#1c0704",
+            "#9c2629",
+            "#df3b59",
+            "#036274",
+            "#5b2522",
+            "#fc93c3",
+            "#7e7d38",
+            "#013b43"
+          ],
+          "id": "sobre-cyberpunk-2077-91271f32",
+          "thumb": "sobres/cyberpunk-2077/91271f32-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/91271f32.webp",
+              "w": 1920,
+              "h": 800
+            }
+          ]
+        },
+        {
+          "title": "Wakako Okada",
+          "author": "Marek Brzezinski",
+          "source": "https://www.artstation.com/artwork/D5zvb9",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#837557",
+            "#1c0514",
+            "#ead3bc",
+            "#5a4444",
+            "#c5a28d",
+            "#312f33",
+            "#a48373",
+            "#666054"
+          ],
+          "id": "sobre-cyberpunk-2077-411a6253",
+          "thumb": "sobres/cyberpunk-2077/411a6253-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/411a6253.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Gente de Night City",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/LeKXl5",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#0c0d1a",
+            "#c10f95",
+            "#ca8e75",
+            "#832d32",
+            "#0495aa",
+            "#ebe44a",
+            "#ec74b1",
+            "#52322d"
+          ],
+          "id": "sobre-cyberpunk-2077-e9dbedff",
+          "thumb": "sobres/cyberpunk-2077/e9dbedff-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/e9dbedff.webp",
+              "w": 1920,
+              "h": 1232
+            }
+          ]
+        },
+        {
+          "title": "Traje de netrunner",
+          "author": "Lea Leonowicz",
+          "source": "https://www.artstation.com/artwork/wJ1OyZ",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#e30c00",
+            "#010000",
+            "#741213",
+            "#f05e00",
+            "#a30100",
+            "#9a654b",
+            "#4b0a09",
+            "#63432d"
+          ],
+          "id": "sobre-cyberpunk-2077-a8a9cf5f",
+          "thumb": "sobres/cyberpunk-2077/a8a9cf5f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/a8a9cf5f.webp",
+              "w": 1920,
+              "h": 1917
+            }
+          ]
+        },
+        {
+          "title": "Armadura mecanizada",
+          "author": "James Daly III",
+          "source": "https://www.artstation.com/artwork/v2x8PD",
+          "notes": "Concept art de preproducción (2013-2014). Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#2c9bcb",
+            "#131629",
+            "#e47293",
+            "#c4fcfd",
+            "#5cd3f3",
+            "#8b505f",
+            "#2b6473",
+            "#8bb5c3"
+          ],
+          "id": "sobre-cyberpunk-2077-7dbcddd8",
+          "thumb": "sobres/cyberpunk-2077/7dbcddd8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/7dbcddd8.webp",
+              "w": 1235,
+              "h": 1500
+            }
+          ]
+        },
+        {
+          "title": "Maelstrom, póster",
+          "author": "Michal Dziekan",
+          "source": "https://www.artstation.com/artwork/8eZOKE",
+          "notes": "Póster oficial de la serie de bandas de Night City. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#151730",
+            "#f50641",
+            "#831333",
+            "#5d5e71",
+            "#bb0c39",
+            "#343e59",
+            "#5b132d",
+            "#858d99"
+          ],
+          "id": "sobre-cyberpunk-2077-8ab7e091",
+          "thumb": "sobres/cyberpunk-2077/8ab7e091-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/8ab7e091.webp",
+              "w": 1120,
+              "h": 1600
+            }
+          ]
+        },
+        {
+          "title": "Grafitis de Maelstrom",
+          "author": "Alicja Uzarowska",
+          "source": "https://www.artstation.com/artwork/0n5DZ5",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#633642",
+            "#06101a",
+            "#d3c4c5",
+            "#4c0a0b",
+            "#85817d",
+            "#43333b",
+            "#83545b",
+            "#760e18"
+          ],
+          "id": "sobre-cyberpunk-2077-b6fc76bd",
+          "thumb": "sobres/cyberpunk-2077/b6fc76bd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/b6fc76bd.webp",
+              "w": 1920,
+              "h": 793
+            }
+          ]
+        },
+        {
+          "title": "Militech Manticore",
+          "author": "Ben Andrews",
+          "source": "https://www.artstation.com/artwork/q9aJOR",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#bacbda",
+            "#454442",
+            "#1c070b",
+            "#dceb4e",
+            "#eceef9",
+            "#5c6c79",
+            "#969fb0",
+            "#4b4c14"
+          ],
+          "id": "sobre-cyberpunk-2077-7fbe4341",
+          "thumb": "sobres/cyberpunk-2077/7fbe4341-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/7fbe4341.webp",
+              "w": 1920,
+              "h": 1091
+            }
+          ]
+        },
+        {
+          "title": "Rayfield Caliburn",
+          "author": "Paul Breshke",
+          "source": "https://www.artstation.com/artwork/nY5EyK",
+          "notes": "Concept 3D. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#251e0e",
+            "#bbd207",
+            "#6d7b7a",
+            "#3e4549",
+            "#b6c9c4",
+            "#bb926b",
+            "#94ad12",
+            "#755846"
+          ],
+          "id": "sobre-cyberpunk-2077-918bced0",
+          "thumb": "sobres/cyberpunk-2077/918bced0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/918bced0.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Tsunami Kyubi",
+          "author": "Ben Andrews",
+          "source": "https://www.artstation.com/artwork/dKyODw",
+          "notes": "Concept art. Cyberpunk 2077 (2020), CD Projekt Red.",
+          "colors": [
+            "#1b1c05",
+            "#3486ab",
+            "#ae7a33",
+            "#262e4a",
+            "#bbc62a",
+            "#654126",
+            "#837d7b",
+            "#535454"
+          ],
+          "id": "sobre-cyberpunk-2077-067f0ac9",
+          "thumb": "sobres/cyberpunk-2077/067f0ac9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/cyberpunk-2077/067f0ac9.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        }
+      ]
     }
   ]
 }
