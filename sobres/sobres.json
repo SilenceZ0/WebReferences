@@ -13730,6 +13730,1035 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kingdom-come-deliverance-ii",
+      "nombre": "Kingdom Come: Deliverance II",
+      "categoria": "videojuegos",
+      "detalle": "Warhorse Studios, 2025",
+      "texto": "Bohemia, 1403, sin magia ni dragones: bosques con luz de verdad, barro, heráldica y acero con peso. Óleo del XIX para los paisajes y códice medieval para los mapas.",
+      "sobre": "sobres/kingdom-come-deliverance-ii/sobre-a885b244.svg",
+      "colors": [
+        "#9d8c5a",
+        "#220e09",
+        "#b4cbeb",
+        "#6b3936",
+        "#556a7c",
+        "#d2c39c",
+        "#3b4c2b",
+        "#021e7c"
+      ],
+      "portada": {
+        "src": "sobres/kingdom-come-deliverance-ii/58db6f40.webp",
+        "x": 0.52,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "La batalla, ilustración de portada",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/RKGRGv",
+          "notes": "Arte promocional. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#25220e",
+            "#d2ccac",
+            "#577b8b",
+            "#7ea0a6",
+            "#455245",
+            "#96926a",
+            "#7c837b",
+            "#a5b9af"
+          ],
+          "grande": true,
+          "id": "sobre-kingdom-come-deliverance-ii-1327a354",
+          "thumb": "sobres/kingdom-come-deliverance-ii/1327a354-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/1327a354.webp",
+              "w": 1920,
+              "h": 797
+            }
+          ]
+        },
+        {
+          "title": "Henry en oro y azul",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/x3Xg5m",
+          "notes": "Primera idea para la portada, unos tres años antes del lanzamiento. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#021c7b",
+            "#ecb34a",
+            "#744a22",
+            "#c4742a",
+            "#093cb1",
+            "#210b07",
+            "#1b8bd3",
+            "#4c2a16"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-58db6f40",
+          "thumb": "sobres/kingdom-come-deliverance-ii/58db6f40-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/58db6f40.webp",
+              "w": 1280,
+              "h": 1606
+            }
+          ]
+        },
+        {
+          "title": "Henry en oro y azul, versión oscura",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/x3Xg5m",
+          "notes": "Primera idea para la portada, unos tres años antes del lanzamiento. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#9b6415",
+            "#061420",
+            "#d3a54b",
+            "#5b3405",
+            "#294c73",
+            "#f3d994",
+            "#587e91",
+            "#833b14"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-fe9e2c91",
+          "thumb": "sobres/kingdom-come-deliverance-ii/fe9e2c91-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/fe9e2c91.webp",
+              "w": 1280,
+              "h": 1606
+            }
+          ]
+        },
+        {
+          "title": "Portada del juego",
+          "author": "Ulfur Studio",
+          "source": "https://www.artstation.com/artwork/K3bd8x",
+          "notes": "Portada en 3D a partir de un concept previo, con Hammer Creative. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#141522",
+            "#96bae5",
+            "#fce4b3",
+            "#8c5444",
+            "#c3bca3",
+            "#4c3c33",
+            "#7b8b94",
+            "#bb7b1e"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-b37aab40",
+          "thumb": "sobres/kingdom-come-deliverance-ii/b37aab40-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/b37aab40.webp",
+              "w": 1280,
+              "h": 1657
+            }
+          ]
+        },
+        {
+          "title": "La batalla, detalle",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/RKGRGv",
+          "notes": "Arte promocional. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#090b06",
+            "#7c7a6d",
+            "#434c43",
+            "#aa9e84",
+            "#421a15",
+            "#233226",
+            "#8a9494",
+            "#231d15"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-1efaabdc",
+          "thumb": "sobres/kingdom-come-deliverance-ii/1efaabdc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/1efaabdc.webp",
+              "w": 1920,
+              "h": 1143
+            }
+          ]
+        },
+        {
+          "title": "La batalla, jinetes",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/RKGRGv",
+          "notes": "Arte promocional. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#2b2514",
+            "#aaa374",
+            "#5b6c63",
+            "#839394",
+            "#64552a",
+            "#42422d",
+            "#73835d",
+            "#080702"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-23b547f5",
+          "thumb": "sobres/kingdom-come-deliverance-ii/23b547f5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/23b547f5.webp",
+              "w": 1920,
+              "h": 922
+            }
+          ]
+        },
+        {
+          "title": "Henry, Pebbles y Mutt en el bosque",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/NqQdR1",
+          "notes": "Arte promocional. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#191a06",
+            "#457b23",
+            "#a2da93",
+            "#2c4b2c",
+            "#73a43a",
+            "#f5fbf2",
+            "#7e7b57",
+            "#13340d"
+          ],
+          "grande": true,
+          "id": "sobre-kingdom-come-deliverance-ii-022163ee",
+          "thumb": "sobres/kingdom-come-deliverance-ii/022163ee-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/022163ee.webp",
+              "w": 1920,
+              "h": 894
+            }
+          ]
+        },
+        {
+          "title": "Ejército en marcha hacia el castillo",
+          "author": "Antonin Kolman",
+          "source": "https://www.artstation.com/artwork/y4RdA8",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#233315",
+            "#9d998d",
+            "#6b643a",
+            "#ae4a42",
+            "#95834a",
+            "#13090c",
+            "#454d4a",
+            "#ccbdac"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-a038f481",
+          "thumb": "sobres/kingdom-come-deliverance-ii/a038f481-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/a038f481.webp",
+              "w": 1920,
+              "h": 920
+            }
+          ]
+        },
+        {
+          "title": "Alarma en el campamento",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/QK21xB",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#465560",
+            "#231419",
+            "#b5c7d1",
+            "#7e909c",
+            "#353926",
+            "#93aa79",
+            "#657264",
+            "#3a2525"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-5a9e4894",
+          "thumb": "sobres/kingdom-come-deliverance-ii/5a9e4894-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/5a9e4894.webp",
+              "w": 1920,
+              "h": 1019
+            }
+          ]
+        },
+        {
+          "title": "Campamento al atardecer",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/QK21xB",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#210b06",
+            "#945c3c",
+            "#aeb9b5",
+            "#533c2b",
+            "#cd8b53",
+            "#5a666a",
+            "#e8e6c8",
+            "#848a8b"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-f2f4f0c7",
+          "thumb": "sobres/kingdom-come-deliverance-ii/f2f4f0c7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/f2f4f0c7.webp",
+              "w": 1920,
+              "h": 1018
+            }
+          ]
+        },
+        {
+          "title": "Jubón y armadura en rojo y amarillo",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#a38b4e",
+            "#a6a093",
+            "#8b2c1e",
+            "#173738",
+            "#845d2b",
+            "#e8be6b",
+            "#5c2b24",
+            "#545c63"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-1aafd72c",
+          "thumb": "sobres/kingdom-come-deliverance-ii/1aafd72c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/1aafd72c.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Vestidos azules",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#5a6f80",
+            "#6b604e",
+            "#1f3036",
+            "#bb8b75",
+            "#000000",
+            "#3d4d59",
+            "#8d8984",
+            "#4c3c34"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-c1b961ea",
+          "thumb": "sobres/kingdom-come-deliverance-ii/c1b961ea-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/c1b961ea.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Vestido bicolor y soldado",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#70312f",
+            "#8b7563",
+            "#3b2c1e",
+            "#e3bba3",
+            "#010101",
+            "#614e35",
+            "#b9947e",
+            "#92553b"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-589632b9",
+          "thumb": "sobres/kingdom-come-deliverance-ii/589632b9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/589632b9.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Mercenario con arcabuz",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#a7b0a2",
+            "#25190d",
+            "#625444",
+            "#9b7a64",
+            "#49331e",
+            "#949284",
+            "#2f3940",
+            "#6a6b6c"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-5a136211",
+          "thumb": "sobres/kingdom-come-deliverance-ii/5a136211-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/5a136211.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Nobles",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#5d715e",
+            "#90886e",
+            "#1e3252",
+            "#743433",
+            "#010101",
+            "#243417",
+            "#b2b3ac",
+            "#505760"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-853f96ee",
+          "thumb": "sobres/kingdom-come-deliverance-ii/853f96ee-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/853f96ee.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Soldados",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#a29483",
+            "#31331e",
+            "#745c43",
+            "#dcd0b5",
+            "#425026",
+            "#653a3a",
+            "#9a834d",
+            "#534c44"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-d3c7c977",
+          "thumb": "sobres/kingdom-come-deliverance-ii/d3c7c977-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/d3c7c977.webp",
+              "w": 1920,
+              "h": 828
+            }
+          ]
+        },
+        {
+          "title": "Viajeros con capa",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/98oDYO",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#74786e",
+            "#2b2116",
+            "#cdcac4",
+            "#534c43",
+            "#ba9382",
+            "#8a6443",
+            "#090602",
+            "#a2776a"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-50d95cc4",
+          "thumb": "sobres/kingdom-come-deliverance-ii/50d95cc4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/50d95cc4.webp",
+              "w": 1920,
+              "h": 765
+            }
+          ]
+        },
+        {
+          "title": "Henry con armadura",
+          "author": "Pawel Brudniak",
+          "source": "https://www.artstation.com/artwork/0lwxP5",
+          "notes": "Modelo para el anuncio de televisión, de Platige Image. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#251307",
+            "#b9b2a6",
+            "#666056",
+            "#433a35",
+            "#9b7364",
+            "#e8e5df",
+            "#99938e",
+            "#6a443b"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-12216b2f",
+          "thumb": "sobres/kingdom-come-deliverance-ii/12216b2f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/12216b2f.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Armadura con bacinete, escultura",
+          "author": "Pawel Brudniak",
+          "source": "https://www.artstation.com/artwork/0lwxP5",
+          "notes": "Modelo para el anuncio de televisión, de Platige Image. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#2e302e",
+            "#d3d2ca",
+            "#52524d",
+            "#8b8a84",
+            "#11110d",
+            "#afb0ab",
+            "#6b6a64",
+            "#e6e9e9"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-5dbbf991",
+          "thumb": "sobres/kingdom-come-deliverance-ii/5dbbf991-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/5dbbf991.webp",
+              "w": 1851,
+              "h": 1272
+            }
+          ]
+        },
+        {
+          "title": "Tejados de Kuttenberg",
+          "author": "Antonin Kolman",
+          "source": "https://www.artstation.com/artwork/y4RdJR",
+          "notes": "Pantalla de carga. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#433a2d",
+            "#cccabc",
+            "#8b7b6c",
+            "#625a55",
+            "#29160a",
+            "#b49b7a",
+            "#a2adbc",
+            "#f1eed5"
+          ],
+          "grande": true,
+          "id": "sobre-kingdom-come-deliverance-ii-2f9cf5fb",
+          "thumb": "sobres/kingdom-come-deliverance-ii/2f9cf5fb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/2f9cf5fb.webp",
+              "w": 1920,
+              "h": 540
+            }
+          ]
+        },
+        {
+          "title": "Kuttenberg, murallas y río",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/QK21xB",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#647284",
+            "#191a0e",
+            "#c2d4e3",
+            "#8ca3bd",
+            "#42442d",
+            "#b29679",
+            "#65694b",
+            "#455263"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-3a7065b3",
+          "thumb": "sobres/kingdom-come-deliverance-ii/3a7065b3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/3a7065b3.webp",
+              "w": 1920,
+              "h": 875
+            }
+          ]
+        },
+        {
+          "title": "Iglesia ante Kuttenberg",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/QK21xB",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#64748b",
+            "#cad6e9",
+            "#0f190a",
+            "#8aade1",
+            "#455233",
+            "#827c5c",
+            "#465162",
+            "#b3a383"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-f30ba3d1",
+          "thumb": "sobres/kingdom-come-deliverance-ii/f30ba3d1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/f30ba3d1.webp",
+              "w": 1920,
+              "h": 995
+            }
+          ]
+        },
+        {
+          "title": "Kuttenberg, dibujo a línea",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/QK21xB",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#fefefe",
+            "#989798",
+            "#d8d7d8",
+            "#676a69",
+            "#3c3c3c",
+            "#b3b4b4",
+            "#242424",
+            "#4d5151"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-8241b182",
+          "thumb": "sobres/kingdom-come-deliverance-ii/8241b182-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/8241b182.webp",
+              "w": 1920,
+              "h": 933
+            }
+          ]
+        },
+        {
+          "title": "Ciudad baja, dibujo a línea",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/QK21xB",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#cbcbcb",
+            "#787778",
+            "#fdfefe",
+            "#a4a4a4",
+            "#3b3b3b",
+            "#5c5c5c",
+            "#1b1b1b",
+            "#8b8b8b"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-f4b7e365",
+          "thumb": "sobres/kingdom-come-deliverance-ii/f4b7e365-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/f4b7e365.webp",
+              "w": 1920,
+              "h": 877
+            }
+          ]
+        },
+        {
+          "title": "Mineros de Kuttenberg",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/BkO6n6",
+          "notes": "Pantalla de carga. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#0a0504",
+            "#637b85",
+            "#682b0d",
+            "#2d4552",
+            "#421406",
+            "#142231",
+            "#7698a6",
+            "#d57d2c"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-91e48e5c",
+          "thumb": "sobres/kingdom-come-deliverance-ii/91e48e5c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/91e48e5c.webp",
+              "w": 1920,
+              "h": 540
+            }
+          ]
+        },
+        {
+          "title": "Cruce del arroyo",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/1NlREL",
+          "notes": "Pantalla de carga. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#2c431d",
+            "#7ba345",
+            "#516e2e",
+            "#28220f",
+            "#5c5c4b",
+            "#b7d1a1",
+            "#6b8454",
+            "#94b27a"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-f1fc0562",
+          "thumb": "sobres/kingdom-come-deliverance-ii/f1fc0562-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/f1fc0562.webp",
+              "w": 1920,
+              "h": 540
+            }
+          ]
+        },
+        {
+          "title": "Duelo bajo el árbol",
+          "author": "Antonin Kolman",
+          "source": "https://www.artstation.com/artwork/RKNPyW",
+          "notes": "Pantalla de carga. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#2a3305",
+            "#8ea13c",
+            "#5c6a31",
+            "#bbca64",
+            "#9aac84",
+            "#191307",
+            "#5c4214",
+            "#7c8343"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-1b098b4e",
+          "thumb": "sobres/kingdom-come-deliverance-ii/1b098b4e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/1b098b4e.webp",
+              "w": 1920,
+              "h": 540
+            }
+          ]
+        },
+        {
+          "title": "Ejército en marcha junto al río",
+          "author": "Antonin Kolman",
+          "source": "https://www.artstation.com/artwork/nJ13YE",
+          "notes": "Pantalla de carga. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#222b16",
+            "#949d3b",
+            "#d3c3ab",
+            "#53642b",
+            "#857c5c",
+            "#4c524c",
+            "#364924",
+            "#a6ad9f"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-980a4947",
+          "thumb": "sobres/kingdom-come-deliverance-ii/980a4947-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/980a4947.webp",
+              "w": 1920,
+              "h": 540
+            }
+          ]
+        },
+        {
+          "title": "Trabuquete y cuervos",
+          "author": "Filip Štorch",
+          "source": "https://www.artstation.com/artwork/1NlR3X",
+          "notes": "Pantalla de carga. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#465f78",
+            "#0d1a07",
+            "#a9ada6",
+            "#6c8498",
+            "#253442",
+            "#533b3c",
+            "#364b61",
+            "#606f80"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-a8fa70b8",
+          "thumb": "sobres/kingdom-come-deliverance-ii/a8fa70b8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/a8fa70b8.webp",
+              "w": 1920,
+              "h": 540
+            }
+          ]
+        },
+        {
+          "title": "Fortaleza de Malesov",
+          "author": "Jonas Zavacky",
+          "source": "https://www.artstation.com/artwork/vby8dx",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#aac6f0",
+            "#2a3a16",
+            "#74834a",
+            "#535c33",
+            "#140d03",
+            "#dfe8f3",
+            "#848a95",
+            "#746352"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-885807c4",
+          "thumb": "sobres/kingdom-come-deliverance-ii/885807c4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/885807c4.webp",
+              "w": 1920,
+              "h": 1128
+            }
+          ]
+        },
+        {
+          "title": "Aldea de Malesov",
+          "author": "Jonas Zavacky",
+          "source": "https://www.artstation.com/artwork/vby8dx",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#c8ae89",
+            "#060a0f",
+            "#6b7c34",
+            "#bed3e8",
+            "#667076",
+            "#32341c",
+            "#8b9c74",
+            "#4c5b3c"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-117fdee9",
+          "thumb": "sobres/kingdom-come-deliverance-ii/117fdee9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/117fdee9.webp",
+              "w": 1920,
+              "h": 1138
+            }
+          ]
+        },
+        {
+          "title": "Fortaleza de Nebakov",
+          "author": "Petr Sušanka",
+          "source": "https://www.artstation.com/artwork/nJ1389",
+          "notes": "Escenario del juego. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#aec5e8",
+            "#16210e",
+            "#757ea1",
+            "#685733",
+            "#3a3d44",
+            "#baa59a",
+            "#e9dddd",
+            "#917e7b"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-cc5e261f",
+          "thumb": "sobres/kingdom-come-deliverance-ii/cc5e261f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/cc5e261f.webp",
+              "w": 1920,
+              "h": 885
+            }
+          ]
+        },
+        {
+          "title": "Asedio de Nebakov",
+          "author": "Petr Sušanka",
+          "source": "https://www.artstation.com/artwork/nJ1389",
+          "notes": "Escenario del juego. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#a5c5f2",
+            "#180707",
+            "#736354",
+            "#364143",
+            "#8196c2",
+            "#b6a291",
+            "#6a738d",
+            "#64332c"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-49ac349e",
+          "thumb": "sobres/kingdom-come-deliverance-ii/49ac349e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/49ac349e.webp",
+              "w": 1920,
+              "h": 885
+            }
+          ]
+        },
+        {
+          "title": "Cabaña de la herborista",
+          "author": "Jakub Englický",
+          "source": "https://www.artstation.com/artwork/Ez1064",
+          "notes": "Escenario del juego. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#1f070f",
+            "#7b6a3b",
+            "#f9ebc4",
+            "#423c34",
+            "#c5ad8a",
+            "#1e2a1b",
+            "#2e482a",
+            "#635b4c"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-569e9b1e",
+          "thumb": "sobres/kingdom-come-deliverance-ii/569e9b1e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/569e9b1e.webp",
+              "w": 1920,
+              "h": 1180
+            }
+          ]
+        },
+        {
+          "title": "El osario",
+          "author": "Ondřej Skácel",
+          "source": "https://www.artstation.com/artwork/AZdx2V",
+          "notes": "Escenario del juego. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#87b0e9",
+            "#1d050b",
+            "#6b6b34",
+            "#c8d7f9",
+            "#3b3c1d",
+            "#b29c7c",
+            "#5a5e63",
+            "#dad2c6"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-29712d07",
+          "thumb": "sobres/kingdom-come-deliverance-ii/29712d07-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/29712d07.webp",
+              "w": 1920,
+              "h": 1180
+            }
+          ]
+        },
+        {
+          "title": "Interior junto al fuego",
+          "author": "Ondřej Skácel",
+          "source": "https://www.artstation.com/artwork/3E0Nv2",
+          "notes": "Escenario del juego. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#2f0813",
+            "#9c5424",
+            "#5b2b0d",
+            "#c2dbc9",
+            "#61769c",
+            "#c57a3c",
+            "#414a46",
+            "#9cb4b3"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-bffe0341",
+          "thumb": "sobres/kingdom-come-deliverance-ii/bffe0341-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/bffe0341.webp",
+              "w": 1920,
+              "h": 1180
+            }
+          ]
+        },
+        {
+          "title": "Mapa del campamento de Segismundo",
+          "author": "Pawel Kurowski",
+          "source": "https://www.artstation.com/artwork/rlYJm5",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#d4c4a2",
+            "#6c5b33",
+            "#ac392e",
+            "#2a230d",
+            "#9a8246",
+            "#642a1e",
+            "#e7ebe3",
+            "#978b81"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-5c75927d",
+          "thumb": "sobres/kingdom-come-deliverance-ii/5c75927d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/5c75927d.webp",
+              "w": 1280,
+              "h": 1642
+            }
+          ]
+        },
+        {
+          "title": "Mapa de Malesov",
+          "author": "Pawel Kurowski",
+          "source": "https://www.artstation.com/artwork/rlYJm5",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#d8c395",
+            "#746b3c",
+            "#435593",
+            "#443324",
+            "#9a955b",
+            "#3f515c",
+            "#ecece5",
+            "#7b2a17"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-2c5d9e3a",
+          "thumb": "sobres/kingdom-come-deliverance-ii/2c5d9e3a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/2c5d9e3a.webp",
+              "w": 1920,
+              "h": 1860
+            }
+          ]
+        },
+        {
+          "title": "Escudos personalizados",
+          "author": "Pawel Kurowski",
+          "source": "https://www.artstation.com/artwork/RK22Lr",
+          "notes": "Concept art para un DLC. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#0b0e11",
+            "#741516",
+            "#b2955c",
+            "#223f72",
+            "#d0cbc7",
+            "#59492b",
+            "#4c1415",
+            "#7c6a4c"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-864a8238",
+          "thumb": "sobres/kingdom-come-deliverance-ii/864a8238-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/864a8238.webp",
+              "w": 1920,
+              "h": 885
+            }
+          ]
+        },
+        {
+          "title": "Espada larga Menhart",
+          "author": "Pawel Kurowski",
+          "source": "https://www.artstation.com/artwork/QKkbJd",
+          "notes": "Concept art. Kingdom Come: Deliverance II (2025), Warhorse Studios.",
+          "colors": [
+            "#15070c",
+            "#a63430",
+            "#423c35",
+            "#a9a59e",
+            "#712b2b",
+            "#74726d",
+            "#ad8a55",
+            "#935434"
+          ],
+          "id": "sobre-kingdom-come-deliverance-ii-28a5d64c",
+          "thumb": "sobres/kingdom-come-deliverance-ii/28a5d64c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/kingdom-come-deliverance-ii/28a5d64c.webp",
+              "w": 1920,
+              "h": 1180
+            }
+          ]
+        }
+      ]
     }
   ]
 }
