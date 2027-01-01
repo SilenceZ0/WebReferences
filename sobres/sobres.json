@@ -17850,6 +17850,1036 @@
           ]
         }
       ]
+    },
+    {
+      "id": "star-citizen",
+      "nombre": "Star Citizen",
+      "categoria": "videojuegos",
+      "detalle": "Cloud Imperium Games, en desarrollo",
+      "texto": "Un universo dibujado pieza a pieza: naves con hojas de diseño de ingeniero, ciudades sobre las nubes, bares de neón sucio y planetas que empiezan siendo una mancha de color.",
+      "sobre": "sobres/star-citizen/sobre-f7637594.svg",
+      "colors": [
+        "#c56316",
+        "#22151b",
+        "#e3e9ec",
+        "#2a6a93",
+        "#634334",
+        "#84bae3",
+        "#f4b561",
+        "#848a86"
+      ],
+      "portada": {
+        "src": "sobres/star-citizen/b85391b0.webp",
+        "x": 0.4735,
+        "y": 0.431,
+        "zoom": 1.3
+      },
+      "referencias": [
+        {
+          "title": "Portaaviones Bengal",
+          "author": "Ryan Church",
+          "source": "https://starcitizen.tools/File:Bengal_-_Ryan_Church-New_illo_of_the_first_project_I_worked_on.jpg",
+          "notes": "Nueva ilustración de la primera nave que diseñó para el proyecto. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#536d81",
+            "#262217",
+            "#a39443",
+            "#9b9591",
+            "#4b4136",
+            "#73645b",
+            "#e3dcdc",
+            "#759aac"
+          ],
+          "grande": true,
+          "id": "sobre-star-citizen-4cfc3dd7",
+          "thumb": "sobres/star-citizen/4cfc3dd7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/4cfc3dd7.webp",
+              "w": 2048,
+              "h": 1160
+            }
+          ]
+        },
+        {
+          "title": "Soldado con bandera",
+          "author": "Michael Broussard",
+          "source": "https://starcitizen.tools/File:Star_Citizen_flag.jpg",
+          "notes": "Ilustración de personaje. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#15120f",
+            "#dcb373",
+            "#6b655c",
+            "#343742",
+            "#f7eb83",
+            "#a3743c",
+            "#43428c",
+            "#adade3"
+          ],
+          "id": "sobre-star-citizen-b85391b0",
+          "thumb": "sobres/star-citizen/b85391b0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/b85391b0.webp",
+              "w": 2048,
+              "h": 1378
+            }
+          ]
+        },
+        {
+          "title": "ArcCorp, neones en el distrito",
+          "author": "Stuart Jennett",
+          "source": "https://starcitizen.tools/File:ArcCorp_cyberpunk.jpg",
+          "notes": "Concept de entorno. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#78665e",
+            "#2d221b",
+            "#3c69c5",
+            "#bb5c49",
+            "#394d7c",
+            "#d3d8fa",
+            "#5a4336",
+            "#6d82a4"
+          ],
+          "id": "sobre-star-citizen-0e73d0e1",
+          "thumb": "sobres/star-citizen/0e73d0e1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/0e73d0e1.webp",
+              "w": 1920,
+              "h": 1075
+            }
+          ]
+        },
+        {
+          "title": "Anvil Hawk bajo la lluvia",
+          "author": "Michael Oberschneider",
+          "source": "https://starcitizen.tools/File:Hawk_Parked_Concept.jpg",
+          "notes": "Concept de nave. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#0a0e22",
+            "#53758a",
+            "#254353",
+            "#9fd8dd",
+            "#94a4ab",
+            "#64534d",
+            "#f2ebd0",
+            "#2a2d33"
+          ],
+          "id": "sobre-star-citizen-d2d6e5c0",
+          "thumb": "sobres/star-citizen/d2d6e5c0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/d2d6e5c0.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Crusader, la ciudad sobre las nubes",
+          "author": "Ken Fairclough",
+          "source": "https://starcitizen.tools/File:Planet-crusader-concept.jpg",
+          "notes": "Primera visión del gigante gaseoso habitado. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#7c8e91",
+            "#eaebe5",
+            "#2d3936",
+            "#824c54",
+            "#b9b6aa",
+            "#5c6463",
+            "#667847",
+            "#9c7b74"
+          ],
+          "grande": true,
+          "id": "sobre-star-citizen-41df2168",
+          "thumb": "sobres/star-citizen/41df2168-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/41df2168.webp",
+              "w": 1920,
+              "h": 937
+            }
+          ]
+        },
+        {
+          "title": "Vanduul",
+          "author": "Chris Olivia",
+          "source": "https://starcitizen.tools/File:Chris-olivia-Vanduul_concept_3.jpg",
+          "notes": "Concept de 2013 de la raza enemiga. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#020201",
+            "#7e5c42",
+            "#332a1d",
+            "#bcb17d",
+            "#f8f6eb",
+            "#4e514c",
+            "#9aa5ad",
+            "#837c72"
+          ],
+          "id": "sobre-star-citizen-a7129091",
+          "thumb": "sobres/star-citizen/a7129091-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/a7129091.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Lorville",
+          "author": "João Silva",
+          "source": "https://starcitizen.tools/File:Lorville_Star_Citizen.jpg",
+          "notes": "Concept de entorno de la ciudad de Hurston. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#c36521",
+            "#2d1b0f",
+            "#f3ae5a",
+            "#6c3a15",
+            "#935c33",
+            "#f8d697",
+            "#bb9464",
+            "#d5a2ad"
+          ],
+          "id": "sobre-star-citizen-ab3e40f9",
+          "thumb": "sobres/star-citizen/ab3e40f9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/ab3e40f9.webp",
+              "w": 1920,
+              "h": 904
+            }
+          ]
+        },
+        {
+          "title": "Aegis Idris",
+          "author": "Ryan Church",
+          "source": "https://starcitizen.tools/File:Idris_original_concept_art_1.jpg",
+          "notes": "Concept original de 2013. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#000001",
+            "#2c4b9b",
+            "#a4dcfb",
+            "#5a9cd2",
+            "#05045c",
+            "#536274",
+            "#1c237c",
+            "#46d3d9"
+          ],
+          "id": "sobre-star-citizen-d8c0a71e",
+          "thumb": "sobres/star-citizen/d8c0a71e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/d8c0a71e.webp",
+              "w": 2048,
+              "h": 1067
+            }
+          ]
+        },
+        {
+          "title": "Agujero de gusano",
+          "author": "Chris Olivia",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Wormhole.jpg",
+          "notes": "Concept de efecto para los viajes entre sistemas. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#b45b35",
+            "#1b0c07",
+            "#fefcc4",
+            "#356b6c",
+            "#fc6037",
+            "#7df9fa",
+            "#633a2d",
+            "#dcab75"
+          ],
+          "id": "sobre-star-citizen-8ee797b6",
+          "thumb": "sobres/star-citizen/8ee797b6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/8ee797b6.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "New Babbage",
+          "author": "Robin Bouwmeester",
+          "source": "https://starcitizen.tools/File:Microtech-new-babbage-cityscape-concept.png",
+          "notes": "Concept de la ciudad de microTech. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#020003",
+            "#466294",
+            "#bccbe4",
+            "#7d92b3",
+            "#f4fbfe",
+            "#364353",
+            "#687793",
+            "#84aadd"
+          ],
+          "id": "sobre-star-citizen-732e5e12",
+          "thumb": "sobres/star-citizen/732e5e12-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/732e5e12.webp",
+              "w": 1280,
+              "h": 720
+            }
+          ]
+        },
+        {
+          "title": "Drake Vulture desguazando un pecio",
+          "author": "Aleksandras Akstinas",
+          "source": "https://starcitizen.tools/File:Vulture_Salvaging_Concept.jpg",
+          "notes": "Concept de nave. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#140a0a",
+            "#cd5235",
+            "#6a3b2b",
+            "#f9f3e5",
+            "#a28b6a",
+            "#481e18",
+            "#7c654b",
+            "#e6ca9b"
+          ],
+          "id": "sobre-star-citizen-b393b522",
+          "thumb": "sobres/star-citizen/b393b522-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/b393b522.webp",
+              "w": 2048,
+              "h": 1187
+            }
+          ]
+        },
+        {
+          "title": "Orison, paseo entre cerezos",
+          "author": "Michael Wakeley",
+          "source": "https://starcitizen.tools/File:Orison_Star_Citizen.jpg",
+          "notes": "Concept de ambiente de la ciudad flotante. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#6abae4",
+            "#211720",
+            "#856462",
+            "#f5fafc",
+            "#3c4b53",
+            "#bc92a5",
+            "#e2c6eb",
+            "#6a848c"
+          ],
+          "grande": true,
+          "id": "sobre-star-citizen-6254c825",
+          "thumb": "sobres/star-citizen/6254c825-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/6254c825.webp",
+              "w": 2048,
+              "h": 853
+            }
+          ]
+        },
+        {
+          "title": "Orison, trabajadores de los astilleros",
+          "author": "Michael Wakeley",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Orison_Shipbuilders.jpg",
+          "notes": "Concept de vestuario. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#1e1907",
+            "#6c695d",
+            "#f4cebb",
+            "#3c4032",
+            "#ab836b",
+            "#43535b",
+            "#c89e8c",
+            "#9c9b94"
+          ],
+          "id": "sobre-star-citizen-7699bbfc",
+          "thumb": "sobres/star-citizen/7699bbfc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/7699bbfc.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Un Bengal entra en un punto de salto",
+          "author": "Marcel van Vuuren",
+          "source": "https://starcitizen.tools/File:Jump_Point_Bengal_Concept.jpeg",
+          "notes": "Concept de los puntos de salto. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#0f323a",
+            "#5ba2ae",
+            "#d4fbfb",
+            "#3c6b73",
+            "#030203",
+            "#8bcad5",
+            "#244b54",
+            "#528593"
+          ],
+          "grande": true,
+          "id": "sobre-star-citizen-1be27880",
+          "thumb": "sobres/star-citizen/1be27880-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/1be27880.webp",
+              "w": 1920,
+              "h": 768
+            }
+          ]
+        },
+        {
+          "title": "San’tok.yāi en tierra",
+          "author": "Aleksandras Akstinas",
+          "source": "https://starcitizen.tools/File:San%27tok.yai_Concept_Landed.jpg",
+          "notes": "Concept de nave alienígena (xi’an). Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#242c1c",
+            "#b4b9ac",
+            "#747263",
+            "#86999b",
+            "#454f58",
+            "#d9e0d7",
+            "#050a0e",
+            "#434b35"
+          ],
+          "id": "sobre-star-citizen-b8651674",
+          "thumb": "sobres/star-citizen/b8651674-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/b8651674.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Banu Merchantman aterrizando",
+          "author": "Cloud Imperium Games",
+          "source": "https://starcitizen.tools/File:Ship-merchantman-frontlanding.jpg",
+          "notes": "Concept de nave alienígena (banu). Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#868a93",
+            "#312a1f",
+            "#dbd4d5",
+            "#625c53",
+            "#090906",
+            "#adacb2",
+            "#43433c",
+            "#f9f6eb"
+          ],
+          "id": "sobre-star-citizen-4cbb767b",
+          "thumb": "sobres/star-citizen/4cbb767b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/4cbb767b.webp",
+              "w": 2048,
+              "h": 1107
+            }
+          ]
+        },
+        {
+          "title": "Banu Merchantman, sala de negociación",
+          "author": "Cloud Imperium Games",
+          "source": "https://starcitizen.tools/File:Ship-merchantman-negotationroom.jpg",
+          "notes": "Concept de interior. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#020101",
+            "#725e43",
+            "#3c311e",
+            "#fcfcf4",
+            "#c4a96e",
+            "#9b7c4b",
+            "#7a9c9b",
+            "#ccc4ad"
+          ],
+          "id": "sobre-star-citizen-bdcd20f8",
+          "thumb": "sobres/star-citizen/bdcd20f8-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/bdcd20f8.webp",
+              "w": 2048,
+              "h": 1251
+            }
+          ]
+        },
+        {
+          "title": "The Coil",
+          "author": "Jan Urschel",
+          "source": "https://starcitizen.tools/File:Star_Citizen_the_coil_concept_art.jpg",
+          "notes": "Concept de nebulosa para Squadron 42. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#0a1720",
+            "#3e737a",
+            "#99bdb9",
+            "#1e3b41",
+            "#6e9995",
+            "#f3f4dd",
+            "#3b565a",
+            "#c3dfd9"
+          ],
+          "id": "sobre-star-citizen-53784c31",
+          "thumb": "sobres/star-citizen/53784c31-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/53784c31.webp",
+              "w": 1920,
+              "h": 803
+            }
+          ]
+        },
+        {
+          "title": "The Coil, entre las nubes",
+          "author": "Jan Urschel",
+          "source": "https://starcitizen.tools/File:The_Coil_Star_Citizen.jpg",
+          "notes": "Concept de nebulosa para Squadron 42. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#131314",
+            "#b2a58b",
+            "#545f68",
+            "#fbf6da",
+            "#2a3740",
+            "#8a7c65",
+            "#ddd5b1",
+            "#6e8081"
+          ],
+          "id": "sobre-star-citizen-3d8ffe60",
+          "thumb": "sobres/star-citizen/3d8ffe60-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/3d8ffe60.webp",
+              "w": 1920,
+              "h": 803
+            }
+          ]
+        },
+        {
+          "title": "Hurston, torre central",
+          "author": "Stuart Jennett",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Hurtson_Tower_Frames_2.jpg",
+          "notes": "Concept de entorno. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#83452d",
+            "#3a1d16",
+            "#cc7b54",
+            "#735945",
+            "#63291e",
+            "#a35b3d",
+            "#120c0a",
+            "#4d3325"
+          ],
+          "id": "sobre-star-citizen-35d4ac7f",
+          "thumb": "sobres/star-citizen/35d4ac7f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/35d4ac7f.webp",
+              "w": 1920,
+              "h": 996
+            }
+          ]
+        },
+        {
+          "title": "Lorville, bar",
+          "author": "Stuart Jennett",
+          "source": "https://starcitizen.tools/File:Star_Citizen_hurston_bar_01_small.jpg",
+          "notes": "Concept de interior. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#1a0605",
+            "#c73628",
+            "#2374ac",
+            "#6a1a0e",
+            "#bbbcd9",
+            "#6f39bd",
+            "#92291b",
+            "#44364a"
+          ],
+          "id": "sobre-star-citizen-80834185",
+          "thumb": "sobres/star-citizen/80834185-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/80834185.webp",
+              "w": 1920,
+              "h": 971
+            }
+          ]
+        },
+        {
+          "title": "Parada de camiones espacial",
+          "author": "Stuart Jennett",
+          "source": "https://starcitizen.tools/File:Star_Citizen-ts-entrance-02-small.jpg",
+          "notes": "Concept de interior. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#64c242",
+            "#241c23",
+            "#a9191b",
+            "#f5faf4",
+            "#3a5da5",
+            "#42744d",
+            "#bdec9a",
+            "#725355"
+          ],
+          "id": "sobre-star-citizen-32652d1b",
+          "thumb": "sobres/star-citizen/32652d1b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/32652d1b.webp",
+              "w": 1920,
+              "h": 944
+            }
+          ]
+        },
+        {
+          "title": "Origin 890 Jump",
+          "author": "Cloud Imperium Games",
+          "source": "https://starcitizen.tools/File:890jump.jpg",
+          "notes": "Concept de nave. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#e4b285",
+            "#2e494c",
+            "#8c7c6a",
+            "#fdeccb",
+            "#1e252b",
+            "#bc9b7b",
+            "#63635c",
+            "#8a9d92"
+          ],
+          "id": "sobre-star-citizen-a50d6180",
+          "thumb": "sobres/star-citizen/a50d6180-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/a50d6180.webp",
+              "w": 2048,
+              "h": 1003
+            }
+          ]
+        },
+        {
+          "title": "Aegis Retaliator, cabina",
+          "author": "Ryan Church",
+          "source": "https://starcitizen.tools/File:Misc-ArkVisualArchive-Retaliator-Cockpit-Concept.jpg",
+          "notes": "Concept de interior. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#141d32",
+            "#8bb4cd",
+            "#8b544a",
+            "#4c7382",
+            "#3264e4",
+            "#ecfafd",
+            "#4c4b5b",
+            "#096db2"
+          ],
+          "id": "sobre-star-citizen-b29f160c",
+          "thumb": "sobres/star-citizen/b29f160c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/b29f160c.webp",
+              "w": 2048,
+              "h": 1291
+            }
+          ]
+        },
+        {
+          "title": "Origin 300i, hojas de diseño",
+          "author": "Kemp Remillard",
+          "source": "https://starcitizen.tools/File:300i_Concept_Art_for_Star_Citizen_by_Kemp_Remillard.webp",
+          "notes": "Exploración de formas y vistas de la nave. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#f9f9f7",
+            "#121107",
+            "#c3b15a",
+            "#706f79",
+            "#afb0b8",
+            "#53512c",
+            "#948953",
+            "#333317"
+          ],
+          "id": "sobre-star-citizen-df150534",
+          "thumb": "sobres/star-citizen/df150534-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/df150534.webp",
+              "w": 1869,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Aegis Redeemer, diseño",
+          "author": "Tobias Frank",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Redeemer_concept_art.jpg",
+          "notes": "Concept de nave del equipo The Four Horsemen. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#5f6468",
+            "#151007",
+            "#3b3b3a",
+            "#878d91",
+            "#53523c",
+            "#aaaeb2",
+            "#414e59",
+            "#2b2317"
+          ],
+          "id": "sobre-star-citizen-ed43ce65",
+          "thumb": "sobres/star-citizen/ed43ce65-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/ed43ce65.webp",
+              "w": 1920,
+              "h": 1104
+            }
+          ]
+        },
+        {
+          "title": "Security Post Kareah",
+          "author": "Edon Guraziu",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Security_Post_Kareah.jpg",
+          "notes": "Concept de estación espacial. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#020101",
+            "#6a3e3a",
+            "#aa8d94",
+            "#2c2630",
+            "#dce4ea",
+            "#696366",
+            "#bcbcbd",
+            "#8c5e5a"
+          ],
+          "id": "sobre-star-citizen-af0b64ce",
+          "thumb": "sobres/star-citizen/af0b64ce-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/af0b64ce.webp",
+              "w": 1920,
+              "h": 1077
+            }
+          ]
+        },
+        {
+          "title": "Khartu-al en tierra",
+          "author": "Eddie del Rio",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Khartu-al_landed.jpg",
+          "notes": "Concept de nave alienígena (xi’an). Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#e9f1d3",
+            "#0c0303",
+            "#6c8b89",
+            "#36494c",
+            "#b6b8a5",
+            "#2a2333",
+            "#4a547c",
+            "#5c1c1d"
+          ],
+          "id": "sobre-star-citizen-6b713664",
+          "thumb": "sobres/star-citizen/6b713664-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/6b713664.webp",
+              "w": 1920,
+              "h": 895
+            }
+          ]
+        },
+        {
+          "title": "Esperia Prowler",
+          "author": "Stuart Jennett",
+          "source": "https://starcitizen.tools/File:Prowler_Star_Citizen.jpg",
+          "notes": "Concept de nave. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#172033",
+            "#8e9aa1",
+            "#dbd9cc",
+            "#3d4a63",
+            "#626a76",
+            "#50619d",
+            "#b9b2a7",
+            "#2d3452"
+          ],
+          "id": "sobre-star-citizen-e394df9e",
+          "thumb": "sobres/star-citizen/e394df9e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/e394df9e.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Levski",
+          "author": "Gary Sanchez",
+          "source": "https://starcitizen.tools/File:Concept_art_levski.jpg",
+          "notes": "Concept de la base minera excavada en un asteroide. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#1a1206",
+            "#5d727d",
+            "#243541",
+            "#ccd2d6",
+            "#6badb2",
+            "#c2b88c",
+            "#424c54",
+            "#8a949d"
+          ],
+          "id": "sobre-star-citizen-66c39e0e",
+          "thumb": "sobres/star-citizen/66c39e0e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/66c39e0e.webp",
+              "w": 1417,
+              "h": 797
+            }
+          ]
+        },
+        {
+          "title": "Tevarin",
+          "author": "Kelton Cram",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Tevarin_concept_art.jpg",
+          "notes": "Concept de raza alienígena. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#8a8584",
+            "#000000",
+            "#54605f",
+            "#3c230d",
+            "#806911",
+            "#200e1e",
+            "#5b3c3c",
+            "#7b6462"
+          ],
+          "id": "sobre-star-citizen-0198f4bf",
+          "thumb": "sobres/star-citizen/0198f4bf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/0198f4bf.webp",
+              "w": 1920,
+              "h": 1363
+            }
+          ]
+        },
+        {
+          "title": "Headhunters",
+          "author": "Christophe Young",
+          "source": "https://starcitizen.tools/File:Star_Citizen_headhunters.jpg",
+          "notes": "Concept de armadura de banda. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#ffffff",
+            "#3d382e",
+            "#928d8a",
+            "#695d55",
+            "#c9c6c4",
+            "#7c4640",
+            "#e0cd94",
+            "#8f8058"
+          ],
+          "id": "sobre-star-citizen-f39d781e",
+          "thumb": "sobres/star-citizen/f39d781e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/f39d781e.webp",
+              "w": 2048,
+              "h": 1067
+            }
+          ]
+        },
+        {
+          "title": "Nine Tails",
+          "author": "Michael Wakeley",
+          "source": "https://starcitizen.tools/File:Michael_Wakeley_9tails_concept_art_01.jpg",
+          "notes": "Concept de banda criminal. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#1b1e32",
+            "#ac447b",
+            "#9b7313",
+            "#3b4d63",
+            "#5b451b",
+            "#6c3b64",
+            "#cd56cb",
+            "#c9acad"
+          ],
+          "id": "sobre-star-citizen-03886e79",
+          "thumb": "sobres/star-citizen/03886e79-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/03886e79.webp",
+              "w": 2048,
+              "h": 1007
+            }
+          ]
+        },
+        {
+          "title": "Casco calavera",
+          "author": "Jeremiah Lee",
+          "source": "https://starcitizen.tools/File:Star_Citizen_skull_helmet_azreal.jpg",
+          "notes": "Concept de objeto. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#132121",
+            "#d49a26",
+            "#f4e37c",
+            "#7f5606",
+            "#4a3413",
+            "#9b8333",
+            "#e1bb84",
+            "#646d6b"
+          ],
+          "id": "sobre-star-citizen-57e0b363",
+          "thumb": "sobres/star-citizen/57e0b363-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/57e0b363.webp",
+              "w": 1920,
+              "h": 1120
+            }
+          ]
+        },
+        {
+          "title": "Ballena espacial",
+          "author": "Cloud Imperium Games",
+          "source": "https://starcitizen.tools/File:Space_Whale_Concept_01.png",
+          "notes": "Concept de criatura. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#000000",
+            "#8473b3",
+            "#2c3a73",
+            "#b2bce4",
+            "#1c1d42",
+            "#3b668a",
+            "#4b929d",
+            "#8b9acc"
+          ],
+          "id": "sobre-star-citizen-8d577196",
+          "thumb": "sobres/star-citizen/8d577196-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/8d577196.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Cama médica",
+          "author": "Sergio Seabra",
+          "source": "https://starcitizen.tools/File:Hospital_medbed_technology.jpg",
+          "notes": "Concept de objeto de hospital. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#0b1f2a",
+            "#197fa8",
+            "#e6e0d5",
+            "#96938d",
+            "#214d64",
+            "#66aad4",
+            "#5c605e",
+            "#3a342e"
+          ],
+          "id": "sobre-star-citizen-5a14472a",
+          "thumb": "sobres/star-citizen/5a14472a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/5a14472a.webp",
+              "w": 2048,
+              "h": 1153
+            }
+          ]
+        },
+        {
+          "title": "MISC Razor en la Murray Cup",
+          "author": "Jort van Welbergen",
+          "source": "https://starcitizen.tools/File:MISC_Razor_Murray_Cup.jpg",
+          "notes": "Concept de nave. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#2373dc",
+            "#16293c",
+            "#d6d0be",
+            "#62768a",
+            "#7ca4dd",
+            "#434d5b",
+            "#9ca3a4",
+            "#fcfbec"
+          ],
+          "id": "sobre-star-citizen-e7937ff6",
+          "thumb": "sobres/star-citizen/e7937ff6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/e7937ff6.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Cerezo de Orison",
+          "author": "Özlem Gladys",
+          "source": "https://starcitizen.tools/File:Star_Citizen_Cherry_Blossom.jpg",
+          "notes": "Concept de vegetación. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#e9e6e9",
+            "#627454",
+            "#4c3f50",
+            "#9c8c93",
+            "#74636b",
+            "#a3bbcd",
+            "#28272e",
+            "#7d927a"
+          ],
+          "id": "sobre-star-citizen-196f6336",
+          "thumb": "sobres/star-citizen/196f6336-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/196f6336.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Terra Prime",
+          "author": "Cloud Imperium Games",
+          "source": "https://starcitizen.tools/File:Terra_Terra_Prime.jpg",
+          "notes": "Concept de ciudad. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#2e6d99",
+            "#93c7f0",
+            "#024353",
+            "#64a3cc",
+            "#dcecf5",
+            "#031b33",
+            "#9d6d54",
+            "#3c4b32"
+          ],
+          "id": "sobre-star-citizen-b5aa0d5a",
+          "thumb": "sobres/star-citizen/b5aa0d5a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/b5aa0d5a.webp",
+              "w": 2048,
+              "h": 1115
+            }
+          ]
+        },
+        {
+          "title": "Helios, olas gigantes",
+          "author": "Cloud Imperium Games",
+          "source": "https://starcitizen.tools/File:HeliosTangaroa.jpg",
+          "notes": "Concept de planeta para la Guía Galáctica. Star Citizen, Cloud Imperium Games.",
+          "colors": [
+            "#333d49",
+            "#bdcdda",
+            "#6e8199",
+            "#10172a",
+            "#495d7b",
+            "#4f202b",
+            "#9da9a3",
+            "#646b6b"
+          ],
+          "id": "sobre-star-citizen-65deafe7",
+          "thumb": "sobres/star-citizen/65deafe7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/star-citizen/65deafe7.webp",
+              "w": 2048,
+              "h": 948
+            }
+          ]
+        }
+      ]
     }
   ]
 }
