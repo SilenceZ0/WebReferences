@@ -16820,6 +16820,1036 @@
           ]
         }
       ]
+    },
+    {
+      "id": "overwatch",
+      "nombre": "Overwatch",
+      "categoria": "videojuegos",
+      "detalle": "Blizzard, 2016",
+      "texto": "Un futuro optimista a todo color: siluetas que se reconocen de un vistazo, ciudades reales pasadas por ciencia ficción y los bocetos con los que Blizzard construyó el primer Overwatch.",
+      "sobre": "sobres/overwatch/sobre-f2770db9.svg",
+      "colors": [
+        "#ee4b24",
+        "#f4fcfe",
+        "#7c746c",
+        "#1c232a",
+        "#8ec0f7",
+        "#a9e42b",
+        "#ccb28c",
+        "#5a539b"
+      ],
+      "portada": {
+        "src": "sobres/overwatch/0ee2771d.webp",
+        "x": 0.4744,
+        "y": 0.2545,
+        "zoom": 1.5
+      },
+      "referencias": [
+        {
+          "title": "Combate en equipo, visión inicial",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/Woo6D",
+          "notes": "Desarrollo visual temprano: así imaginaban una partida antes de tener el juego. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#835c53",
+            "#eccd74",
+            "#2c0d12",
+            "#ea7985",
+            "#d2c3db",
+            "#c47b4b",
+            "#a5849b",
+            "#642c2a"
+          ],
+          "grande": true,
+          "id": "sobre-overwatch-299863fb",
+          "thumb": "sobres/overwatch/299863fb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/299863fb.webp",
+              "w": 1920,
+              "h": 1078
+            }
+          ]
+        },
+        {
+          "title": "Tracer",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/tracer-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fcfaf5",
+            "#db6c01",
+            "#f7c126",
+            "#2d2115",
+            "#843402",
+            "#96e0f6",
+            "#cac4be",
+            "#8c7e69"
+          ],
+          "id": "sobre-overwatch-0ee2771d",
+          "thumb": "sobres/overwatch/0ee2771d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/0ee2771d.webp",
+              "w": 560,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Hanamura, calle comercial",
+          "author": "Peter Lee",
+          "source": "https://www.artstation.com/artwork/8l6ABQ",
+          "notes": "Desarrollo temprano del mapa, cuando aún se situaba en Kioto. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#8cc3fb",
+            "#cc649c",
+            "#534b3d",
+            "#ebacdb",
+            "#e4eaf4",
+            "#7b7b93",
+            "#843b4c",
+            "#5c8ce1"
+          ],
+          "grande": true,
+          "id": "sobre-overwatch-3c3e1211",
+          "thumb": "sobres/overwatch/3c3e1211-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/3c3e1211.webp",
+              "w": 1920,
+              "h": 1050
+            }
+          ]
+        },
+        {
+          "title": "Numbani al amanecer",
+          "author": "Peter Lee",
+          "source": "https://www.artstation.com/artwork/0XRAaV",
+          "notes": "Desarrollo temprano del mapa. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fddca4",
+            "#5b4d33",
+            "#b39b7c",
+            "#190e0a",
+            "#84734c",
+            "#323640",
+            "#fefbe4",
+            "#dabd94"
+          ],
+          "id": "sobre-overwatch-8771afda",
+          "thumb": "sobres/overwatch/8771afda-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/8771afda.webp",
+              "w": 1920,
+              "h": 981
+            }
+          ]
+        },
+        {
+          "title": "Winston",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/winston-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#424336",
+            "#bcb424",
+            "#939b94",
+            "#110e05",
+            "#db8c15",
+            "#bec9c2",
+            "#6b6d69"
+          ],
+          "id": "sobre-overwatch-65bec11b",
+          "thumb": "sobres/overwatch/65bec11b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/65bec11b.webp",
+              "w": 1299,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Ruta 66, gasolinera Big Earl’s",
+          "author": "Nick Carver",
+          "source": "https://www.artstation.com/artwork/6Rrq0",
+          "notes": "Concept de entorno. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#85b5fc",
+            "#bb6b4d",
+            "#000000",
+            "#633a43",
+            "#f4b394",
+            "#9b3426",
+            "#eaf4fd",
+            "#7d6a5a"
+          ],
+          "grande": true,
+          "id": "sobre-overwatch-86a0a9e9",
+          "thumb": "sobres/overwatch/86a0a9e9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/86a0a9e9.webp",
+              "w": 1600,
+              "h": 1003
+            }
+          ]
+        },
+        {
+          "title": "Industrias Volskaya",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/O0a3y",
+          "notes": "Plano de presentación del mapa. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#84b1ed",
+            "#241524",
+            "#8d715b",
+            "#fbdefd",
+            "#5b442b",
+            "#5c5579",
+            "#bcccfc",
+            "#a392a3"
+          ],
+          "id": "sobre-overwatch-a30371a3",
+          "thumb": "sobres/overwatch/a30371a3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/a30371a3.webp",
+              "w": 1920,
+              "h": 928
+            }
+          ]
+        },
+        {
+          "title": "Reinhardt",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/reinhardt-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#fb7b02",
+            "#252f38",
+            "#83959b",
+            "#80100f",
+            "#565c61",
+            "#140102",
+            "#c6c8c3"
+          ],
+          "id": "sobre-overwatch-6ce419bf",
+          "thumb": "sobres/overwatch/6ce419bf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/6ce419bf.webp",
+              "w": 1165,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Mercy",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/mercy-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#fef994",
+            "#cc730e",
+            "#210f09",
+            "#742b09",
+            "#ebc31c",
+            "#ddd4ac",
+            "#a2440c"
+          ],
+          "id": "sobre-overwatch-1c40ff9c",
+          "thumb": "sobres/overwatch/1c40ff9c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/1c40ff9c.webp",
+              "w": 1124,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Hanamura, vista del valle",
+          "author": "Peter Lee",
+          "source": "https://www.artstation.com/artwork/8l6ABQ",
+          "notes": "Desarrollo temprano del mapa. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#cee8eb",
+            "#e38cbc",
+            "#221e29",
+            "#8a4e85",
+            "#bbac9b",
+            "#5c5325",
+            "#ebbcd3",
+            "#8bb4dc"
+          ],
+          "id": "sobre-overwatch-2ddd2dc2",
+          "thumb": "sobres/overwatch/2ddd2dc2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/2ddd2dc2.webp",
+              "w": 1920,
+              "h": 985
+            }
+          ]
+        },
+        {
+          "title": "Genji",
+          "author": "Arnold Tsang",
+          "source": "https://www.artstation.com/artwork/LemnGk",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#f8f7f8",
+            "#bcfc63",
+            "#43493f",
+            "#778080",
+            "#546d2b",
+            "#2b211e",
+            "#bfc8c1",
+            "#6f9432"
+          ],
+          "id": "sobre-overwatch-ee3bad2e",
+          "thumb": "sobres/overwatch/ee3bad2e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/ee3bad2e.webp",
+              "w": 1920,
+              "h": 1976
+            }
+          ]
+        },
+        {
+          "title": "Unidades de Talon, primera tanda",
+          "author": "Qiu Fang",
+          "source": "https://overwatch.blizzard.com/en-us/news/23537427/",
+          "notes": "Ideas para los enemigos de la misión Retribution (2018). Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#9c9697",
+            "#332729",
+            "#706466",
+            "#dfdfe0",
+            "#070708",
+            "#ee0514",
+            "#9d0d18",
+            "#484844"
+          ],
+          "id": "sobre-overwatch-27668dd0",
+          "thumb": "sobres/overwatch/27668dd0-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/27668dd0.webp",
+              "w": 2048,
+              "h": 927
+            }
+          ]
+        },
+        {
+          "title": "Talon, el soldado del escudo",
+          "author": "Qiu Fang",
+          "source": "https://overwatch.blizzard.com/en-us/news/23537427/",
+          "notes": "Concept descartado: el escudo frenaba a un escuadrón pensado para ser rápido. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#f7f1ef",
+            "#950700",
+            "#313639",
+            "#c1bdbc",
+            "#fb651b",
+            "#78706f",
+            "#6f0c07",
+            "#999594"
+          ],
+          "id": "sobre-overwatch-0bacacec",
+          "thumb": "sobres/overwatch/0bacacec-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/0bacacec.webp",
+              "w": 2048,
+              "h": 1355
+            }
+          ]
+        },
+        {
+          "title": "Numbani de noche",
+          "author": "Peter Lee",
+          "source": "https://www.artstation.com/artwork/0XRAaV",
+          "notes": "Desarrollo temprano del mapa. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#151e29",
+            "#73838c",
+            "#3c4c5b",
+            "#77b3d4",
+            "#6d5c4a",
+            "#b6c9cd",
+            "#263835",
+            "#4b6483"
+          ],
+          "id": "sobre-overwatch-c5dba8f9",
+          "thumb": "sobres/overwatch/c5dba8f9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/c5dba8f9.webp",
+              "w": 1920,
+              "h": 983
+            }
+          ]
+        },
+        {
+          "title": "Pharah",
+          "author": "Arnold Tsang",
+          "source": "https://www.artstation.com/artwork/k4kLd",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fcfdf3",
+            "#1e4589",
+            "#48baf9",
+            "#fdcd02",
+            "#0e1e48",
+            "#2b7ccc",
+            "#815d3a",
+            "#a5ecfe"
+          ],
+          "id": "sobre-overwatch-64ca700a",
+          "thumb": "sobres/overwatch/64ca700a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/64ca700a.webp",
+              "w": 1488,
+              "h": 1920
+            }
+          ]
+        },
+        {
+          "title": "Torbjörn",
+          "author": "Arnold Tsang",
+          "source": "https://www.artstation.com/artwork/9eDXO",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#f8f6f3",
+            "#b44935",
+            "#33291e",
+            "#f9de8d",
+            "#7c2d24",
+            "#bc9c5b",
+            "#f36252",
+            "#6c6353"
+          ],
+          "id": "sobre-overwatch-76b6cd7e",
+          "thumb": "sobres/overwatch/76b6cd7e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/76b6cd7e.webp",
+              "w": 1920,
+              "h": 1736
+            }
+          ]
+        },
+        {
+          "title": "Ruta 66, bar The High Side",
+          "author": "Nick Carver",
+          "source": "https://www.artstation.com/artwork/6Rrq0",
+          "notes": "Concept de entorno. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#bd77a9",
+            "#d6f4fe",
+            "#000000",
+            "#b4353b",
+            "#54233c",
+            "#ebb485",
+            "#db745a",
+            "#7c634d"
+          ],
+          "id": "sobre-overwatch-f90af966",
+          "thumb": "sobres/overwatch/f90af966-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/f90af966.webp",
+              "w": 1500,
+              "h": 925
+            }
+          ]
+        },
+        {
+          "title": "Ruta 66, vehículo de la carga",
+          "author": "Nick Carver",
+          "source": "https://www.artstation.com/artwork/6Rrq0",
+          "notes": "Concept de objeto, con la carga todavía por decidir. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#a1a1ac",
+            "#000000",
+            "#6e6101",
+            "#cec9ae",
+            "#64666a",
+            "#2b3125",
+            "#f6f8ef",
+            "#327687"
+          ],
+          "id": "sobre-overwatch-045d0c7e",
+          "thumb": "sobres/overwatch/045d0c7e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/045d0c7e.webp",
+              "w": 1500,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Junkrat",
+          "author": "Arnold Tsang",
+          "source": "https://www.artstation.com/artwork/4NDkL",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fcf6f3",
+            "#4c410f",
+            "#e4c305",
+            "#857c1b",
+            "#2a160a",
+            "#ddaa7c",
+            "#74391b",
+            "#9d6b4c"
+          ],
+          "id": "sobre-overwatch-62f63be1",
+          "thumb": "sobres/overwatch/62f63be1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/62f63be1.webp",
+              "w": 1920,
+              "h": 1970
+            }
+          ]
+        },
+        {
+          "title": "Wrecking Ball",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/wrecking-ball-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#b45c00",
+            "#2c211e",
+            "#aaa39e",
+            "#ddbb1f",
+            "#63625c",
+            "#7c3c0b",
+            "#e8ca93"
+          ],
+          "id": "sobre-overwatch-03fdf89f",
+          "thumb": "sobres/overwatch/03fdf89f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/03fdf89f.webp",
+              "w": 2048,
+              "h": 1532
+            }
+          ]
+        },
+        {
+          "title": "Blizzard World",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/PdVgn",
+          "notes": "Concept de mapa. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#638bc5",
+            "#29360a",
+            "#d3b383",
+            "#647324",
+            "#a3ccfb",
+            "#1e4c82",
+            "#54555b",
+            "#a45300"
+          ],
+          "id": "sobre-overwatch-681761ba",
+          "thumb": "sobres/overwatch/681761ba-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/681761ba.webp",
+              "w": 1920,
+              "h": 1107
+            }
+          ]
+        },
+        {
+          "title": "Sombra",
+          "author": "Ben Zhang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/sombra-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#f8f8f7",
+            "#8c4ceb",
+            "#42516e",
+            "#d4a4f5",
+            "#dc63f2",
+            "#ab7c54",
+            "#18042a",
+            "#5254bc"
+          ],
+          "id": "sobre-overwatch-5b1c09f1",
+          "thumb": "sobres/overwatch/5b1c09f1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/5b1c09f1.webp",
+              "w": 1868,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Sigma, estudio de movimiento",
+          "author": "Qiu Fang",
+          "source": "https://overwatch.blizzard.com/en-us/news/23537427/",
+          "notes": "Concept de personaje. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#707780",
+            "#aeb8bc",
+            "#1670ee",
+            "#e38342",
+            "#353b42",
+            "#43ad93",
+            "#3c6cab",
+            "#aa795a"
+          ],
+          "id": "sobre-overwatch-80dbc319",
+          "thumb": "sobres/overwatch/80dbc319-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/80dbc319.webp",
+              "w": 2048,
+              "h": 1152
+            }
+          ]
+        },
+        {
+          "title": "Bastion",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/bastion-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fcfaf3",
+            "#5f824c",
+            "#231b0d",
+            "#78441f",
+            "#b2a47c",
+            "#e2d5aa",
+            "#45532f",
+            "#542410"
+          ],
+          "id": "sobre-overwatch-0b28a488",
+          "thumb": "sobres/overwatch/0b28a488-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/0b28a488.webp",
+              "w": 1084,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Dorado, pruebas de luz y color",
+          "author": "Nick Carver",
+          "source": "https://www.artstation.com/artwork/gGbDZ",
+          "notes": "Cuatro estudios de ambiente nocturno. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#3c3a93",
+            "#000000",
+            "#834534",
+            "#54839b",
+            "#2c3354",
+            "#cb863b",
+            "#dbfc9c",
+            "#5660bc"
+          ],
+          "id": "sobre-overwatch-5dea2337",
+          "thumb": "sobres/overwatch/5dea2337-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/5dea2337.webp",
+              "w": 1200,
+              "h": 792
+            }
+          ]
+        },
+        {
+          "title": "Zenyatta",
+          "author": "Arnold Tsang",
+          "source": "https://www.artstation.com/artwork/zAgn4",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#6c4b00",
+            "#390a07",
+            "#c89d02",
+            "#84e9f3",
+            "#9b8e91",
+            "#e3cd05",
+            "#bdc4bb"
+          ],
+          "id": "sobre-overwatch-5fcac41c",
+          "thumb": "sobres/overwatch/5fcac41c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/5fcac41c.webp",
+              "w": 1920,
+              "h": 1720
+            }
+          ]
+        },
+        {
+          "title": "Puesto de marisco",
+          "author": "Nick Carver",
+          "source": "https://www.artstation.com/artwork/gGbDZ",
+          "notes": "Concept de objeto de escenario. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fe4b06",
+            "#634a54",
+            "#000000",
+            "#d690cf",
+            "#6b6ec4",
+            "#f4ebbb",
+            "#212a62",
+            "#ac4324"
+          ],
+          "id": "sobre-overwatch-7f558248",
+          "thumb": "sobres/overwatch/7f558248-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/7f558248.webp",
+              "w": 1500,
+              "h": 1260
+            }
+          ]
+        },
+        {
+          "title": "King’s Row: Uprising, el metro",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/Z1ea1",
+          "notes": "Concept de entorno para el evento Uprising. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#0f212a",
+            "#4375a4",
+            "#254563",
+            "#a6d9f3",
+            "#9e96b3",
+            "#495d5a",
+            "#3c627c",
+            "#24413e"
+          ],
+          "id": "sobre-overwatch-ce6c4d84",
+          "thumb": "sobres/overwatch/ce6c4d84-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/ce6c4d84.webp",
+              "w": 1920,
+              "h": 713
+            }
+          ]
+        },
+        {
+          "title": "D.Va y su meca",
+          "author": "Arnold Tsang",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/dva-concept",
+          "notes": "Concept final del héroe. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#fcfaf4",
+            "#834569",
+            "#f19dce",
+            "#299472",
+            "#392623",
+            "#b66c99",
+            "#9bfed6",
+            "#5e4e59"
+          ],
+          "id": "sobre-overwatch-cbaf9601",
+          "thumb": "sobres/overwatch/cbaf9601-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/cbaf9601.webp",
+              "w": 1019,
+              "h": 1100
+            }
+          ]
+        },
+        {
+          "title": "Roadhog Carnicero",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/8AZRn",
+          "notes": "Concept de aspecto. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7c756c",
+            "#b9b6ac",
+            "#bd4621",
+            "#2b1d13",
+            "#d48a34",
+            "#544936",
+            "#8a3422",
+            "#e4b484"
+          ],
+          "id": "sobre-overwatch-45ff9a3c",
+          "thumb": "sobres/overwatch/45ff9a3c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/45ff9a3c.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "McCree Deadlock",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/1nZxmq",
+          "notes": "Concept de aspecto. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7c756c",
+            "#aeb5bd",
+            "#251805",
+            "#d58a33",
+            "#4f585c",
+            "#e9b591",
+            "#694f18",
+            "#a4624c"
+          ],
+          "id": "sobre-overwatch-bf937bfb",
+          "thumb": "sobres/overwatch/bf937bfb-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/bf937bfb.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Tracer, atletismo",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/1PN4L",
+          "notes": "Concept de aspecto. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7d756d",
+            "#f65a13",
+            "#b1b7c1",
+            "#fcc9ac",
+            "#3b5699",
+            "#db5161",
+            "#3c2622",
+            "#d18a38"
+          ],
+          "id": "sobre-overwatch-eb09170a",
+          "thumb": "sobres/overwatch/eb09170a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/eb09170a.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Ana francotiradora",
+          "author": "Daryl Tan",
+          "source": "https://overwatch.blizzard.com/en-us/news/23537427/",
+          "notes": "Concept de aspecto. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7b726c",
+            "#aeb5bb",
+            "#d3aa7d",
+            "#922e29",
+            "#a6794e",
+            "#2a1d1c",
+            "#7a4e2a",
+            "#46403e"
+          ],
+          "id": "sobre-overwatch-e8cc7707",
+          "thumb": "sobres/overwatch/e8cc7707-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/e8cc7707.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Ana francotiradora, rifle",
+          "author": "Daryl Tan",
+          "source": "https://overwatch.blizzard.com/en-us/news/23537427/",
+          "notes": "Concept de arma. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7c756d",
+            "#aeb5bc",
+            "#220b09",
+            "#ca9b5d",
+            "#fefdfd",
+            "#595660",
+            "#3a322c",
+            "#fbe39d"
+          ],
+          "id": "sobre-overwatch-820f4273",
+          "thumb": "sobres/overwatch/820f4273-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/820f4273.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Cañón de fusión de Orisa",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/n58g6",
+          "notes": "Concept de arma. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7c756d",
+            "#86cb08",
+            "#b3b7c1",
+            "#0e1206",
+            "#ccb56b",
+            "#ddf264",
+            "#345c02",
+            "#556341"
+          ],
+          "id": "sobre-overwatch-bc115221",
+          "thumb": "sobres/overwatch/bc115221-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/bc115221.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Vehículo de nieve de la Antártida",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/aqqrJ",
+          "notes": "Concept de vehículo para Ecopoint: Antarctica. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7c756e",
+            "#c24c1c",
+            "#adb5bc",
+            "#1d242a",
+            "#e68e27",
+            "#1485c4",
+            "#fae37a",
+            "#5b4d25"
+          ],
+          "id": "sobre-overwatch-f12ff87b",
+          "thumb": "sobres/overwatch/f12ff87b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/f12ff87b.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Rótulo del Rikimaru",
+          "author": "Ben Zhang",
+          "source": "https://www.artstation.com/artwork/GnNk1",
+          "notes": "Concept gráfico para el local de ramen de Hanamura. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#7c756d",
+            "#eef9f9",
+            "#b6ea27",
+            "#cc302e",
+            "#51add6",
+            "#e9b59c",
+            "#e38e2a",
+            "#84c433"
+          ],
+          "id": "sobre-overwatch-422fef24",
+          "thumb": "sobres/overwatch/422fef24-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/422fef24.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Puerta de cámara acorazada",
+          "author": "Nick Carver",
+          "source": "https://www.artstation.com/artwork/gGbDZ",
+          "notes": "Concept de objeto. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#9d9a94",
+            "#000000",
+            "#584e45",
+            "#e7e0ce",
+            "#8a7562",
+            "#667299",
+            "#332c25",
+            "#c0b9a7"
+          ],
+          "id": "sobre-overwatch-cbf45c50",
+          "thumb": "sobres/overwatch/cbf45c50-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/cbf45c50.webp",
+              "w": 1500,
+              "h": 1168
+            }
+          ]
+        },
+        {
+          "title": "Junkertown en el juego",
+          "author": "Blizzard Entertainment",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/junkertown-screenshot-003",
+          "notes": "Captura oficial del mapa terminado. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#66a2c4",
+            "#dc8c3a",
+            "#5b422c",
+            "#94633a",
+            "#657a84",
+            "#ab8c6c",
+            "#b2c7ce",
+            "#2d231c"
+          ],
+          "grande": true,
+          "id": "sobre-overwatch-8fff61e6",
+          "thumb": "sobres/overwatch/8fff61e6-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/8fff61e6.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "King’s Row en el juego",
+          "author": "Blizzard Entertainment",
+          "source": "https://overwatch.blizzard.com/en-us/media/image/kings-row-screenshot-009",
+          "notes": "Captura oficial del mapa terminado. Overwatch (2016), Blizzard Entertainment.",
+          "colors": [
+            "#1c2631",
+            "#96714d",
+            "#4e8393",
+            "#634d42",
+            "#eae4d4",
+            "#456165",
+            "#bd9b6c",
+            "#2b442b"
+          ],
+          "id": "sobre-overwatch-f5526c49",
+          "thumb": "sobres/overwatch/f5526c49-mini.webp",
+          "images": [
+            {
+              "src": "sobres/overwatch/f5526c49.webp",
+              "w": 1920,
+              "h": 1100
+            }
+          ]
+        }
+      ]
     }
   ]
 }
