@@ -15790,6 +15790,1036 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wow-wrath-of-the-lich-king",
+      "nombre": "WoW: Wrath of the Lich King",
+      "categoria": "videojuegos",
+      "detalle": "Blizzard, 2008",
+      "texto": "Rasganorte bajo la aurora: hielo azul, huesos de dragón, drakkars y runas encendidas. Todos los caminos suben a la misma ciudadela, y arriba espera un rey con la espada helada.",
+      "sobre": "sobres/wow-wrath-of-the-lich-king/sobre-f6087910.svg",
+      "colors": [
+        "#e2b54b",
+        "#4b53c4",
+        "#644213",
+        "#339cab",
+        "#235364",
+        "#0d1915",
+        "#fcfbf5",
+        "#ab94d3"
+      ],
+      "portada": {
+        "src": "sobres/wow-wrath-of-the-lich-king/62e4c65b.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "Corona de Hielo, pantalla de inicio",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wrath_Login_No_Text.jpg",
+          "notes": "Pantalla de inicio de sesión original, sin textos. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#2bbadd",
+            "#224353",
+            "#1f7688",
+            "#9bfbf7",
+            "#6b94e5",
+            "#345294",
+            "#83bbf8",
+            "#0a122f"
+          ],
+          "grande": true,
+          "id": "sobre-wow-wrath-of-the-lich-king-222126dc",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/222126dc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/222126dc.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "El Rey Exánime",
+          "author": "Wei Wang",
+          "source": "https://warcraft.wiki.gg/wiki/File:The_Lich-King.jpg",
+          "notes": "Ilustración de 2007. Libro The Art of Blizzard Entertainment, págs. 128-129. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#54a2b5",
+            "#1b635c",
+            "#d3f4fb",
+            "#01120e",
+            "#74c9d5",
+            "#267591",
+            "#0b392d",
+            "#1b948c"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-fd3cafa1",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/fd3cafa1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/fd3cafa1.webp",
+              "w": 2048,
+              "h": 1295
+            }
+          ]
+        },
+        {
+          "title": "Arthas con la Agonía de Escarcha",
+          "author": "Chris Robinson",
+          "source": "https://warcraft.wiki.gg/wiki/File:Lich_King_Arthas_art.jpg",
+          "notes": "Arte de personaje. Libro The Art of Blizzard Entertainment, pág. 126. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#436c93",
+            "#030710",
+            "#92cce4",
+            "#233c54",
+            "#64a3d4",
+            "#f4f9fc",
+            "#5b544b",
+            "#0f2439"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-62e4c65b",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/62e4c65b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/62e4c65b.webp",
+              "w": 2048,
+              "h": 1883
+            }
+          ]
+        },
+        {
+          "title": "Ciudadela de la Corona de Hielo",
+          "author": "Peter Lee",
+          "source": "https://warcraft.wiki.gg/wiki/File:Icecrown_Citadel_Art_Peter_Lee_1.jpg",
+          "notes": "Una de las primeras pinturas de la ciudadela. Libro The Art of Blizzard Entertainment, pág. 120. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#14637b",
+            "#010f29",
+            "#9bc3db",
+            "#2790a6",
+            "#01354a",
+            "#367a6b",
+            "#547a8c",
+            "#739cb3"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-adcb9496",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/adcb9496-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/adcb9496.webp",
+              "w": 1819,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Cementerio de Dragones",
+          "author": "Peter Lee",
+          "source": "https://warcraft.wiki.gg/wiki/File:Dragonblight_Art_Peter_Lee_1.jpg",
+          "notes": "Concept de zona. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#3da2b2",
+            "#0e2a34",
+            "#c4f3f6",
+            "#3c6b7b",
+            "#4cdccb",
+            "#9bc3cd",
+            "#3c4a4c",
+            "#4ac2cc"
+          ],
+          "grande": true,
+          "id": "sobre-wow-wrath-of-the-lich-king-b0190829",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/b0190829-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/b0190829.webp",
+              "w": 1600,
+              "h": 860
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Rasganorte",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wrath_of_the_Lich_King_3.3_Northrend_loading_screen.jpg",
+          "notes": "Pantalla de carga del continente, versión panorámica del parche 3.3. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#061522",
+            "#436d9a",
+            "#264152",
+            "#f4c414",
+            "#de8424",
+            "#91a4bb",
+            "#73624b",
+            "#3c5a73"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-d80f3625",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/d80f3625-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/d80f3625.webp",
+              "w": 1920,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Dalaran, la ciudad flotante",
+          "author": "Peter Lee",
+          "source": "https://warcraft.wiki.gg/wiki/File:Dalaran_concept.jpg",
+          "notes": "De las primeras imágenes que fijaron su aspecto. Libro The Art of Blizzard Entertainment, pág. 142. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#fbbc8c",
+            "#7c422c",
+            "#c37c54",
+            "#220c07",
+            "#feedc3",
+            "#591e15",
+            "#9b6c7b",
+            "#ebadab"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-cc9cc342",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/cc9cc342-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/cc9cc342.webp",
+              "w": 1264,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Agonía de Escarcha",
+          "author": "Brian Huang",
+          "source": "https://warcraft.wiki.gg/wiki/File:Frostmourne_Concept_by_Brian_Huang.jpg",
+          "notes": "Concept de la espada. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#3c547a",
+            "#19100e",
+            "#7cc3c5",
+            "#263642",
+            "#447e90",
+            "#3b5a5c",
+            "#6b948d",
+            "#a4dbe2"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-37308154",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/37308154-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/37308154.webp",
+              "w": 870,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Gelidar y el Nexo",
+          "author": "Justin Kunz",
+          "source": "https://warcraft.wiki.gg/wiki/File:Coldarra_Concept_Art_Justin_Kunz.jpg",
+          "notes": "Concept de zona. Libro The Art of Blizzard Entertainment, pág. 136. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#947bcc",
+            "#2a2e42",
+            "#edcbf9",
+            "#5b5c7b",
+            "#ababcd",
+            "#6b859b",
+            "#d3d4cc",
+            "#8d85b2"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-cfa221a2",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/cfa221a2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/cfa221a2.webp",
+              "w": 2048,
+              "h": 1117
+            }
+          ]
+        },
+        {
+          "title": "El Trono Helado",
+          "author": "Graven Tung",
+          "source": "https://warcraft.wiki.gg/wiki/File:Frozen_Throne_by_Graven_Tung.jpg",
+          "notes": "Diseño de plano para la cinemática. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#63abbc",
+            "#235364",
+            "#b5e1e6",
+            "#2df7f9",
+            "#127c8b",
+            "#041f2a",
+            "#85cad2",
+            "#0699a8"
+          ],
+          "grande": true,
+          "id": "sobre-wow-wrath-of-the-lich-king-1fd4d8b7",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/1fd4d8b7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/1fd4d8b7.webp",
+              "w": 2048,
+              "h": 872
+            }
+          ]
+        },
+        {
+          "title": "Angrathar, la Puerta de Cólera",
+          "author": "Peter Lee",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wrathgate_Peter_Lee.jpg",
+          "notes": "Arte de entorno. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#061e2a",
+            "#366481",
+            "#264253",
+            "#839aa5",
+            "#5d7d8a",
+            "#a3bec9",
+            "#4b5b64",
+            "#242e39"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-a8536b84",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/a8536b84-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/a8536b84.webp",
+              "w": 1024,
+              "h": 789
+            }
+          ]
+        },
+        {
+          "title": "Bosque Canto de Cristal",
+          "author": "Justin Kunz",
+          "source": "https://warcraft.wiki.gg/wiki/File:Crystalsong_Forest_Art_Justin_Kunz.jpg",
+          "notes": "Concept de zona. En el juego aparece como cuadro en Dalaran. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#caacec",
+            "#2a1433",
+            "#71559d",
+            "#947bc3",
+            "#44395d",
+            "#ab5ad4",
+            "#e6dafa",
+            "#7c6a95"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-f22cb54d",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/f22cb54d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/f22cb54d.webp",
+              "w": 1600,
+              "h": 2000
+            }
+          ]
+        },
+        {
+          "title": "Las Cumbres Tormentosas",
+          "author": "Justin Kunz",
+          "source": "https://warcraft.wiki.gg/wiki/File:Storm_Peaks_Art_Justin_Kunz.jpg",
+          "notes": "Concept de zona. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#849abb",
+            "#242631",
+            "#556174",
+            "#bce2fd",
+            "#8dc1ee",
+            "#b4babd",
+            "#737e9b",
+            "#3d4453"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-7d1a4376",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/7d1a4376-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/7d1a4376.webp",
+              "w": 1200,
+              "h": 840
+            }
+          ]
+        },
+        {
+          "title": "Cuenca de Sholazar",
+          "author": "Justin Kunz",
+          "source": "https://warcraft.wiki.gg/wiki/File:Sholazar_Basin_Art_Justin_Kunz.jpg",
+          "notes": "Concept de zona. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#232304",
+            "#7da195",
+            "#546a32",
+            "#84e9f6",
+            "#434532",
+            "#5d6e6a",
+            "#c3bca4",
+            "#94c6c9"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-668406d4",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/668406d4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/668406d4.webp",
+              "w": 1779,
+              "h": 1000
+            }
+          ]
+        },
+        {
+          "title": "Colinas Pardas",
+          "author": "Justin Kunz",
+          "source": "https://warcraft.wiki.gg/wiki/File:Grizzly_Hills_concept_art.jpg",
+          "notes": "Concept de zona. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#445b2b",
+            "#83a4bb",
+            "#142a1c",
+            "#496789",
+            "#355154",
+            "#617b6b",
+            "#b3d4e2",
+            "#6b85ac"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-b9a8ea63",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/b9a8ea63-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/b9a8ea63.webp",
+              "w": 2000,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Fiordo Aquilonal",
+          "author": "Justin Kunz",
+          "source": "https://warcraft.wiki.gg/wiki/File:Howling_Fjord_art.jpg",
+          "notes": "Concept de zona. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#132915",
+            "#737e90",
+            "#bcb294",
+            "#435857",
+            "#8b7d64",
+            "#2c3c43",
+            "#a5b1bd",
+            "#749aad"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-78e785dc",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/78e785dc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/78e785dc.webp",
+              "w": 1600,
+              "h": 1025
+            }
+          ]
+        },
+        {
+          "title": "Templo del Reposo del Dragón",
+          "author": "Eric Browning",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wyrmrest_Temple_concept_by_Eric_Browning.jpg",
+          "notes": "Concept de arquitectura. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#aeb6c0",
+            "#372015",
+            "#567283",
+            "#743d31",
+            "#354253",
+            "#83949b",
+            "#d27f05",
+            "#826662"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-c58f37f2",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/c58f37f2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/c58f37f2.webp",
+              "w": 1207,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Ulduar, sala de cristal",
+          "author": "Eric Browning",
+          "source": "https://warcraft.wiki.gg/wiki/File:Ulduarconcept.jpg",
+          "notes": "Concept de interior. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#29151e",
+            "#ba549c",
+            "#cbb59c",
+            "#7a5d53",
+            "#6b3354",
+            "#dc7ccd",
+            "#4c3a34",
+            "#faf4fa"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-d3549487",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/d3549487-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/d3549487.webp",
+              "w": 1466,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Ulduar, prisión de Yogg-Saron",
+          "author": "Eric Browning",
+          "source": "https://warcraft.wiki.gg/wiki/File:Prison_of_Yogg-Saron_concept_by_Eric_Browning.jpg",
+          "notes": "Concept de interior. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#210f05",
+            "#1b9bab",
+            "#135464",
+            "#33dce3",
+            "#1f826e",
+            "#63432b",
+            "#635b65",
+            "#333444"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-a2a26f18",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/a2a26f18-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/a2a26f18.webp",
+              "w": 1600,
+              "h": 1174
+            }
+          ]
+        },
+        {
+          "title": "La Forja de Almas",
+          "author": "Eric Browning",
+          "source": "https://warcraft.wiki.gg/wiki/File:Forgeofsouls.jpg",
+          "notes": "Concept de mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#073353",
+            "#3496bb",
+            "#16617d",
+            "#020d13",
+            "#4adbeb",
+            "#792b1a",
+            "#617f92",
+            "#e4f5f7"
+          ],
+          "grande": true,
+          "id": "sobre-wow-wrath-of-the-lich-king-484e3c8b",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/484e3c8b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/484e3c8b.webp",
+              "w": 2048,
+              "h": 1068
+            }
+          ]
+        },
+        {
+          "title": "Azjol-Nerub",
+          "author": "Peter Lee",
+          "source": "https://warcraft.wiki.gg/wiki/File:Azjol-Nerub_concept_by_Peter_Lee.jpg",
+          "notes": "Concept de mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#051619",
+            "#26728b",
+            "#073f48",
+            "#4adcdc",
+            "#2eacbb",
+            "#40826b",
+            "#6da481",
+            "#155569"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-1816b238",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/1816b238-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/1816b238.webp",
+              "w": 1600,
+              "h": 960
+            }
+          ]
+        },
+        {
+          "title": "El Nexo, cueva de cristal",
+          "author": "Eric Browning",
+          "source": "https://warcraft.wiki.gg/wiki/File:Nexus_concept_by_Eric_Browning_2.jpg",
+          "notes": "Concept de mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#434dca",
+            "#05074b",
+            "#181f94",
+            "#83a3ec",
+            "#6374dc",
+            "#be73e5",
+            "#7422b3",
+            "#e5b3f1"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-f8d2845d",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/f8d2845d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/f8d2845d.webp",
+              "w": 2048,
+              "h": 1687
+            }
+          ]
+        },
+        {
+          "title": "Edificios vrykul sobre el acantilado",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:OfficialArtworkImageHowlingFjord18.jpg",
+          "notes": "Concept de arquitectura del Fiordo Aquilonal. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#9497b0",
+            "#2a0e04",
+            "#8b4522",
+            "#55391e",
+            "#73635c",
+            "#e5bb49",
+            "#ab3a2d",
+            "#544d4b"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-8e4ba047",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/8e4ba047-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/8e4ba047.webp",
+              "w": 2048,
+              "h": 1980
+            }
+          ]
+        },
+        {
+          "title": "Barco vrykul",
+          "author": "Eric Browning",
+          "source": "https://warcraft.wiki.gg/wiki/File:Vrykul_ship_concept_by_Eric_Browning.jpg",
+          "notes": "Concept de barco. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#faf8f6",
+            "#431c0d",
+            "#a9968b",
+            "#845434",
+            "#d1cabe",
+            "#69251a",
+            "#b37444",
+            "#5c5552"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-4974c565",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/4974c565-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/4974c565.webp",
+              "w": 2048,
+              "h": 1583
+            }
+          ]
+        },
+        {
+          "title": "Edificio gigante colmillarr",
+          "author": "Kevin K. Griffith",
+          "source": "https://warcraft.wiki.gg/wiki/File:Tuskarr_giant_building.jpg",
+          "notes": "Concept de arquitectura. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#fdf2cc",
+            "#8f9dd9",
+            "#2c3b5b",
+            "#6b7485",
+            "#beb09c",
+            "#fba334",
+            "#101734",
+            "#634e51"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-d8ab5b06",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/d8ab5b06-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/d8ab5b06.webp",
+              "w": 1600,
+              "h": 1012
+            }
+          ]
+        },
+        {
+          "title": "Caballero de la Muerte",
+          "author": "Glenn Rane",
+          "source": "https://warcraft.wiki.gg/wiki/File:DeathKnightRaneman_colored.jpg",
+          "notes": "Arte de personaje. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#4c4b4c",
+            "#0c0e19",
+            "#807b77",
+            "#a39da4",
+            "#1c2d43",
+            "#5b6475",
+            "#342326",
+            "#3d4661"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-93e13123",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/93e13123-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/93e13123.webp",
+              "w": 2048,
+              "h": 1547
+            }
+          ]
+        },
+        {
+          "title": "Caballero de la Muerte, boceto de armadura",
+          "author": "Mark Gibbons",
+          "source": "https://warcraft.wiki.gg/wiki/File:Death_Knight_WotLK_armor_concept.jpg",
+          "notes": "Boceto de personaje a lápiz. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#959996",
+            "#454946",
+            "#cccfd0",
+            "#6d716e",
+            "#e6e6e8",
+            "#b4b7b8",
+            "#1f211e"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-979ba971",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/979ba971-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/979ba971.webp",
+              "w": 1342,
+              "h": 1820
+            }
+          ]
+        },
+        {
+          "title": "Taunka",
+          "author": "Jimmy Lo",
+          "source": "https://warcraft.wiki.gg/wiki/File:Taunkacolored.jpg",
+          "notes": "Concept de personaje. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#6688a4",
+            "#1a0f18",
+            "#dbe6f1",
+            "#ba753e",
+            "#365067",
+            "#6b4332",
+            "#adbbca",
+            "#786f71"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-dc33b93d",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/dc33b93d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/dc33b93d.webp",
+              "w": 1618,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Colmipala",
+          "author": "Mark Gibbons",
+          "source": "https://warcraft.wiki.gg/wiki/File:Shoveltuskbestiary.jpg",
+          "notes": "Concept de criatura. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#fefefe",
+            "#329dca",
+            "#444d7a",
+            "#0b0f21",
+            "#4c75a3",
+            "#747354",
+            "#23334c",
+            "#a2ccf6"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-fc2280af",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/fc2280af-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/fc2280af.webp",
+              "w": 2048,
+              "h": 1639
+            }
+          ]
+        },
+        {
+          "title": "Sindragosa",
+          "author": "Bernie Kang",
+          "source": "https://warcraft.wiki.gg/wiki/File:Sindragosa_side.jpg",
+          "notes": "Concept de criatura. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#becee1",
+            "#2d392e",
+            "#837d5b",
+            "#436b72",
+            "#659caa",
+            "#0d120c",
+            "#4d584e",
+            "#abedfa"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-4c118e80",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/4c118e80-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/4c118e80.webp",
+              "w": 1300,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Kalimdor",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wrath_of_the_Lich_King_3.3_Kalimdor_loading_screen.jpg",
+          "notes": "Pantalla de carga del continente, versión panorámica del parche 3.3. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#e9b54c",
+            "#924d19",
+            "#3a0e01",
+            "#bc8433",
+            "#633c0b",
+            "#045185",
+            "#e8dd79",
+            "#037ba2"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-b6613917",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/b6613917-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/b6613917.webp",
+              "w": 1920,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Reinos del Este",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wrath_of_the_Lich_King_3.3_Eastern_Kingdoms_loading_screen.jpg",
+          "notes": "Pantalla de carga del continente, versión panorámica del parche 3.3. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#e1ad44",
+            "#833d04",
+            "#421d01",
+            "#b47b23",
+            "#0a4d85",
+            "#f6e39c",
+            "#097c9f",
+            "#a25a0e"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-08c0fe0b",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/08c0fe0b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/08c0fe0b.webp",
+              "w": 1920,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Acherus",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wrath_of_the_Lich_King_Acherus_loading_screen.jpg",
+          "notes": "Pantalla de carga de la zona inicial del Caballero de la Muerte. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#825c24",
+            "#060b23",
+            "#f0dfcc",
+            "#337bb4",
+            "#fce323",
+            "#5c3b17",
+            "#e68c25",
+            "#3c5463"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-1b9bfe95",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/1b9bfe95-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/1b9bfe95.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Fortaleza de Utgarde",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Utgarde_Keep_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#210f04",
+            "#ab4c12",
+            "#fae464",
+            "#5f380b",
+            "#3372a5",
+            "#e27d23",
+            "#916b2d",
+            "#eea93a"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-8b81a76f",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/8b81a76f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/8b81a76f.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Azjol-Nerub",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Azjol-Nerub_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#835e2a",
+            "#0b0719",
+            "#3d6985",
+            "#f6db20",
+            "#5c3b17",
+            "#332b44",
+            "#6e9ec1",
+            "#eca41f"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-f9686b40",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/f9686b40-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/f9686b40.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: El Oculus",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:The_Oculus_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#423db4",
+            "#84622d",
+            "#aeacf1",
+            "#281718",
+            "#7b74e5",
+            "#39356c",
+            "#fadc0b",
+            "#5c3b17"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-9bb238bf",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/9bb238bf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/9bb238bf.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: La Matanza de Stratholme",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Culling_of_Stratholme_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#2d1a06",
+            "#8d7143",
+            "#833c3c",
+            "#fadc12",
+            "#3075b0",
+            "#d38d92",
+            "#654117",
+            "#e58a24"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-c0cecfef",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/c0cecfef-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/c0cecfef.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Foso de Saron",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Pit_of_Saron_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#825a1e",
+            "#040e19",
+            "#a3cace",
+            "#135b6b",
+            "#fae535",
+            "#5a3617",
+            "#a07f49",
+            "#2b8c9c"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-03e9ec77",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/03e9ec77-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/03e9ec77.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Ulduar",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Ulduar_loading_screen.jpg",
+          "notes": "Pantalla de carga de la banda. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#825c24",
+            "#060b23",
+            "#63c3c4",
+            "#fbe32c",
+            "#2c636c",
+            "#50340f",
+            "#1d3a44",
+            "#e48b26"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-b222b9fd",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/b222b9fd-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/b222b9fd.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Ciudadela de la Corona de Hielo",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Icecrown_Citadel_loading_screen.jpg",
+          "notes": "Pantalla de carga de la banda. Wrath of the Lich King (2008), Blizzard Entertainment.",
+          "colors": [
+            "#825b24",
+            "#1b1b07",
+            "#75c2b5",
+            "#fce311",
+            "#265451",
+            "#5c3b17",
+            "#a17f4a",
+            "#3479ad"
+          ],
+          "id": "sobre-wow-wrath-of-the-lich-king-96fa7d5e",
+          "thumb": "sobres/wow-wrath-of-the-lich-king/96fa7d5e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/wow-wrath-of-the-lich-king/96fa7d5e.webp",
+              "w": 1280,
+              "h": 1024
+            }
+          ]
+        }
+      ]
     }
   ]
 }
