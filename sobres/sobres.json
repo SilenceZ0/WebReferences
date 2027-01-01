@@ -14759,6 +14759,1037 @@
           ]
         }
       ]
+    },
+    {
+      "id": "world-of-warcraft-classic",
+      "nombre": "World of Warcraft Classic",
+      "categoria": "videojuegos",
+      "detalle": "Blizzard, 2004",
+      "texto": "Azeroth antes de las expansiones: bosques pintados como decorados de cuento, lápiz con colmillos, hombreras imposibles y pantallas de carga en pergamino que aún suenan a mazmorra.",
+      "sobre": "sobres/world-of-warcraft-classic/sobre-dd81ffc1.svg",
+      "colors": [
+        "#f34c07",
+        "#7b2c18",
+        "#e2a146",
+        "#3e5a12",
+        "#1c1b1c",
+        "#eff0ec",
+        "#5da6aa",
+        "#524d8c"
+      ],
+      "portada": {
+        "src": "sobres/world-of-warcraft-classic/a5c21596.webp",
+        "x": 0.5,
+        "y": 0.5,
+        "zoom": 1
+      },
+      "referencias": [
+        {
+          "title": "El Portal Oscuro, pantalla de inicio",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:WoW_Login_No_Text.jpg",
+          "notes": "Pantalla de inicio de sesión original, sin textos. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#cb541a",
+            "#040012",
+            "#fdb32c",
+            "#733c24",
+            "#fefe54",
+            "#c7f8fe",
+            "#f48524",
+            "#f4bb8d"
+          ],
+          "grande": true,
+          "id": "sobre-world-of-warcraft-classic-d0136f45",
+          "thumb": "sobres/world-of-warcraft-classic/d0136f45-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/d0136f45.webp",
+              "w": 1920,
+              "h": 1080
+            }
+          ]
+        },
+        {
+          "title": "Vega de Tuercespina",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:Stranglethorn_concept.jpg",
+          "notes": "Concept de zona, hacia 2003. Pintura digital. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#8ba5f9",
+            "#5a7422",
+            "#1b2c0b",
+            "#bbc34c",
+            "#4d7175",
+            "#3b4c1b",
+            "#9da29a",
+            "#a7c9ee"
+          ],
+          "id": "sobre-world-of-warcraft-classic-fbfef4d4",
+          "thumb": "sobres/world-of-warcraft-classic/fbfef4d4-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/fbfef4d4.webp",
+              "w": 1080,
+              "h": 840
+            }
+          ]
+        },
+        {
+          "title": "Montaña Roca Negra",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:Blackrock_Mountain_TAoWoW.jpg",
+          "notes": "Concept de zona. Libro The Art of World of Warcraft, pág. 109. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#9b331b",
+            "#3a160c",
+            "#dd8d33",
+            "#643315",
+            "#a46225",
+            "#791f13",
+            "#c45b2b",
+            "#dfa928"
+          ],
+          "id": "sobre-world-of-warcraft-classic-1b1795c7",
+          "thumb": "sobres/world-of-warcraft-classic/1b1795c7-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/1b1795c7.webp",
+              "w": 1000,
+              "h": 1300
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Kalimdor",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Classic_Kalimdor_loading_screen.jpg",
+          "notes": "Pantalla de carga original del continente. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#231328",
+            "#898265",
+            "#554126",
+            "#edd33d",
+            "#4e5a63",
+            "#e99425",
+            "#648a9d",
+            "#3d2a15"
+          ],
+          "id": "sobre-world-of-warcraft-classic-bb45ebd5",
+          "thumb": "sobres/world-of-warcraft-classic/bb45ebd5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/bb45ebd5.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Reinos del Este",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Classic_Eastern_Kingdoms_loading_screen.jpg",
+          "notes": "Pantalla de carga original del continente. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#594926",
+            "#988a66",
+            "#1e2217",
+            "#f4e336",
+            "#e69429",
+            "#432e0d",
+            "#6e6847",
+            "#2e4241"
+          ],
+          "id": "sobre-world-of-warcraft-classic-e288b182",
+          "thumb": "sobres/world-of-warcraft-classic/e288b182-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/e288b182.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Acantilados al amanecer",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:Discovery_full_art.png",
+          "notes": "Concept de entorno. Salía en los créditos originales del juego. Libro The Art of World of Warcraft, págs. 98-99. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#f4b44b",
+            "#163b5c",
+            "#739b9b",
+            "#9c9364",
+            "#f4eb5c",
+            "#546354",
+            "#0b1b2c",
+            "#b3cdca"
+          ],
+          "id": "sobre-world-of-warcraft-classic-670645e9",
+          "thumb": "sobres/world-of-warcraft-classic/670645e9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/670645e9.webp",
+              "w": 800,
+              "h": 463
+            }
+          ]
+        },
+        {
+          "title": "Claros de Tirisfal, molinos de Agamand",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:Tirisfal_Glades_concept.jpg",
+          "notes": "Concept de zona, hacia 2003. Pintura digital. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#060b09",
+            "#74e4ba",
+            "#2c734b",
+            "#35aa74",
+            "#0f442e",
+            "#0e2b22",
+            "#6bc4a5",
+            "#5bcc8b"
+          ],
+          "grande": true,
+          "id": "sobre-world-of-warcraft-classic-8f0d1ce2",
+          "thumb": "sobres/world-of-warcraft-classic/8f0d1ce2-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/8f0d1ce2.webp",
+              "w": 1024,
+              "h": 431
+            }
+          ]
+        },
+        {
+          "title": "Bosque del Ocaso",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Concept_duskwood.jpg",
+          "notes": "Concept de zona, publicado en la web oficial antes del lanzamiento (2003). World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#230b0b",
+            "#6c8ca3",
+            "#354e61",
+            "#abcedb",
+            "#7aad92",
+            "#5a7564",
+            "#24322d",
+            "#4e6c81"
+          ],
+          "id": "sobre-world-of-warcraft-classic-67e975e5",
+          "thumb": "sobres/world-of-warcraft-classic/67e975e5-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/67e975e5.webp",
+              "w": 700,
+              "h": 467
+            }
+          ]
+        },
+        {
+          "title": "Knight's Hollow",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:KnightsHollow.jpeg",
+          "notes": "Concept de entorno. Libro The Art of World of Warcraft, pág. 115. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#74caad",
+            "#030608",
+            "#4b6c54",
+            "#0a3d41",
+            "#749463",
+            "#a5fdec",
+            "#acf3aa",
+            "#4b4a24"
+          ],
+          "id": "sobre-world-of-warcraft-classic-02e5de3f",
+          "thumb": "sobres/world-of-warcraft-classic/02e5de3f-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/02e5de3f.webp",
+              "w": 700,
+              "h": 512
+            }
+          ]
+        },
+        {
+          "title": "Las Mil Agujas",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:Thousand_Needles_concept_art.jpg",
+          "notes": "Concept de zona. Libro The Art of World of Warcraft, pág. 128. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#7a454b",
+            "#e5b395",
+            "#43161c",
+            "#f2f9dc",
+            "#b47c72",
+            "#a593bb",
+            "#995d5b",
+            "#f0d6c2"
+          ],
+          "id": "sobre-world-of-warcraft-classic-f10a8c1e",
+          "thumb": "sobres/world-of-warcraft-classic/f10a8c1e-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/f10a8c1e.webp",
+              "w": 768,
+              "h": 512
+            }
+          ]
+        },
+        {
+          "title": "Las Tierras Devastadas, estudio de color",
+          "author": "Bill Petras",
+          "source": "https://warcraft.wiki.gg/wiki/File:Blasted_Lands_concept_art_Bill_Petras.jpg",
+          "notes": "Estudio de color de la zona. Libro The Art of World of Warcraft, pág. 136. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#73250b",
+            "#cc7326",
+            "#3c221e",
+            "#5e539b",
+            "#95491d",
+            "#4c3d5c",
+            "#745245",
+            "#8d83db"
+          ],
+          "grande": true,
+          "id": "sobre-world-of-warcraft-classic-353f7656",
+          "thumb": "sobres/world-of-warcraft-classic/353f7656-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/353f7656.webp",
+              "w": 923,
+              "h": 386
+            }
+          ]
+        },
+        {
+          "title": "Frondavil",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Felwood_TAoW.jpg",
+          "notes": "Concept de zona. Libro The Art of World of Warcraft. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#8aac16",
+            "#1b3406",
+            "#546c19",
+            "#e4e46b",
+            "#051304",
+            "#b2c72c",
+            "#658c21",
+            "#2a530e"
+          ],
+          "id": "sobre-world-of-warcraft-classic-b1a13ff9",
+          "thumb": "sobres/world-of-warcraft-classic/b1a13ff9-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/b1a13ff9.webp",
+              "w": 970,
+              "h": 906
+            }
+          ]
+        },
+        {
+          "title": "Las Estepas Ardientes",
+          "author": "Peter Lee",
+          "source": "https://warcraft.wiki.gg/wiki/File:BurningSteppesArt.jpg",
+          "notes": "Concept de zona. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#944b33",
+            "#2c0602",
+            "#632c1b",
+            "#dc3a15",
+            "#9b7a83",
+            "#f4eaee",
+            "#c49682",
+            "#83230d"
+          ],
+          "grande": true,
+          "id": "sobre-world-of-warcraft-classic-007849ec",
+          "thumb": "sobres/world-of-warcraft-classic/007849ec-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/007849ec.webp",
+              "w": 1000,
+              "h": 361
+            }
+          ]
+        },
+        {
+          "title": "Karazhan, la biblioteca",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Karazhan_TAoWoW.jpg",
+          "notes": "Concept de interior. Libro The Art of World of Warcraft, pág. 117. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#0a162a",
+            "#9a8a45",
+            "#33628c",
+            "#544a25",
+            "#163954",
+            "#c5b143",
+            "#7b642b",
+            "#3b2c0e"
+          ],
+          "id": "sobre-world-of-warcraft-classic-35ee4b48",
+          "thumb": "sobres/world-of-warcraft-classic/35ee4b48-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/35ee4b48.webp",
+              "w": 1144,
+              "h": 802
+            }
+          ]
+        },
+        {
+          "title": "Zahúrda Rojocieno",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Razorfen_Downs_concept_2.jpg",
+          "notes": "Concept de mazmorra. Dosier de prensa del E3 2002. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#6b452c",
+            "#ca8554",
+            "#241519",
+            "#9d623b",
+            "#f8f4ec",
+            "#d4c39b",
+            "#4a3d44",
+            "#844926"
+          ],
+          "grande": true,
+          "id": "sobre-world-of-warcraft-classic-6eb25b7a",
+          "thumb": "sobres/world-of-warcraft-classic/6eb25b7a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/6eb25b7a.webp",
+              "w": 2048,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Las Minas de la Muerte, sala del mástil",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Mast_Room_concept_art.jpg",
+          "notes": "Boceto de mazmorra. Dosier de prensa del E3 2002. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#fefefe",
+            "#8c8c8c",
+            "#343434",
+            "#c3c3c3",
+            "#646464",
+            "#141414",
+            "#a4a4a4",
+            "#e3e3e3"
+          ],
+          "id": "sobre-world-of-warcraft-classic-1d24fb46",
+          "thumb": "sobres/world-of-warcraft-classic/1d24fb46-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/1d24fb46.webp",
+              "w": 2048,
+              "h": 1748
+            }
+          ]
+        },
+        {
+          "title": "Puertas de Ventormenta",
+          "author": "Thomas Jung",
+          "source": "https://warcraft.wiki.gg/wiki/File:Stormwind_Gates_concept_art.jpg",
+          "notes": "Boceto a lápiz. Autor atribuido por la firma. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#ededeb",
+            "#808277",
+            "#b7b8af",
+            "#484a3f",
+            "#d8d1cf",
+            "#9a9b95",
+            "#606257",
+            "#2b2c22"
+          ],
+          "id": "sobre-world-of-warcraft-classic-7c7170ca",
+          "thumb": "sobres/world-of-warcraft-classic/7c7170ca-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/7c7170ca.webp",
+              "w": 2048,
+              "h": 1645
+            }
+          ]
+        },
+        {
+          "title": "Crucero élfico",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Unknown_boat.png",
+          "notes": "Concept de barco. Dosier de prensa del E3 2002. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#bc9a7e",
+            "#fef0ce",
+            "#733333",
+            "#0a0606",
+            "#a35b55",
+            "#dcc4b3",
+            "#745b4b",
+            "#3b2d2a"
+          ],
+          "id": "sobre-world-of-warcraft-classic-6d861a7d",
+          "thumb": "sobres/world-of-warcraft-classic/6d861a7d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/6d861a7d.webp",
+              "w": 1755,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Mapa de Azeroth, 1999",
+          "author": "Chris Metzen",
+          "source": "https://warcraft.wiki.gg/wiki/File:Azeroth_map_concept_Metzen_1999_wall_painting.jpg",
+          "notes": "Mapa pintado en la pared del equipo de desarrollo en 1999. Libro The World of Warcraft Diary, pág. 33. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#cbb17c",
+            "#92441f",
+            "#ac8b43",
+            "#c7c8b9",
+            "#4b5324",
+            "#9a998e",
+            "#632a0e",
+            "#24293c"
+          ],
+          "id": "sobre-world-of-warcraft-classic-a0babaae",
+          "thumb": "sobres/world-of-warcraft-classic/a0babaae-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/a0babaae.webp",
+              "w": 2048,
+              "h": 1680
+            }
+          ]
+        },
+        {
+          "title": "Orco, arte de la caja",
+          "author": "Gerald Brom",
+          "source": "https://warcraft.wiki.gg/wiki/File:Orc_from_WoW_box_art.jpg",
+          "notes": "Ilustración para la caja de la edición estándar. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#1a1a0f",
+            "#ab5c1f",
+            "#bcab2c",
+            "#4c4b23",
+            "#7c7b33",
+            "#733b22",
+            "#3b341c",
+            "#84531d"
+          ],
+          "id": "sobre-world-of-warcraft-classic-a5c21596",
+          "thumb": "sobres/world-of-warcraft-classic/a5c21596-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/a5c21596.webp",
+              "w": 1080,
+              "h": 951
+            }
+          ]
+        },
+        {
+          "title": "Elfa de la noche, arte de la caja",
+          "author": "Gerald Brom",
+          "source": "https://warcraft.wiki.gg/wiki/File:Night_elf_from_WoW_box_art.jpg",
+          "notes": "Ilustración para la caja de la edición estándar. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#1e357b",
+            "#00b2c4",
+            "#070d28",
+            "#1472ad",
+            "#e4c4da",
+            "#8e63a1",
+            "#ac94bb",
+            "#2e493b"
+          ],
+          "id": "sobre-world-of-warcraft-classic-ee7f8a3b",
+          "thumb": "sobres/world-of-warcraft-classic/ee7f8a3b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/ee7f8a3b.webp",
+              "w": 939,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Tauren, arte de la caja",
+          "author": "Gerald Brom",
+          "source": "https://warcraft.wiki.gg/wiki/File:Tauren_by_Gerald_Brom.jpg",
+          "notes": "Ilustración para la caja de la edición estándar. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#c88c56",
+            "#291917",
+            "#7c4c1b",
+            "#4c4135",
+            "#927a5f",
+            "#d6c19a",
+            "#9c611c",
+            "#6c5b53"
+          ],
+          "id": "sobre-world-of-warcraft-classic-933a9164",
+          "thumb": "sobres/world-of-warcraft-classic/933a9164-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/933a9164.webp",
+              "w": 1455,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Enano, arte de la caja",
+          "author": "Gerald Brom",
+          "source": "https://warcraft.wiki.gg/wiki/File:Dwarf_hunter_by_Gerald_Brom.jpg",
+          "notes": "Ilustración para la caja de la edición estándar. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#8c6345",
+            "#210605",
+            "#5b2e1a",
+            "#7aa5ad",
+            "#54736d",
+            "#b17c5c",
+            "#6c4e39",
+            "#41170b"
+          ],
+          "id": "sobre-world-of-warcraft-classic-e89fab45",
+          "thumb": "sobres/world-of-warcraft-classic/e89fab45-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/e89fab45.webp",
+              "w": 1327,
+              "h": 1024
+            }
+          ]
+        },
+        {
+          "title": "Guerrero Renegado",
+          "author": "Carlo Arellano",
+          "source": "https://warcraft.wiki.gg/wiki/File:Forsaken_Warrior.jpg",
+          "notes": "Arte de personaje. Aparece en la pantalla de carga de los Reinos del Este. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#569aa0",
+            "#13505f",
+            "#a44d0a",
+            "#150301",
+            "#2d7481",
+            "#5c4a1c",
+            "#ccaa63",
+            "#86c1c2"
+          ],
+          "id": "sobre-world-of-warcraft-classic-cd8eafcf",
+          "thumb": "sobres/world-of-warcraft-classic/cd8eafcf-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/cd8eafcf.webp",
+              "w": 1583,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Trol de la jungla",
+          "author": "Justin Thavirat",
+          "source": "https://warcraft.wiki.gg/wiki/File:JungleTroll.jpg",
+          "notes": "Arte de personaje. Aparece en la pantalla de carga de Kalimdor. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#4b423c",
+            "#b28a34",
+            "#ab2a35",
+            "#7b6c92",
+            "#23030c",
+            "#641116",
+            "#835d22",
+            "#52456c"
+          ],
+          "id": "sobre-world-of-warcraft-classic-cb582acc",
+          "thumb": "sobres/world-of-warcraft-classic/cb582acc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/cb582acc.webp",
+              "w": 2048,
+              "h": 1828
+            }
+          ]
+        },
+        {
+          "title": "Gólem de la cosecha",
+          "author": "Roman Kenney, Bill Petras, Justin Thavirat",
+          "source": "https://warcraft.wiki.gg/wiki/File:Harvest_Golem.jpg",
+          "notes": "Concept de criatura para los Páramos de Poniente. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#ac8224",
+            "#44230d",
+            "#94a6b0",
+            "#f3ba4b",
+            "#7a5c23",
+            "#887f6e",
+            "#c35c25",
+            "#faea6b"
+          ],
+          "id": "sobre-world-of-warcraft-classic-35ef202d",
+          "thumb": "sobres/world-of-warcraft-classic/35ef202d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/35ef202d.webp",
+              "w": 1600,
+              "h": 1163
+            }
+          ]
+        },
+        {
+          "title": "Serpiente alada",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:The_Art_of_World_of_Warcraft_wind_serpent_concept_art.png",
+          "notes": "Concept de criatura. Libro The Art of World of Warcraft, pág. 58. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#e3a346",
+            "#64491e",
+            "#90b024",
+            "#431b0d",
+            "#6d7a1b",
+            "#a32a17",
+            "#ed632d",
+            "#a26d22"
+          ],
+          "id": "sobre-world-of-warcraft-classic-4e99040c",
+          "thumb": "sobres/world-of-warcraft-classic/4e99040c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/4e99040c.webp",
+              "w": 802,
+              "h": 705
+            }
+          ]
+        },
+        {
+          "title": "Múrloc",
+          "author": "Roman Kenney",
+          "source": "https://warcraft.wiki.gg/wiki/File:Murloc_by_Roman_Kenney.jpg",
+          "notes": "Boceto de criatura a lápiz. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#fcfcfc",
+            "#949494",
+            "#c4c4c4",
+            "#5c5c5c",
+            "#e4e4e4",
+            "#acacac",
+            "#7c7c7c",
+            "#444444"
+          ],
+          "id": "sobre-world-of-warcraft-classic-4284f559",
+          "thumb": "sobres/world-of-warcraft-classic/4284f559-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/4284f559.webp",
+              "w": 777,
+              "h": 833
+            }
+          ]
+        },
+        {
+          "title": "Engendro de dragón",
+          "author": "Roman Kenney",
+          "source": "https://warcraft.wiki.gg/wiki/File:Dragonspawn_Classic.jpg",
+          "notes": "Boceto de criatura a lápiz. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#f3f3f4",
+            "#72726e",
+            "#272824",
+            "#aeaeb0",
+            "#4f504b",
+            "#cfd0cd",
+            "#8f908a",
+            "#050504"
+          ],
+          "id": "sobre-world-of-warcraft-classic-bf12dad1",
+          "thumb": "sobres/world-of-warcraft-classic/bf12dad1-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/bf12dad1.webp",
+              "w": 1533,
+              "h": 1200
+            }
+          ]
+        },
+        {
+          "title": "Cazador tauren",
+          "author": "Samwise Didier",
+          "source": "https://warcraft.wiki.gg/wiki/File:Tauren_Hunter.jpg",
+          "notes": "Arte de personaje a lápiz. Libro del quinto aniversario, BattleCry. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#ffffff",
+            "#2b2b2b",
+            "#8c8b8b",
+            "#545353",
+            "#bfbfc1",
+            "#6f6f71",
+            "#a6a6a8",
+            "#403e3f"
+          ],
+          "id": "sobre-world-of-warcraft-classic-4fa898af",
+          "thumb": "sobres/world-of-warcraft-classic/4fa898af-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/4fa898af.webp",
+              "w": 1550,
+              "h": 2048
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Las Minas de la Muerte",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:The_Deadmines_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#53acb3",
+            "#814916",
+            "#0e2429",
+            "#3c6463",
+            "#f4eb39",
+            "#a17535",
+            "#532406",
+            "#bbd59e"
+          ],
+          "id": "sobre-world-of-warcraft-classic-280b273b",
+          "thumb": "sobres/world-of-warcraft-classic/280b273b-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/280b273b.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Cuevas de los Lamentos",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Wailing_Caverns_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#815017",
+            "#248c25",
+            "#141a06",
+            "#1b5c4a",
+            "#f4eb39",
+            "#532d11",
+            "#a37b3c",
+            "#636c24"
+          ],
+          "id": "sobre-world-of-warcraft-classic-a79b5a5a",
+          "thumb": "sobres/world-of-warcraft-classic/a79b5a5a-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/a79b5a5a.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Monasterio Escarlata",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Scarlet_Monastery_old_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#20814e",
+            "#6d400f",
+            "#bbebe6",
+            "#07170c",
+            "#a37a3d",
+            "#f8f243",
+            "#5aba95",
+            "#124b2c"
+          ],
+          "id": "sobre-world-of-warcraft-classic-9342cfef",
+          "thumb": "sobres/world-of-warcraft-classic/9342cfef-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/9342cfef.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Gnomeregan",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Gnomeregan_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#72420f",
+            "#4a8b7c",
+            "#1e2c2a",
+            "#f4ed3b",
+            "#a37b3c",
+            "#3d5c53",
+            "#522509",
+            "#d3d4a9"
+          ],
+          "id": "sobre-world-of-warcraft-classic-1ec16e9c",
+          "thumb": "sobres/world-of-warcraft-classic/1ec16e9c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/1ec16e9c.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Profundidades de Roca Negra",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Blackrock_Depths_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la mazmorra. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#d36313",
+            "#590f01",
+            "#fec425",
+            "#835423",
+            "#0b0001",
+            "#812606",
+            "#fd9324",
+            "#a37b3c"
+          ],
+          "id": "sobre-world-of-warcraft-classic-e5a4a97d",
+          "thumb": "sobres/world-of-warcraft-classic/e5a4a97d-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/e5a4a97d.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Núcleo de Magma",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Molten_Core_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la banda. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#ac1c05",
+            "#340c05",
+            "#fb6d1e",
+            "#ec2c04",
+            "#83531d",
+            "#faf335",
+            "#731c06",
+            "#fca31c"
+          ],
+          "id": "sobre-world-of-warcraft-classic-f7f06dc3",
+          "thumb": "sobres/world-of-warcraft-classic/f7f06dc3-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/f7f06dc3.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Guarida de Onyxia",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Onyxia%27s_Lair_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la banda. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#74b35c",
+            "#612f0c",
+            "#1a5b45",
+            "#130602",
+            "#926d3a",
+            "#2b946b",
+            "#8ce26c",
+            "#e6a92d"
+          ],
+          "id": "sobre-world-of-warcraft-classic-3192becc",
+          "thumb": "sobres/world-of-warcraft-classic/3192becc-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/3192becc.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Templo de Ahn'Qiraj",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Temple_of_Ahn%27Qiraj_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la banda. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#936a2e",
+            "#321609",
+            "#9c639d",
+            "#f4e541",
+            "#633b15",
+            "#644472",
+            "#725d5c",
+            "#443444"
+          ],
+          "id": "sobre-world-of-warcraft-classic-9ac7dd10",
+          "thumb": "sobres/world-of-warcraft-classic/9ac7dd10-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/9ac7dd10.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Naxxramas",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Naxxramas_loading_screen.jpg",
+          "notes": "Pantalla de carga original de la banda. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#7c5a25",
+            "#1c0d06",
+            "#365359",
+            "#f3e32e",
+            "#83a4a5",
+            "#542d0b",
+            "#c54509",
+            "#9d814c"
+          ],
+          "id": "sobre-world-of-warcraft-classic-8cc2ac96",
+          "thumb": "sobres/world-of-warcraft-classic/8cc2ac96-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/8cc2ac96.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        },
+        {
+          "title": "Pantalla de carga: Valle de Alterac",
+          "author": "Blizzard Entertainment",
+          "source": "https://warcraft.wiki.gg/wiki/File:Alterac_Valley_loading_screen.jpg",
+          "notes": "Pantalla de carga original del campo de batalla. World of Warcraft (2004), Blizzard Entertainment.",
+          "colors": [
+            "#565293",
+            "#fffb52",
+            "#dc9354",
+            "#231c43",
+            "#835243",
+            "#fecb44",
+            "#928d3b",
+            "#e2b5ab"
+          ],
+          "id": "sobre-world-of-warcraft-classic-f82db45c",
+          "thumb": "sobres/world-of-warcraft-classic/f82db45c-mini.webp",
+          "images": [
+            {
+              "src": "sobres/world-of-warcraft-classic/f82db45c.webp",
+              "w": 800,
+              "h": 600
+            }
+          ]
+        }
+      ]
     }
   ]
 }
