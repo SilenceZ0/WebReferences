@@ -19,11 +19,13 @@
 </header>
 <main>
   <div class="drop">
-    <strong>Arrastra imágenes o pégalas con Ctrl+V</strong>
-    <p>Se reducen y convierten a WebP, y la paleta se saca sola.</p>
+    <strong>Arrastra imágenes o una carpeta entera</strong>
+    <p>También puedes pegarlas con Ctrl+V. Se reducen y convierten a WebP, y la paleta se saca sola.</p>
     <button class="btn main" id="pick" type="button">Elegir imágenes</button>
+    <button class="btn" id="pick-folder" type="button">Elegir carpeta</button>
     <label><input type="checkbox" id="group"> Juntarlas en una sola ficha</label>
     <input type="file" id="files" accept="image/*" multiple hidden>
+    <input type="file" id="folder" webkitdirectory hidden>
   </div>
   <div class="bar"><p id="status" role="status"></p><button class="btn main" id="save" type="button" hidden>Guardar todo</button></div>
   <div class="all" id="all" hidden><div class="f">

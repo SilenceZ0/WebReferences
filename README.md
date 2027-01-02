@@ -6,7 +6,8 @@ Biblioteca personal de referencias visuales. Web estática con HTML, CSS y JS, s
 
 1. Doble clic en `editor.bat` (necesita Python).
 2. Arrastra imágenes, pégalas con Ctrl+V o elígelas. Rellena autor, canal, enlace y etiquetas.
-3. **Guardar todo** las guarda en tu PC. **Publicar** las sube a GitHub; en 1 o 2 minutos se ven en la web.
+3. Para subir una **carpeta entera**, arrástrala o pulsa **Elegir carpeta**: sale una sola tarjeta y lo que escribas en ella se pone en todas sus imágenes (incluye las subcarpetas).
+4. **Guardar todo** las guarda en tu PC. **Publicar** las sube a GitHub; en 1 o 2 minutos se ven en la web.
 
 Los filtros de «Guardadas» muestran las fichas a las que les falta título, autor, enlace, canal o etiquetas; «Rellenar seguidas» las abre de 10 en 10.
 
@@ -15,7 +16,7 @@ Para editar o eliminar una ficha, púlsala en «Guardadas». Los canales se crea
 ## Crear sobres
 
 1. En el editor, entra en **C0LLECTIONs** y pulsa **Nuevo sobre**.
-2. Ponle nombre, categoría, detalle y texto, y añade las imágenes. Elige la portada y arrástrala para encuadrarla.
+2. Ponle nombre, categoría, detalle y texto, y añade las imágenes. Elige la portada y arrástrala para encuadrarla. Con **Nuevo sobre desde una carpeta** se crea con todas sus imágenes, y «Rellenar varias a la vez» les pone los datos comunes.
 3. **Guardar sobre** lo guarda en tu PC. **Publicar** sube todo lo pendiente, también las referencias.
 
 Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden dentro de su categoría y el desplegable lo pasa a otra.

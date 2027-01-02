@@ -1,14 +1,14 @@
 /* Editor de C0LLECTIONs: crea, edita, ordena y borra sobres en local a través de serve.py. */
 (() => {
   const $ = (id) => document.getElementById(id);
-  const { el, slug, uid, api, b64, canvas, encode, titleOf } = Editor;
-  const MAX = 2048, THUMB = 1000;
+  const { el, slug, uid, api, b64, canvas, encode, titleOf, numbered, weight } = Editor;
+  const MAX = 2048, THUMB = 1000, LIMIT = 140e6;   // serve.py admite 200 MB por envío y en base64 todo ocupa un tercio más
   let packs = [], cats = [], pack = null, dirty = false, busy = false, photo = null, dragged = null;
 
   const say = (t) => { $('status').textContent = t; };
   const touch = () => { dirty = true; };
   const checkPublish = Editor.publisher({ say, unsaved: () => dirty ? 1 : 0 });
-  function lock(v) { busy = v; for (const id of ['save', 'pick', 'new', 'close', 'remove']) $(id).disabled = v; $('refs').inert = $('packs').inert = v; }
+  function lock(v) { busy = v; for (const id of ['save', 'pick', 'pick-folder', 'new', 'new-folder', 'close', 'remove', 'apply']) $(id).disabled = v; $('refs').inert = $('packs').inert = v; }
   const button = (text, onclick, cls = 'btn', label = '') => { const b = el('button', { type: 'button', className: cls, textContent: text, onclick }); if (label) { b.title = label; b.setAttribute('aria-label', label); } return b; };
   const loadImg = (src) => new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ko(new Error('no se pudo leer una imagen')); i.src = src; });
 
@@ -49,25 +49,27 @@
   function open(p) {
     pack = p; dirty = false; photo = null;
     for (const id of ['edit', 'close', 'save']) $(id).hidden = !p;
-    for (const id of ['shelf', 'new']) $(id).hidden = !!p;
+    for (const id of ['shelf', 'new', 'new-folder']) $(id).hidden = !!p;
     if (!p) return shelf();
     for (const k of ['nombre', 'detalle', 'texto']) $(k).value = p[k];
     $('categoria').replaceChildren(); options($('categoria'), p.categoria);
-    $('remove').hidden = p.isNew; $('all-author').value = $('all-source').value = '';
+    $('remove').hidden = p.isNew; for (const k of ['title', 'author', 'source', 'notes']) $(`all-${k}`).value = '';
+    scopes('empty');
     scrollTo(0, 0); say(''); draw();
   }
   function edit(p) {
     const refs = p.referencias.map((r) => ({ ...r, url: r.images[0].src, mini: r.thumb }));
     open({ ...p, isNew: false, refs, cover: refs.find((r) => r.url === p.portada?.src) || refs[0], crop: { x: .5, y: .5, zoom: 1, ...p.portada } });
   }
-  $('new').onclick = () => { open({ id: '', isNew: true, nombre: '', categoria: '', detalle: '', texto: '', refs: [], cover: null, crop: { x: .5, y: .5, zoom: 1 } }); $('nombre').focus(); };
+  const create = (nombre) => { open({ id: '', isNew: true, nombre, categoria: '', detalle: '', texto: '', refs: [], cover: null, crop: { x: .5, y: .5, zoom: 1 } }); $('nombre').focus(); };
+  $('new').onclick = () => create('');
   $('close').onclick = () => { if (!dirty || confirm('¿Cerrar sin guardar los cambios de este sobre?')) { say(''); open(null); } };
   for (const k of ['nombre', 'categoria', 'detalle', 'texto']) $(k).oninput = () => { pack[k] = $(k).value; touch(); };
 
   const FIELDS = [['title', 'Título'], ['author', 'Autor'], ['source', 'Enlace a la fuente', 'https://'], ['notes', 'Notas']];
   function draw() {
-    const refs = pack.refs;
-    $('refs-title').textContent = refs.length ? `Imágenes (${refs.length})` : ''; $('all').hidden = !refs.length;
+    const refs = pack.refs, fresh = newBytes();
+    $('refs-title').textContent = refs.length ? `Imágenes (${refs.length})${fresh ? ` · ${weight(fresh)} nuevos` : ''}` : ''; $('all').hidden = !refs.length;
     $('refs').replaceChildren(...refs.map((r, i) => {
       const img = el('img', { src: r.mini, alt: '', loading: 'lazy', draggable: true, title: 'Arrastra para cambiar el orden' });
       img.ondragstart = (e) => { dragged = r; e.dataTransfer.effectAllowed = 'move'; }; img.ondragend = () => { dragged = null; };
@@ -89,9 +91,22 @@
     drawCover();
   }
   $('apply').onclick = () => {
-    for (const r of pack.refs) for (const k of ['author', 'source']) if (!r[k]?.trim() && $(`all-${k}`).value.trim()) { r[k] = $(`all-${k}`).value.trim(); touch(); }
-    draw();
+    const scope = $('all-scope').value, some = pack.refs.filter((r) => scope === 'empty' || scope === 'all' || r.folder === scope.slice(2));
+    let n = 0;
+    for (const k of ['title', 'author', 'source', 'notes']) {
+      const v = $(`all-${k}`).value.trim(), to = v ? some.filter((r) => scope !== 'empty' || !r[k]?.trim()) : [];
+      to.forEach((r, i) => { r[k] = k === 'title' && $('all-number').checked ? numbered(v, i, to.length) : v; });
+      if (to.length) { n = Math.max(n, to.length); touch(); }
+    }
+    draw(); say(n ? `Cambiado en ${n} ${n === 1 ? 'imagen' : 'imágenes'}. Sin guardar` : 'No había nada que cambiar.');
   };
+  // A quién se aplica: las que tienen el dato vacío, todas o solo las de una carpeta recién añadida
+  function scopes(value) {
+    const names = [...new Set(pack.refs.map((r) => r.folder).filter(Boolean))];
+    $('all-scope').replaceChildren(...[['empty', 'Las que no lo tienen'], ['all', 'Todas'], ...names.map((n) => [`f:${n}`, `Las de la carpeta «${n}»`])].map(([v, textContent]) => el('option', { value: v, textContent })));
+    $('all-scope').value = value;
+  }
+  const newBytes = () => pack.refs.reduce((n, r) => n + (r.full ? r.full.blob.size + r.thumbFile.blob.size : 0), 0);
 
   /* ---------- Portada ---------- */
   async function drawCover() {
@@ -132,17 +147,21 @@
     img.close();
     return r;
   }
-  async function add(files) {
+  async function add(files, { name = '', skipped = 0 } = {}) {
     files = files.filter((f) => f.type.startsWith('image/'));
-    if (!files.length || busy) return;
+    if (busy) return;
+    if (!files.length) return name ? say(`La carpeta «${name}» no tiene imágenes.`) : undefined;
+    if (!pack && name) create(name);
     if (!pack) return say('Primero abre un sobre o pulsa «Nuevo sobre».');
     lock(true);
     const failed = [];
     for (const [i, f] of files.entries()) {
       say(`Preparando ${i + 1} de ${files.length}…`);
-      try { const r = await prepare(f); pack.refs.push(r); pack.cover ||= r; touch(); } catch { failed.push(f.name); }
+      try { const r = await prepare(f); if (name) r.folder = name; pack.refs.push(r); pack.cover ||= r; touch(); } catch { failed.push(f.name); }
     }
-    lock(false); draw(); say(failed.length ? `No se pudieron leer: ${failed.join(', ')}` : 'Sin guardar');
+    if (name) scopes(`f:${name}`);
+    lock(false); draw();
+    say(['Sin guardar', skipped ? `${skipped} ${skipped === 1 ? 'archivo no era una imagen' : 'archivos no eran imágenes'}` : '', failed.length ? `no se pudieron leer: ${failed.join(', ')}` : ''].filter(Boolean).join(' · '));
   }
 
   /* ---------- Guardar ---------- */
@@ -161,12 +180,13 @@
     if (!p.refs.length) return say('Añade al menos una imagen.');
     const bad = p.refs.findIndex((r) => r.source?.trim() && !/^https?:\/\//i.test(r.source.trim()));
     if (bad >= 0) { say(`El enlace de la imagen ${bad + 1} debe empezar por https://`); return $('refs').children[bad].querySelectorAll('.f input')[2].focus(); }
+    if (newBytes() > LIMIT) return say(`Son ${weight(newBytes())} de imágenes nuevas y de una vez caben ${weight(LIMIT)}. Quita algunas, guarda y añádelas después.`);
     lock(true); say('Guardando…');
     try {
       const id = p.id || (packs.some((q) => q.id === slug(name)) || !slug(name) ? [slug(name), uid()].filter(Boolean).join('-') : slug(name));
       const dir = `sobres/${id}/`, files = {}, refs = [];
       for (const r of p.refs) {
-        const { url, mini, full, thumbFile, w, h, ...ref } = r;
+        const { url, mini, full, thumbFile, w, h, folder, ...ref } = r;
         for (const k of ['title', 'author', 'source', 'notes']) ref[k] = (ref[k] || '').trim();
         if (full) {
           r.name ||= uid(); delete ref.name;
@@ -197,17 +217,23 @@
 
   /* ---------- Entradas ---------- */
   $('pick').onclick = () => $('files').click();
+  $('pick-folder').onclick = $('new-folder').onclick = () => $('folder').click();
+  const addFolder = (d) => add(d.files, d);
+  $('folder').onchange = (e) => { const f = [...e.target.files]; if (f.length) addFolder(Editor.pickedFolder(f)); e.target.value = ''; };
   $('files').onchange = (e) => { add([...e.target.files]); e.target.value = ''; };
   addEventListener('paste', (e) => { const f = [...e.clipboardData.files]; if (f.length) { e.preventDefault(); add(f); } });
   addEventListener('dragover', (e) => { e.preventDefault(); if (!dragged) document.body.classList.add('over'); });
   addEventListener('dragleave', (e) => { if (!e.relatedTarget) document.body.classList.remove('over'); });
-  addEventListener('drop', (e) => {
+  addEventListener('drop', async (e) => {
     document.body.classList.remove('over');
     if (e.defaultPrevented) return;
     e.preventDefault();
-    if (dragged) return;
-    const f = [...e.dataTransfer.files];
-    f.length ? add(f) : say('Esa web no deja arrastrar la imagen. Usa «Copiar imagen» y pégala aquí con Ctrl+V.');
+    if (dragged || busy) return;
+    let got;
+    try { got = await Editor.dropped(e.dataTransfer); } catch { return say('No se pudo leer la carpeta. Prueba con «Elegir carpeta».'); }
+    const f = got.files;
+    for (const d of got.folders) await addFolder(d);
+    f.length ? add(f) : got.folders.length || say('Esa web no deja arrastrar la imagen. Usa «Copiar imagen» y pégala aquí con Ctrl+V.');
   });
   addEventListener('beforeunload', (e) => { if (dirty) e.preventDefault(); });
   load();

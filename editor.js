@@ -10,6 +10,33 @@ window.Editor = (() => {
     return /^(image|imagen|descarga|download|unnamed|screenshot|captura)\b/i.test(raw) || !/[a-z]{3}/i.test(raw) ? '' : raw.replace(/[-_]+/g, ' ').trim();
   }
 
+  /* ---------- Carpetas ---------- */
+  const isImage = (f) => f.type.startsWith('image/') && !f.name.startsWith('.');
+  const byName = (a, b) => a.path.localeCompare(b.path, 'es', { numeric: true });   // 2 antes que 10
+  const folder = (name, all) => { const ok = all.filter((x) => isImage(x.file)).sort(byName); return { name, files: ok.map((x) => x.file), skipped: all.length - ok.length }; };
+  // De <input webkitdirectory>: una carpeta, con sus subcarpetas
+  const pickedFolder = (files) => folder(files[0].webkitRelativePath.split('/')[0], files.map((file) => ({ file, path: file.webkitRelativePath })));
+  // De arrastrar: separa las carpetas de los archivos sueltos. Las entradas solo se pueden pedir antes del primer await
+  async function dropped(data) {
+    const entries = [...data.items].filter((i) => i.kind === 'file').map((i) => i.webkitGetAsEntry?.()), files = [...data.files];
+    const dirs = entries.filter((e) => e?.isDirectory);
+    if (!dirs.length) return { files, folders: [] };
+    const fileOf = (e) => new Promise((ok, ko) => e.file(ok, ko));
+    async function walk(dir, path) {
+      const reader = dir.createReader(), out = [];
+      for (;;) {   // entrega como mucho 100 cada vez
+        const some = await new Promise((ok, ko) => reader.readEntries(ok, ko));
+        if (!some.length) return out;
+        for (const e of some) out.push(...e.isDirectory ? await walk(e, `${path}${e.name}/`) : [{ file: await fileOf(e), path: path + e.name }]);
+      }
+    }
+    const folders = [];
+    for (const d of dirs) folders.push(folder(d.name, await walk(d, '')));
+    return { files: await Promise.all(entries.filter((e) => e?.isFile).map(fileOf)), folders };
+  }
+  const numbered = (name, i, total) => name ? `${name} ${String(i + 1).padStart(Math.max(2, String(total).length), '0')}` : '';
+  const weight = (bytes) => `${(bytes / 1e6).toLocaleString('es', { maximumFractionDigits: bytes < 1e7 ? 1 : 0 })} MB`;
+
   async function api(path, body) {
     let r;
     try { r = await fetch(path, { method: 'POST', headers: { 'X-Editor': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) }); }
@@ -62,5 +89,5 @@ window.Editor = (() => {
     };
     return checkPublish;
   }
-  return { el, slug, uid, titleOf, api, b64, canvas, encode, publisher };
+  return { el, slug, uid, titleOf, pickedFolder, dropped, numbered, weight, api, b64, canvas, encode, publisher };
 })();

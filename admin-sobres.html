@@ -19,6 +19,7 @@
 </header>
 <main>
   <div class="bar"><p id="status" role="status"></p>
+    <button class="btn" id="new-folder" type="button">Nuevo sobre desde una carpeta</button>
     <button class="btn main" id="new" type="button">Nuevo sobre</button>
     <button class="btn" id="close" type="button" hidden>Cerrar</button>
     <button class="btn main" id="save" type="button" hidden>Guardar sobre</button>
@@ -39,24 +40,30 @@
           <label class="wide">Texto<textarea id="texto" placeholder="Una o dos frases sobre qué se aprende de estas imágenes"></textarea></label>
         </div>
         <div class="drop">
-          <strong>Arrastra imágenes o pégalas con Ctrl+V</strong>
-          <p>La primera será la portada. Luego puedes elegir otra.</p>
+          <strong>Arrastra imágenes o una carpeta entera</strong>
+          <p>También puedes pegarlas con Ctrl+V. La primera será la portada. Luego puedes elegir otra.</p>
           <button class="btn main" id="pick" type="button">Elegir imágenes</button>
+          <button class="btn" id="pick-folder" type="button">Elegir carpeta</button>
           <input type="file" id="files" accept="image/*" multiple hidden>
         </div>
         <button class="btn del" id="remove" type="button">Eliminar este sobre</button>
       </div>
     </div>
     <h2 id="refs-title"></h2>
-    <div class="all" id="all"><div class="f">
-      <label>Autor para las que no tienen<input id="all-author"></label>
-      <label>Enlace para las que no tienen<input id="all-source" placeholder="https://"></label>
+    <div class="all" id="all"><strong>Rellenar varias a la vez</strong><p class="hint">Solo se cambia lo que escribas; lo que dejes vacío se queda como está.</p><div class="f">
+      <label>Título<input id="all-title"></label>
+      <label>Autor<input id="all-author"></label>
+      <label>Enlace a la fuente<input id="all-source" placeholder="https://"></label>
       <span></span>
+      <label>Notas<input id="all-notes"></label>
+      <label>Ponerlo en<select id="all-scope"></select></label>
+      <label class="check"><input type="checkbox" id="all-number" checked> Numerar los títulos</label>
       <button class="btn" id="apply" type="button">Aplicar</button>
     </div></div>
     <div class="refs" id="refs"></div>
   </section>
 </main>
+<input type="file" id="folder" webkitdirectory hidden>
 <script src="colores.js"></script>
 <script src="editor.js"></script>
 <script src="envoltorio.js"></script>
