@@ -8,13 +8,19 @@ body.idle{cursor:none}
 .layer{opacity:0;overflow:hidden;background:#000;transition:opacity 4s ease-in-out;will-change:opacity}
 .layer.on{opacity:1}
 .layer canvas{opacity:.5}
+.cell{position:absolute;overflow:hidden}
 .layer img{position:absolute;object-fit:cover;will-change:transform}
 
 #caption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:14vh 30vw 5vh 3.5vw;background:linear-gradient(#0000,#000000b0);font-size:max(16px,1.25vw);opacity:0;transition:opacity 1.5s;text-shadow:0 0 2px #000c,0 1px 12px #000c;pointer-events:none}
 #caption.on{opacity:1}
-#caption strong,#caption span{display:block}
-#caption strong{font-weight:600}
-#caption span{color:#dcdcda}
+#caption strong,#caption span,.cap strong,.cap span{display:block}
+#caption strong,.cap strong{font-weight:600}
+#caption span,.cap span{color:#dcdcda}
+.cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:50px 16px 12px;font-size:16px;line-height:1.3;background:linear-gradient(#0000,#000000b0);text-shadow:0 1px 8px #000c;opacity:0;transition:opacity 1.5s;pointer-events:none}
+.named .cap{opacity:1}
+/* Tele montada en vertical cuyo navegador sigue en horizontal: se gira todo */
+body.der,body.izq{position:absolute;top:50%;left:50%;width:100vh;height:100vw;transform:translate(-50%,-50%) rotate(90deg)}
+body.izq{transform:translate(-50%,-50%) rotate(-90deg)}
 #msg{position:absolute;top:45%;width:100%;margin:0;padding:0 24px;text-align:center;font-size:20px}
 
 #panel{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding:14px 3vw 18px;background:#121214f2;transition:opacity .4s}

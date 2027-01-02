@@ -37,7 +37,7 @@ Para editar o eliminar un sobre, púlsalo. Las flechas cambian el orden dentro d
 | `tools.js`, `data/herramientas.json` | T00Ls: programas por fase, con precio, nivel y alternativas |
 | `cajas.js` | Las cajas en 3D de cada categoría de C0LLECTIONs. Las categorías se definen en `sobres/sobres.json` |
 | `sobres.js`, `sobres/` | C0LLECTIONs: packs temáticos. `sobres.json` lista los sobres y sus imágenes; cada uno tiene su envoltorio en SVG, con la portada dentro |
-| `ambient.html`, `ambient.js`, `ambient.css` | AMBiENT: todas las imágenes al azar a pantalla completa, para dejarlas de fondo en una tele. Página aparte, con código compatible con navegadores antiguos |
+| `ambient.html`, `ambient.js`, `ambient.css` | AMBiENT: todas las imágenes al azar a pantalla completa, para dejarlas de fondo en una tele. En vertical apila varias hasta llenar la pantalla. Página aparte, con código compatible con navegadores antiguos |
 | `iconos/` | Icono oficial de cada programa de T00Ls (campo `icono`; sin él salen las iniciales) |
 | `colores.js` | Extracción de paletas, común a la web y al editor |
 | `admin.html`, `admin.js` | Editor de referencias (solo guarda en local, con `serve.py`) |
