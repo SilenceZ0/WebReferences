@@ -209,6 +209,7 @@
   /* ---------- BUiLD: herramientas para artistas ---------- */
   $('tab-tools').onclick = () => go({ ver: 'tools', q: '', canal: '', color: '', orden: '', tags: '', t: '', f: '', fase: '' });
   $('tab-packs').onclick = () => go({ ver: 'sobres', q: '', canal: '', color: '', orden: '', tags: '', s: '', cat: '' });
+  $('tab-ambient').onclick = () => { location.href = 'ambient.html'; };
   $('tab-board').onclick = () => go({ ver: 'board', q: '', canal: '', color: '', orden: '', tags: '' });
   $('tab-build').onclick = () => go({ ver: 'build', q: '', canal: '', color: '', orden: '', tags: '' });
   // Baraja: no repite ninguna referencia hasta que han salido todas

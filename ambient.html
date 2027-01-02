@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMBiENT · WebReferences</title>
+<meta name="description" content="Las imágenes de WebReferences a pantalla completa, una detrás de otra.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="ambient.css">
+</head>
+<body>
+<main id="scene" aria-label="Exposición de imágenes"></main>
+<p id="caption"><strong></strong><span></span></p>
+<p id="msg" role="status"></p>
+<div id="panel" role="group" aria-label="Controles">
+  <button type="button" id="full" class="main">Pantalla completa</button>
+  <button type="button" id="prev" aria-label="Imagen anterior" title="Anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button type="button" id="pause">Pausar</button>
+  <button type="button" id="next" aria-label="Imagen siguiente" title="Siguiente"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  <label>Imágenes <select id="from"><option value="">Todas</option><option value="lib">Biblioteca</option></select></label>
+  <label>Cambiar cada <select id="every">
+    <option value="15">15 segundos</option><option value="30">30 segundos</option><option value="60">1 minuto</option><option value="300">5 minutos</option><option value="900">15 minutos</option>
+  </select></label>
+  <button type="button" id="names">Título y autor</button>
+  <a href="./">Volver a la web</a>
+</div>
+<script src="ambient.js"></script>
+</body>
+</html>
